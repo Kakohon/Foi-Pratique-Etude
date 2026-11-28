@@ -1,10 +1,52 @@
 import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
 
-// L'URL canonique et la base peuvent être surchargées par variables d'environnement
-// (GitHub Pages : SITE_URL=https://kakohon.github.io BASE_PATH=/Foi-Pratique-Etude).
-const site = process.env.SITE_URL || 'https://kakohon.github.io';
-const base = process.env.BASE_PATH || '/';
+// ---------------------------------------------------------------------------
+// URL canonique et base de déploiement
+// ---------------------------------------------------------------------------
+// Résolution par ordre de priorité :
+//   1. SITE_URL / BASE_PATH (variables d'environnement explicites)
+//   2. Vercel (VERCEL_PROJECT_PRODUCTION_URL / VERCEL_URL) — détection automatique
+//   3. Valeur par défaut GitHub Pages.
+// Une variable mal saisie (sans https://, avec une barre finale, etc.) ne doit
+// jamais faire échouer le build : on normalise, et à défaut on retombe sur la
+// valeur par défaut avec un avertissement lisible.
+const FALLBACK_SITE = 'https://kakohon.github.io';
+
+function normalizeSite(raw) {
+  if (!raw) return undefined;
+  let value = String(raw).trim();
+  if (!value) return undefined;
+  if (!/^https?:\/\//i.test(value)) value = `https://${value}`;
+  try {
+    const url = new URL(value);
+    return `${url.protocol}//${url.host}`;
+  } catch {
+    return undefined;
+  }
+}
+
+function normalizeBase(raw) {
+  if (!raw) return '/';
+  let value = String(raw).trim();
+  if (!value || value === '/') return '/';
+  if (!value.startsWith('/')) value = `/${value}`;
+  return value.replace(/\/+$/, '');
+}
+
+// Sur Vercel, l'URL de production est fournie par la plateforme.
+const vercelSite =
+  process.env.VERCEL_ENV === 'production'
+    ? normalizeSite(process.env.VERCEL_PROJECT_PRODUCTION_URL)
+    : normalizeSite(process.env.VERCEL_URL);
+
+const rawSite = process.env.SITE_URL;
+const site = normalizeSite(rawSite) ?? vercelSite ?? FALLBACK_SITE;
+if (rawSite && !normalizeSite(rawSite)) {
+  console.warn(`[astro.config] SITE_URL invalide (« ${rawSite} ») : valeur ignorée, utilisation de ${site}.`);
+}
+
+const base = normalizeBase(process.env.BASE_PATH);
 
 // Plugin remark : préfixe les liens et images Markdown absolus (/...) avec la base
 // de déploiement. Astro ne réécrit pas les liens Markdown ; sans ce plugin, ils
@@ -31,13 +73,13 @@ function remarkBase() {
   return (tree) => walk(tree);
 }
 
-// Pages utilitaires et coquille anglaise : exclues du sitemap (noindex côté page).
+// Pages utilitaires, coquille anglaise et anciennes URL fusionnées (redirections) :
+// exclues du sitemap (noindex côté page).
 const sitemapExclude = [
   '/en/',
   '/favoris/',
   '/recherche/',
   '/newsletter/',
-  // Anciennes URL fusionnées (redirections).
   '/foi/dix-etats-de-vie/',
   '/foi/sutra-du-lotus-presentation/',
   '/pratique/priere-matin-soir/',

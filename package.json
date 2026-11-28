@@ -10,11 +10,14 @@
     "preview": "astro preview --host 0.0.0.0",
     "validate": "node scripts/validate-data.mjs",
     "check:output": "node scripts/check-output.mjs",
-    "test": "npm run validate && npm run build && npm run check:output"
+    "test": "npm run validate && npm run build && npm run check:output",
+    "preflight": "node scripts/preflight.mjs"
   },
   "dependencies": {
     "astro": "^5.0.0",
     "@astrojs/sitemap": "^3.2.1"
   },
-  "engines": { "node": ">=20.0.0" }
+  "engines": {
+    "node": ">=20.0.0"
+  }
 }

@@ -46,3 +46,12 @@ Légende : ✅ fait et vérifié — 🟡 partiel — ⬜ à faire.
 - Les fusions d'URL (Dix états de vie → guide des Dix Mondes ; présentation du Sutra → présentation générale ; prière matin et soir → routine durable) conservent une page de redirection `noindex` avec canonical vers la page de référence.
 - `npm run validate` refuse désormais : mentions « à vérifier / à compléter », guillemets dans les titres, descriptions hors bornes ou tronquées, `review: relu` sans relecteur identifié.
 - `ArticleLayout.astro` ne référence plus de collection inexistante : la collection `transmission` existe et est typée.
+
+## Déploiement
+
+| Point | État | Détail |
+|---|---|---|
+| Build Vercel | ✅ | `vercel.json` fourni (framework astro, `npm ci`, `dist`, `BASE_PATH=/`, en-têtes de cache et de sécurité). L'URL canonique est détectée automatiquement via `VERCEL_PROJECT_PRODUCTION_URL`. |
+| `SITE_URL` mal saisi | ✅ | Cause du `! site: Invalid url` : une origine sans `https://`. Elle est désormais normalisée ; une valeur inutilisable est ignorée avec un avertissement, le build ne casse plus. |
+| Diagnostic en cas d'échec | ✅ | `npm run preflight` (sans dépendance) affiche environnement, variables, URL résolue, validité des JSON et présence des dépendances. |
+| Déploiement GitHub Pages | ⬜ | Échoue sur `configure-pages` : **Pages n'est pas activé** sur le dépôt. À faire dans *Settings → Pages → Source : GitHub Actions*. Sans droits d'administration sur le dépôt, cette étape ne peut pas être automatisée. |
