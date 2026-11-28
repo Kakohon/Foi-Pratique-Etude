@@ -1,9 +1,8 @@
 ---
 title: "Commencer sa pratique : premiers pas"
-description: "Un guide doux et concret pour commencer : quoi faire les premiers jours, à quel rythme, avec quelles attentes réalistes. Sans pression, sans performance, à votre mesure."
+description: "Un guide doux et concret pour commencer : quoi faire les premiers jours, à quel rythme, avec quelles attentes réalistes. Sans pression, sans."
 level: débutant
 order: 1
-updated: 2026-11-28
 sources:
   - titre: "La récitation de Nam-myoho-renge-kyo"
     reference: "Soka Gakkai France"
@@ -50,6 +49,7 @@ Aujourd'hui, récitez « Nam-myoho-renge-kyo » pendant trois minutes, puis note
 ## Pour aller plus loin
 
 - [Le parcours du débutant (9 étapes)](/parcours/)
+- [Nam-myoho-renge-kyo : sens et premiers pas](/concepts/nam-myoho-renge-kyo/guide-pratique/)
 - [Comment réciter Nam-myoho-renge-kyo](/pratique/comment-reciter-nam-myoho-renge-kyo/)
 - [Apprendre le Gongyo](/pratique/apprendre-le-gongyo/)
 - [Plans 7, 30 et 90 jours](/ressources/plans/)

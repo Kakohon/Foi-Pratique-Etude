@@ -1,9 +1,8 @@
 ---
 title: "Sutra du Lotus : idées centrales"
-description: "Les grandes idées du Sutra du Lotus : la bouddhéité pour tous, la voie unique, la dimension éternelle de la vie, les bodhisattvas de la Terre et la compassion universelle."
+description: "Les grandes idées du Sutra du Lotus : bouddhéité pour tous, voie unique, dimension éternelle de la vie, bodhisattvas de la Terre."
 level: intermédiaire
 order: 3
-updated: 2026-11-28
 sources:
   - titre: "Le Sutra du Lotus (The Lotus Sutra), trad. Burton Watson"
     reference: "nichirenlibrary.org"

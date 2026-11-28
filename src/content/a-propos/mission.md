@@ -1,9 +1,8 @@
 ---
 title: "Mission du site"
-description: "Foi, Pratique et Étude est une ressource communautaire francophone d'accompagnement au bouddhisme de Nichiren (SGI). Sa mission : informer, accompagner et relier, sans jamais remplacer l'humain."
+description: "Foi, Pratique et Étude est une ressource communautaire francophone d'accompagnement au bouddhisme de Nichiren (SGI). Sa mission : informer."
 level: débutant
 order: 1
-updated: 2026-11-28
 sources:
   - titre: "Réflexion éditoriale de la rédaction"
     reference: "Foi, Pratique et Étude"

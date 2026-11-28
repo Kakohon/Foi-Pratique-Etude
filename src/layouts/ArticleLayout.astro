@@ -4,9 +4,9 @@ import BaseLayout from './BaseLayout.astro';
 import Breadcrumbs from '../components/Breadcrumbs.astro';
 import FavoriteButton from '../components/FavoriteButton.astro';
 import PrintButton from '../components/PrintButton.astro';
-import { withBase, readingTime, formatDate, levelBadgeClass } from '../lib/utils';
+import { withBase, readingTime, levelBadgeClass } from '../lib/utils';
 
-type AnyEntry = CollectionEntry<'foi' | 'pratique' | 'etude' | 'responsables' | 'presidents' | 'sutra-du-lotus' | 'parcours' | 'a-propos' | 'concepts' | 'transmission' | 'nichiren'>;
+type AnyEntry = CollectionEntry<'foi' | 'pratique' | 'etude' | 'transmission' | 'responsables' | 'presidents' | 'sutra-du-lotus' | 'parcours' | 'a-propos' | 'concepts'>;
 interface Props {
   entry: AnyEntry;
   section: { id: string; title: string; href: string };
@@ -18,6 +18,19 @@ const { Content } = await render(entry);
 const minutes = readingTime(entry.body ?? '');
 const url = withBase(`${section.href}${entry.id}/`);
 const canonical = new URL(url, Astro.site ?? 'https://kakohon.github.io').href;
+const review = entry.data.review;
+const reviewLabel = review?.status === 'relu'
+  ? `Relu${review.by ? ` par ${review.by}` : ''}${review.date ? ` le ${review.date}` : ''}`
+  : 'En cours de relecture';
+const issueUrl = `https://github.com/Kakohon/Foi-Pratique-Etude/issues/new?title=${encodeURIComponent(`[Correction] ${entry.data.title}`)}&body=${encodeURIComponent(`Page : ${canonical}\n\nDécrivez l'erreur ou la source douteuse :\n`)}`;
+// Liens croisés pour les guides de concepts (évite l'isolement).
+const conceptLinks = [
+  { href: '/concepts/dix-tels/guide-complet/', label: 'Les Dix Tels' },
+  { href: '/concepts/dix-mondes/guide-complet/', label: 'Les Dix Mondes' },
+  { href: '/concepts/ichinen-sanzen/guide-debutants/', label: 'Ichinen Sanzen' },
+  { href: '/concepts/neuf-consciences/guide-debutants/', label: 'Les Neuf Consciences' },
+  { href: '/concepts/nam-myoho-renge-kyo/guide-pratique/', label: 'Nam-myoho-renge-kyo' },
+];
 const jsonLd = [
   {
     '@context': 'https://schema.org',
@@ -52,8 +65,8 @@ const jsonLd = [
         <div class="page-meta">
           <span class={`badge ${levelBadgeClass(entry.data.level)}`}>{entry.data.level}</span>
           <span>{minutes} min de lecture</span>
-          {entry.data.updated && (<><span class="meta-sep" aria-hidden="true">·</span><span>Mis à jour le {formatDate(entry.data.updated)}</span></>)}
           <span class="meta-sep" aria-hidden="true">·</span>
+          <span class="badge badge-review">{reviewLabel}</span>
           <FavoriteButton url={url} title={entry.data.title} section={section.title} />
           <PrintButton />
         </div>
@@ -61,6 +74,18 @@ const jsonLd = [
       <div class="prose">
         <Content />
       </div>
+      {section.id === 'concepts' && (
+        <nav class="callout callout-note" aria-label="Autres concepts">
+          <p class="callout-title">Aller plus loin</p>
+          <ul class="tag-list">
+            {conceptLinks.filter((l) => !url.includes(l.href)).map((l) => (
+              <li><a href={withBase(l.href)}>{l.label}</a></li>
+            ))}
+            <li><a href={withBase('/ressources/glossaire/')}>Glossaire</a></li>
+            <li><a href={withBase('/parcours/')}>Parcours du débutant</a></li>
+          </ul>
+        </nav>
+      )}
       <footer class="article-footer">
         <h2 id="sources">Sources et références</h2>
         {entry.data.sources.length > 0 ? (
@@ -78,6 +103,9 @@ const jsonLd = [
         ) : (
           <p class="notice">Réflexion éditoriale originale de la rédaction. Aucune source canonique n’est citée directement sur cette page ; se reporter aux sources officielles de la SGI pour la doctrine.</p>
         )}
+        <p class="notice">
+          Une erreur ou une source douteuse ? <a href={issueUrl} target="_blank" rel="noopener noreferrer">Signaler une erreur sur GitHub →</a>
+        </p>
         <div class="callout callout-warning">
           <p class="callout-title">Rappel</p>
           <p>Cette page est une ressource d’accompagnement, pas une source doctrinale officielle. Pour toute question de foi ou de pratique, échangez avec vos responsables locaux et consultez les publications officielles de la SGI. En cas de difficulté médicale, psychologique, juridique ou financière, la pratique ne remplace pas un professionnel compétent.</p>

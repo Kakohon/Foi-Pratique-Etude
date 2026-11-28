@@ -1,9 +1,8 @@
 ---
 title: "Soutenir sans imposer"
-description: "La règle d'or de l'accompagnement : offrir une présence et des repères, sans pression, sans culpabilisation, sans prosélytisme. Respecter la liberté et le rythme de chacun."
+description: "La règle d'or de l'accompagnement : offrir une présence et des repères, sans pression, sans culpabilisation, sans prosélytisme. Respecter la liberté."
 level: intermédiaire
 order: 7
-updated: 2026-11-28
 sources:
   - titre: "Réflexion éditoriale de la rédaction"
     reference: "Foi, Pratique et Étude"

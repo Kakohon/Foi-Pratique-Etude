@@ -1,11 +1,8 @@
 ---
-import { getCollection } from 'astro:content';
 import ArticleLayout from '../../layouts/ArticleLayout.astro';
-export async function getStaticPaths() {
-  const entries = await getCollection('concepts');
-  return entries.filter((entry) => !entry.data.draft).map((entry) => ({ params: { slug: entry.id }, props: { entry } }));
-}
-const { entry } = Astro.props;
+import { makePaths } from '../../lib/paths';
+export async function getStaticPaths() { return makePaths('concepts', '/concepts/'); }
+const { entry, prev, next } = Astro.props;
 const section = { id: 'concepts', title: 'Comprendre en profondeur', href: '/concepts/' };
 ---
-<ArticleLayout entry={entry} section={section} />
+<ArticleLayout entry={entry} section={section} prev={prev} next={next} />

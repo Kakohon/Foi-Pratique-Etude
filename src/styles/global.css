@@ -5,6 +5,7 @@
    ============================================================ */
 
 :root {
+  color-scheme: light;
   --font-heading: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, "Times New Roman", serif;
   --font-body: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
 
@@ -19,6 +20,7 @@
   --link: #1a4a73;
   --accent: #9c4a23;
   --gold: #c9a227;
+  --gold-strong: #8a6d12;
   --gold-soft: #f3e8c8;
   --border: #e0d9c9;
   --focus: #b0641f;
@@ -30,6 +32,7 @@
 }
 
 [data-theme="dark"] {
+  color-scheme: dark;
   --bg: #101d2c;
   --bg-alt: #16283c;
   --surface: #1a2f45;
@@ -41,6 +44,7 @@
   --link: #a9c9e8;
   --accent: #e2a67f;
   --gold: #d9b64a;
+  --gold-strong: #e8c66a;
   --gold-soft: #2c3a2a;
   --border: #2d4359;
   --focus: #e8c66a;
@@ -103,7 +107,7 @@ a:hover { color: var(--accent); }
 .main-nav ul { display: flex; gap: 0.25rem; list-style: none; margin: 0; padding: 0; }
 .main-nav a { display: block; padding: 0.5rem 0.7rem; border-radius: var(--radius-sm); text-decoration: none; color: var(--text); font-weight: 500; font-size: 0.95rem; }
 .main-nav a:hover { background: var(--bg-alt); color: var(--primary); }
-.main-nav a[aria-current="page"] { color: var(--primary); font-weight: 700; box-shadow: inset 0 -3px 0 var(--gold); }
+.main-nav a[aria-current="page"] { color: var(--primary); font-weight: 700; box-shadow: inset 0 -3px 0 var(--gold-strong); }
 .header-tools { display: flex; align-items: center; gap: 0.35rem; }
 .icon-btn {
   display: inline-flex; align-items: center; justify-content: center;
@@ -126,11 +130,17 @@ a:hover { color: var(--accent); }
   .main-nav a { padding: 0.8rem 0.5rem; font-size: 1.05rem; border-bottom: 1px solid var(--border); }
   .header-tools { margin-left: 0; }
 }
+@media (max-width: 40rem) {
+  .brand { font-size: 0.95rem; }
+  .header-tools { gap: 0.2rem; }
+  .icon-btn { width: 2rem; height: 2rem; }
+  .header-inner { gap: 0.5rem; }
+}
 
 /* ---------- Fil d'Ariane ---------- */
 .breadcrumbs { font-size: 0.85rem; color: var(--text-muted); margin: 1.25rem 0 0.5rem; }
 .breadcrumbs ol { display: flex; flex-wrap: wrap; gap: 0.35rem; list-style: none; margin: 0; padding: 0; }
-.breadcrumbs li + li::before { content: "›"; margin-right: 0.35rem; color: var(--gold); }
+.breadcrumbs li + li::before { content: "›"; margin-right: 0.35rem; color: var(--gold-strong); }
 .breadcrumbs a { color: var(--text-muted); }
 
 /* ---------- Métadonnées d'article ---------- */
@@ -185,6 +195,10 @@ a:hover { color: var(--accent); }
 .callout p:last-child { margin-bottom: 0; }
 .callout-warning { border-left-color: var(--accent); }
 .callout-note { border-left-color: var(--link); }
+.callout-urgent { border-left-color: #b00020; background: #fdf0f0; }
+[data-theme="dark"] .callout-urgent { background: #2a1418; }
+.eyebrow { font-size: 0.8rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--gold-strong); margin: 0 0 0.5rem; }
+.badge-review { background: var(--bg-alt); color: var(--text-muted); border: 1px solid var(--border); }
 
 /* ---------- Héro ---------- */
 .hero { padding: 3.5rem 0 3rem; position: relative; overflow: hidden; }

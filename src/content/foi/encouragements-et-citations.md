@@ -1,9 +1,8 @@
 ---
 title: "Encouragements et citations, avec source exacte"
-description: "Comment ce site sélectionne, traduit et source ses citations. Une politique de rigueur : jamais de citation inventée, distinction claire entre textes canoniques et réflexions éditoriales."
+description: "Comment ce site sélectionne, traduit et source ses citations. Une politique de rigueur : jamais de citation inventée, distinction claire entre textes."
 level: débutant
 order: 11
-updated: 2026-11-28
 sources:
   - titre: "The Writings of Nichiren Daishonin (WND)"
     reference: "nichirenlibrary.org"
@@ -18,7 +17,7 @@ sources:
 
 ## Deux catégories, clairement distinguées
 
-- **Citation vérifiée** : un passage d'un texte canonique (écrits de Nichiren, Sutra du Lotus) ou d'une publication officielle (présidents de la SGI), avec auteur, ouvrage, page ou lien.
+- **Citation sourcée** : un passage d'un texte canonique (écrits de Nichiren, Sutra du Lotus) ou d'une publication officielle (présidents de la SGI), avec auteur, ouvrage, page ou lien.
 - **Réflexion éditoriale** : une formulation originale de la rédaction, présentée comme une méditation, jamais comme une parole canonique.
 
 ## Traductions de travail
@@ -36,7 +35,7 @@ Parce qu'une parole attribuée à tort peut induire en erreur, et parce que le r
 
 ## Une action simple
 
-Parcourez les [encouragements quotidiens](/encouragements/) et repérez, pour chacun, s'il s'agit d'une citation vérifiée ou d'une réflexion éditoriale.
+Parcourez les [encouragements quotidiens](/encouragements/) et repérez, pour chacun, s'il s'agit d'une citation sourcée ou d'une réflexion éditoriale.
 
 ## Pour aller plus loin
 

@@ -3,7 +3,6 @@ title: "Étape 9 — Développer sa propre responsabilité et sa contribution"
 description: "Neuvième étape : développer sa responsabilité personnelle et sa contribution à la société, à sa mesure, sans épuisement ni pression."
 level: débutant
 order: 9
-updated: 2026-11-28
 sources:
   - titre: "The Human Revolution, avant-propos"
     auteur: "Daisaku Ikeda"

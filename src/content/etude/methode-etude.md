@@ -1,9 +1,8 @@
 ---
 title: "Méthode d'étude : lire, questionner, discuter, appliquer, partager"
-description: "Une méthode simple et progressive pour étudier : lire un passage, le questionner, en discuter, l'appliquer et le partager. Pour que l'étude transforme réellement la vie."
+description: "Une méthode simple et progressive pour étudier : lire un passage, le questionner, en discuter, l'appliquer et le partager. Pour que l'étude."
 level: débutant
 order: 2
-updated: 2026-11-28
 sources:
   - titre: "Réflexion éditoriale de la rédaction"
     reference: "Foi, Pratique et Étude"

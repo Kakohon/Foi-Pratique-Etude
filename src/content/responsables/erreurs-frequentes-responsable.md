@@ -1,9 +1,8 @@
 ---
 title: "Erreurs fréquentes du responsable et solutions"
-description: "Pression, jugement, conseil trop rapide, épuisement, résultats à tout prix : les erreurs courantes du responsable et des repères pour les corriger avec bienveillance."
+description: "Pression, jugement, conseil trop rapide, épuisement, résultats à tout prix : les erreurs courantes du responsable et des repères pour les corriger."
 level: intermédiaire
 order: 13
-updated: 2026-11-28
 sources:
   - titre: "Réflexion éditoriale de la rédaction"
     reference: "Foi, Pratique et Étude"

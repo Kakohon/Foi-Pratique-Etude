@@ -1,9 +1,8 @@
 ---
 title: "Daisaku Ikeda (1928-2023)"
-description: "Troisième président de la Soka Gakkai et président fondateur de la SGI. Philosophe bouddhiste, auteur et promoteur de la paix, il a développé le mouvement dans le monde au service du dialogue, de l'éducation et de la culture."
+description: "Troisième président de la Soka Gakkai et président fondateur de la SGI : philosophe bouddhiste, auteur et promoteur de la paix."
 level: intermédiaire
 order: 3
-updated: 2026-11-28
 sources:
   - titre: "Legacy of the Founding Presidents"
     reference: "Soka Gakkai International"
@@ -56,7 +55,7 @@ Le Japon d'après-guerre est en reconstruction. Ikeda y développe la Soka Gakka
 
 Ikeda laisse une vision d'humanisme bouddhique : la transformation intérieure de chaque personne est la base d'une civilisation de paix. Il s'éteint le **15 novembre 2023**, laissant un mouvement mondial et une œuvre considérable.
 
-## Citations vérifiées
+## Citations sourcées
 
 La citation ci-dessus est attestée par le site officiel daisakuikeda.org (avant-propos de *The Human Revolution*). La traduction française proposée est une traduction de travail ; se reporter aux éditions officielles pour le texte exact.
 

@@ -1,9 +1,8 @@
 ---
 title: "Mentions légales"
-description: "Informations légales du site : éditeur, hébergement, propriété intellectuelle, responsabilité. Les champs d'identification sont à compléter par l'éditeur du site."
+description: "Informations légales du site : éditeur, hébergement, propriété intellectuelle, responsabilité."
 level: débutant
 order: 5
-updated: 2026-11-28
 sources:
   - titre: "Réflexion éditoriale de la rédaction"
     reference: "Foi, Pratique et Étude"
@@ -11,14 +10,16 @@ sources:
 
 ## Éditeur
 
-Ce site est un projet communautaire indépendant. **Les informations d'identification de l'éditeur (nom, structure, adresse, contact) sont à compléter par la personne ou l'entité qui publie le site.** Tant qu'elles ne sont pas renseignées, le site est présenté comme une ressource communautaire sans éditeur officiel identifié.
+Ce site est un projet communautaire indépendant, sans éditeur officiel identifié à ce jour. Il est présenté comme une ressource communautaire, non comme un site officiel de la SGI.
 
 - Dépôt du projet : [github.com/Kakohon/Foi-Pratique-Etude](https://github.com/Kakohon/Foi-Pratique-Etude)
-- Contact : via le [formulaire de contact](/contact/).
+- Contact : via le [formulaire de contact](/contact/) ou les issues GitHub du dépôt.
+
+L'identification complète de l'éditeur (nom, structure, adresse) sera publiée par la personne ou l'entité qui publie le site, après avis d'un juriste, avant toute diffusion publique.
 
 ## Hébergement
 
-Le site est un site statique. L'hébergement peut être assuré par GitHub Pages, Netlify, Vercel ou tout hébergeur de sites statiques. **L'identité de l'hébergeur est à compléter selon le déploiement choisi.**
+Le site est un site statique hébergé sur GitHub Pages (voir le workflow de déploiement du dépôt). Aucune donnée personnelle n'est collectée par l'hébergement au-delà de ce qui est décrit dans la [politique de confidentialité](/a-propos/confidentialite/).
 
 ## Propriété intellectuelle
 
@@ -37,11 +38,11 @@ Le site contient des liens vers des sources officielles et des ressources extern
 
 ## Questions de réflexion
 
-- Quelles informations légales dois-je compléter avant la mise en ligne ?
+- Quelles informations légales dois-je publier avant la mise en ligne ?
 
 ## Une action simple
 
-Si vous êtes l'éditeur, complétez les champs d'identification avant la publication publique.
+Si vous êtes l'éditeur, publiez les informations d'identification après avis d'un juriste, avant la publication publique.
 
 ## Pour aller plus loin
 

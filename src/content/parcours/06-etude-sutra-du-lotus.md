@@ -3,7 +3,6 @@ title: "Étape 6 — Commencer l'étude du Sutra du Lotus"
 description: "Sixième étape : commencer l'étude du Sutra du Lotus par les chapitres du Gongyo, avec une méthode progressive et reliée à la vie."
 level: débutant
 order: 6
-updated: 2026-11-28
 sources:
   - titre: "Le Sutra du Lotus"
     reference: "nichirenlibrary.org"

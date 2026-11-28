@@ -3,7 +3,6 @@ title: "Sutra du Lotus : lien avec la pratique de Nichiren"
 description: "Comment le Sutra du Lotus fonde la pratique de Nichiren : Nam-myoho-renge-kyo, le Gongyo, le Gohonzon et la révélation de la bouddhéité inhérente."
 level: intermédiaire
 order: 5
-updated: 2026-11-28
 sources:
   - titre: "L'atteinte de la bouddhéité en cette existence"
     auteur: "Nichiren Daishonin"

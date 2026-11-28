@@ -1,9 +1,8 @@
 ---
 title: "Foi, espoir et transformation intérieure"
-description: "L'espoir bouddhique n'est pas un optimisme naïf : c'est une confiance active dans la transformation de la vie, même au cœur de l'hiver. Cette page explore la révolution humaine et le principe de transformer le poison en remède."
+description: "L'espoir bouddhique n'est pas un optimisme naïf : c'est une confiance active dans la transformation de la vie, même au cœur de l'hiver. Cette page."
 level: débutant
 order: 5
-updated: 2026-11-28
 sources:
   - titre: "L'hiver se transforme toujours en printemps"
     auteur: "Nichiren Daishonin"

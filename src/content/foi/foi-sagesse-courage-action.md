@@ -1,9 +1,8 @@
 ---
 title: "La relation entre foi, sagesse, courage et action"
-description: "La foi ne reste pas intérieure : elle se traduit en sagesse pour discerner, en courage pour oser, et en action concrète. Cette page explore comment ces quatre dimensions se soutiennent."
+description: "La foi ne reste pas intérieure : elle se traduit en sagesse pour discerner, en courage pour oser, et en action concrète. Cette page explore comment."
 level: intermédiaire
 order: 2
-updated: 2026-11-28
 sources:
   - titre: "Les trois sortes de trésors"
     auteur: "Nichiren Daishonin"

@@ -1,9 +1,8 @@
 ---
 title: "Le Gongyo : structure, rythme, prononciation et compréhension"
-description: "Comprendre ce que l'on récite : la structure du Gongyo, le rythme de la récitation, la prononciation du daimoku et le sens des prières silencieuses. Pour pratiquer avec compréhension, pas par rote."
+description: "Comprendre ce que l'on récite : la structure du Gongyo, le rythme de la récitation, la prononciation du daimoku et le sens des prières silencieuses.."
 level: intermédiaire
 order: 4
-updated: 2026-11-28
 sources:
   - titre: "Le Sutra du Lotus, chapitres 2 et 16"
     reference: "nichirenlibrary.org"

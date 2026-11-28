@@ -1,9 +1,8 @@
 ---
 title: "Questions fréquentes sur la foi"
-description: "Les questions les plus courantes sur la foi dans le bouddhisme de Nichiren : doute, résultats, compatibilité, Gohonzon, place de la pratique. Des réponses claires et sans promesse."
+description: "Les questions les plus courantes sur la foi dans le bouddhisme de Nichiren : doute, résultats, compatibilité, Gohonzon, place de la pratique."
 level: débutant
 order: 10
-updated: 2026-11-28
 sources:
   - titre: "FAQ générale du site"
     reference: "Foi, Pratique et Étude"

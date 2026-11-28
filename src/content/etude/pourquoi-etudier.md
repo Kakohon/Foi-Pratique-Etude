@@ -1,9 +1,8 @@
 ---
 title: "Pourquoi étudier ?"
-description: "L'étude n'est pas une accumulation de savoirs : elle donne de la profondeur à la foi et de la justesse à la pratique. Cette page explique pourquoi et comment l'étude transforme une vie."
+description: "L'étude n'est pas une accumulation de savoirs : elle donne de la profondeur à la foi et de la justesse à la pratique. Pourquoi et comment étudier."
 level: débutant
 order: 1
-updated: 2026-11-28
 sources:
   - titre: "L'atteinte de la bouddhéité en cette existence"
     auteur: "Nichiren Daishonin"

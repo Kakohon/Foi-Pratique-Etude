@@ -1,9 +1,8 @@
 ---
 title: "Les écrits de Nichiren Daishonin : présentation et méthode de lecture"
-description: "Le Gosho — lettres et traités de Nichiren — est la source de l'enseignement. Cette page présente les écrits, propose une sélection pour débuter et une méthode de lecture progressive."
+description: "Le Gosho, lettres et traités de Nichiren, est la source de l'enseignement. Cette page présente les écrits et une sélection pour débuter."
 level: intermédiaire
 order: 3
-updated: 2026-11-28
 sources:
   - titre: "The Writings of Nichiren Daishonin (WND)"
     reference: "nichirenlibrary.org"

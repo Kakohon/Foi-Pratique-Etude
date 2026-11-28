@@ -1,16 +1,15 @@
 ---
-title: '« Nam-myoho-renge-kyo : signification et pratique »'
+title: "Nam-myoho-renge-kyo : sens et premiers pas"
 description: Une introduction au daimoku, à ses composantes et à une pratique libre de toute promesse magique.
 level: débutant
 order: 5
-updated: 2026-11-28
 sources:
   - titre: The Writings of Nichiren Daishonin
     auteur: Nichiren
-    reference: Édition anglaise SGI, références spécifiques à vérifier avant citation
+    reference: Édition anglaise SGI (WND) — voir les références exactes dans l’édition
   - titre: SGI — Nichiren Buddhism
     auteur: Soka Gakkai International
-    reference: Ressources officielles de présentation (liens à valider)
+    reference: Ressources officielles de présentation (SGI)
 ---
 
 ## En une phrase

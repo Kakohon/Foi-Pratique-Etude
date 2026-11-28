@@ -1,9 +1,8 @@
 ---
 title: "Conseils de sécurité, de respect et de bienveillance"
-description: "La pratique se vit dans un cadre de sécurité, de respect et de bienveillance. Cette page rappelle les limites éthiques, la protection des personnes et l'orientation vers les professionnels compétents."
+description: "La pratique se vit dans un cadre de sécurité, de respect et de bienveillance. Cette page rappelle les limites éthiques, la protection des personnes."
 level: débutant
 order: 13
-updated: 2026-11-28
 sources:
   - titre: "Réflexion éditoriale de la rédaction"
     reference: "Foi, Pratique et Étude"

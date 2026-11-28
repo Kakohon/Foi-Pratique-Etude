@@ -2,7 +2,7 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Breadcrumbs from '../components/Breadcrumbs.astro';
 ---
-<BaseLayout title="Mes favoris" description="Pages enregistrées localement dans votre navigateur, sans compte.">
+<BaseLayout title="Mes favoris" description="Pages enregistrées localement dans votre navigateur, sans compte." noindex={true}>
   <div class="container-narrow">
     <Breadcrumbs items={[{ label: 'Mes favoris' }]} />
     <h1>Mes favoris</h1>

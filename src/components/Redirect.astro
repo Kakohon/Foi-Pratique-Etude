@@ -1,0 +1,20 @@
+---
+// Page de redirection statique (URL fusionnée) : canonical + meta refresh + lien visible.
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { withBase } from '../lib/utils';
+interface Props { to: string; title: string }
+const { to, title } = Astro.props;
+const target = withBase(to);
+const canonical = new URL(target, Astro.site ?? 'https://kakohon.github.io').href;
+---
+<BaseLayout title={`${title} — page déplacée`} description={`Cette page a été fusionnée. Contenu à jour : ${title}.`} noindex={true} canonicalUrl={canonical}>
+  <div class="container-narrow">
+    <h1>Cette page a été fusionnée</h1>
+    <p class="lead">Le contenu de cette adresse est désormais réuni dans une page unique, plus complète :</p>
+    <p><a class="btn btn-primary" href={target}>{title}</a></p>
+    <p class="notice">Si vous n’êtes pas redirigé automatiquement, suivez le lien ci-dessus. <a href={canonical}>Adresse permanente</a>.</p>
+  </div>
+  <script is:inline define:vars={{ target }}>
+    window.location.replace(target);
+  </script>
+</BaseLayout>

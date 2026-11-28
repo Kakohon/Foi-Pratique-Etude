@@ -3,7 +3,6 @@ title: "Étape 5 — Participer à une première réunion de discussion"
 description: "Cinquième étape : découvrir la réunion de discussion, comment elle se déroule, et y participer librement, en observateur si vous le souhaitez."
 level: débutant
 order: 5
-updated: 2026-11-28
 sources:
   - titre: "Réflexion éditoriale de la rédaction"
     reference: "Foi, Pratique et Étude"

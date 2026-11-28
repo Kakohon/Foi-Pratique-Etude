@@ -1,9 +1,8 @@
 ---
 title: "Poser de bonnes questions d'écoute"
-description: "Une banque de questions ouvertes pour accueillir, comprendre et soutenir. Des questions qui ouvrent la parole plutôt qu'elles ne la ferment, classées par situation."
+description: "Une banque de questions ouvertes pour accueillir, comprendre et soutenir. Des questions qui ouvrent la parole plutôt qu'elles ne la ferment, classées."
 level: intermédiaire
 order: 6
-updated: 2026-11-28
 sources:
   - titre: "Réflexion éditoriale de la rédaction"
     reference: "Foi, Pratique et Étude"

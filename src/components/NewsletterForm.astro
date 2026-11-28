@@ -1,16 +1,25 @@
 ---
+import { withBase } from '../lib/utils';
 const endpoint = (import.meta.env.PUBLIC_FORM_ENDPOINT as string | undefined) ?? '';
 ---
-<form data-newsletter data-endpoint={endpoint} class="card" style="cursor:default;">
-  <div class="form-field"><label for="n-email">Adresse e-mail</label><input type="email" id="n-email" name="email" required autocomplete="email" /></div>
-  <div class="form-field"><label for="n-freq">Fréquence souhaitée</label>
-    <select id="n-freq" name="frequence"><option>Encouragement quotidien</option><option>Résumé hebdomadaire</option></select>
+{endpoint ? (
+  <form data-newsletter data-endpoint={endpoint} class="card" style="cursor:default;">
+    <div class="form-field"><label for="n-email">Adresse e-mail</label><input type="email" id="n-email" name="email" required autocomplete="email" /></div>
+    <div class="form-field"><label for="n-freq">Fréquence souhaitée</label>
+      <select id="n-freq" name="frequence"><option>Encouragement quotidien</option><option>Résumé hebdomadaire</option></select>
+    </div>
+    <div class="form-field checkbox-field"><input type="checkbox" id="n-consent" name="consent" required /><label for="n-consent">Je consens explicitement à recevoir les encouragements par e-mail. Je peux me désinscrire à tout moment. Conforme à la <a href={withBase('/a-propos/confidentialite/')}>politique de confidentialité</a>.</label></div>
+    <button class="btn btn-primary" type="submit">S’abonner</button>
+    <p class="form-hint">Inscription transmise au service configuré.</p>
+    <div data-newsletter-status role="status" aria-live="polite"></div>
+  </form>
+) : (
+  <div class="callout callout-note">
+    <p class="callout-title">Newsletter en préparation</p>
+    <p>Aucun service d’e-mailing n’est encore configuré, donc aucune inscription par e-mail n’est proposée pour l’instant. En attendant, suivez les encouragements via le <a href={withBase('/rss.xml')}>flux RSS</a> ou consultez-les <a href={withBase('/encouragements/')}>en ligne</a> — sans inscription, sans suivi.</p>
+    <p>Pour être prévenu du lancement, ouvrez une <a href="https://github.com/Kakohon/Foi-Pratique-Etude/issues/new" target="_blank" rel="noopener noreferrer">issue sur GitHub</a>.</p>
   </div>
-  <div class="form-field checkbox-field"><input type="checkbox" id="n-consent" name="consent" required /><label for="n-consent">Je consens explicitement à recevoir les encouragements par e-mail. Je peux me désinscrire à tout moment. Conforme à la <a href="/a-propos/confidentialite/">politique de confidentialité</a>.</label></div>
-  <button class="btn btn-primary" type="submit">S’abonner</button>
-  <p class="form-hint">{endpoint ? 'Inscription transmise au service configuré.' : 'Aucun service d’e-mailing n’est configuré : l’envoi ouvrira votre messagerie pour confirmer votre demande. Aucune donnée n’est stockée par le site.'}</p>
-  <div data-newsletter-status role="status" aria-live="polite"></div>
-</form>
+)}
 <script>
   const form = document.querySelector<HTMLFormElement>('[data-newsletter]');
   if (form) {
@@ -26,11 +35,6 @@ const endpoint = (import.meta.env.PUBLIC_FORM_ENDPOINT as string | undefined) ??
           if (res.ok) { show('Merci ! Votre inscription est enregistrée. Vous pourrez vous désinscrire à tout moment.', true); form.reset(); }
           else show('L’inscription a échoué. Réessayez plus tard.', false);
         } catch { show('L’inscription a échoué. Vérifiez votre connexion.', false); }
-      } else {
-        const subject = encodeURIComponent('[Foi, Pratique et Étude] Inscription encouragements');
-        const body = encodeURIComponent(`E-mail : ${data.email}\nFréquence : ${data.frequence}\n\nJe consens à recevoir les encouragements.`);
-        window.location.href = `mailto:contact@foi-pratique-etude.example?subject=${subject}&body=${body}`;
-        show('Votre messagerie va s’ouvrir pour confirmer votre demande.', true);
       }
     });
   }

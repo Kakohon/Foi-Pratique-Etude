@@ -1,9 +1,8 @@
 ---
 title: "Comment accompagner un nouveau pratiquant"
-description: "Accueillir et accompagner un nouveau pratiquant demande écoute, respect et patience. Cette page donne des repères concrets pour les premiers pas, en lien avec les guides 30-60-90 jours."
+description: "Accueillir un nouveau pratiquant demande écoute, respect et patience. Des repères concrets pour les premiers pas, sans pression."
 level: intermédiaire
 order: 12
-updated: 2026-11-28
 sources:
   - titre: "Réflexion éditoriale de la rédaction"
     reference: "Foi, Pratique et Étude"

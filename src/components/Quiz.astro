@@ -4,12 +4,13 @@ interface Q { question: string; options: string[]; reponse: number; explication:
 interface Props { questions: Q[] }
 const { questions: rawQuestions } = Astro.props;
 const questions = rawQuestions.map((q) => ({ ...q, lien: withBase(q.lien) }));
+const glossaireUrl = withBase('/ressources/glossaire/');
 ---
-<div data-quiz>
+<div data-quiz data-glossaire={glossaireUrl}>
   <script type="application/json" data-quiz-data set:html={JSON.stringify(questions)} />
   <div data-quiz-body>
     <p class="notice">Un quiz bienveillant pour tester vos repères. Aucune donnée n’est envoyée : tout se passe dans votre navigateur.</p>
-    <div data-quiz-card class="encouragement-card"></div>
+    <div data-quiz-card class="encouragement-card" aria-live="polite"></div>
     <div class="hero-actions" style="margin-top:1rem;">
       <button class="btn btn-primary" data-quiz-next type="button" hidden>Question suivante</button>
       <button class="btn btn-secondary" data-quiz-restart type="button" hidden>Recommencer</button>
@@ -23,11 +24,12 @@ const questions = rawQuestions.map((q) => ({ ...q, lien: withBase(q.lien) }));
     const card = root.querySelector<HTMLElement>('[data-quiz-card]')!;
     const nextBtn = root.querySelector<HTMLButtonElement>('[data-quiz-next]')!;
     const restartBtn = root.querySelector<HTMLButtonElement>('[data-quiz-restart]')!;
+    const glossaireUrl = root.dataset.glossaire ?? '/ressources/glossaire/';
     let i = 0, score = 0, answered = false;
     function render() {
       answered = false; nextBtn.hidden = true;
       const q = data[i];
-      card.innerHTML = `<p class="notice">Question ${i + 1} / ${data.length}</p><h3 style="margin-top:0.25rem;">${q.question}</h3><div class="quiz-options" style="display:grid;gap:0.5rem;margin-top:1rem;"></div><div data-quiz-feedback></div>`;
+      card.innerHTML = `<p class="notice">Question ${i + 1} / ${data.length}</p><h3 style="margin-top:0.25rem;">${q.question}</h3><div class="quiz-options" style="display:grid;gap:0.5rem;margin-top:1rem;"></div><div data-quiz-feedback role="status" aria-live="polite"></div>`;
       const opts = card.querySelector('.quiz-options')!;
       q.options.forEach((opt: string, idx: number) => {
         const b = document.createElement('button');
@@ -38,7 +40,7 @@ const questions = rawQuestions.map((q) => ({ ...q, lien: withBase(q.lien) }));
           const correct = idx === q.reponse; if (correct) score++;
           [...opts.children].forEach((el, j) => {
             const btn = el as HTMLButtonElement; btn.disabled = true;
-            if (j === q.reponse) { btn.style.borderColor = 'var(--gold)'; btn.style.background = 'var(--gold-soft)'; }
+            if (j === q.reponse) { btn.style.borderColor = 'var(--gold-strong)'; btn.style.background = 'var(--gold-soft)'; }
             else if (j === idx) { btn.style.borderColor = 'var(--accent)'; }
           });
           const fb = card.querySelector('[data-quiz-feedback]')!;
@@ -52,7 +54,7 @@ const questions = rawQuestions.map((q) => ({ ...q, lien: withBase(q.lien) }));
     nextBtn.addEventListener('click', () => {
       if (i + 1 < data.length) { i++; render(); }
       else {
-        card.innerHTML = `<h3 style="margin-top:0;">Votre résultat : ${score} / ${data.length}</h3><p>${score === data.length ? 'Excellent ! Vos repères sont solides.' : 'Continuez à votre rythme : l’étude est un chemin, pas une compétition.'}</p><p class="mb-0"><a href="/ressources/glossaire/">Réviser le glossaire →</a></p>`;
+        card.innerHTML = `<h3 style="margin-top:0;">Votre résultat : ${score} / ${data.length}</h3><p>${score === data.length ? 'Excellent ! Vos repères sont solides.' : 'Continuez à votre rythme : l’étude est un chemin, pas une compétition.'}</p><p class="mb-0"><a href="${glossaireUrl}">Réviser le glossaire →</a></p>`;
         nextBtn.hidden = true; restartBtn.hidden = false;
       }
     });

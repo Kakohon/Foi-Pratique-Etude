@@ -86,7 +86,7 @@ H1 (nom + dates) + lead
 ```
 [Fil d'Ariane] H1 + lead (non officiel, orientation)
 [Formulaire : nom · e-mail · sujet (select) · message · case consentement · Envoyer]
-[Note : mailto si pas d'endpoint / service configuré sinon]
+[Note : le formulaire de contact compose un message et renvoie vers les issues GitHub ; la newsletter est masquée sans endpoint configuré]
 [Statut d'envoi (live)]
 [Encart : trouver un groupe via SGI officielle]
 [Encart important : pas de données sensibles ; urgence → professionnels]

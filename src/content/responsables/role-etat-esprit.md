@@ -1,9 +1,8 @@
 ---
 title: "Rôle et état d'esprit du responsable"
-description: "Le responsable dans la SGI n'est ni un chef ni un expert : c'est un serviteur qui accueille, écoute et encourage. Cette page pose l'état d'esprit juste : humilité, respect, responsabilité et bienveillance."
+description: "Le responsable dans la SGI n'est ni un chef ni un expert : c'est un serviteur qui accueille, écoute et encourage. Cette page pose l'état d'esprit."
 level: intermédiaire
 order: 1
-updated: 2026-11-28
 sources:
   - titre: "Réflexion éditoriale de la rédaction"
     reference: "Foi, Pratique et Étude"

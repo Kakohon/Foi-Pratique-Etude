@@ -1,9 +1,8 @@
 ---
 title: "Ligne éditoriale"
-description: "Ton, principes et règles de rédaction du site : chaleureux, clair, respectueux, rigoureux, non prosélyte et sourcé. Ce qui est évité et ce qui est mis en avant."
+description: "Ton, principes et règles de rédaction du site : chaleureux, clair, respectueux, rigoureux, non prosélyte et sourcé. Ce qui est évité et ce qui est."
 level: débutant
 order: 3
-updated: 2026-11-28
 sources:
   - titre: "Charte éditoriale du projet"
     reference: "docs/charte-editoriale.md (dépôt GitHub)"

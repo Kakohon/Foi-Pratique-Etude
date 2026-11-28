@@ -1,9 +1,8 @@
 ---
-title: '« Ichinen Sanzen : guide complet pour débutants »'
+title: "Ichinen Sanzen : trois mille mondes dans un instant de vie"
 description: Une vision de la réalité où chaque instant de vie est complexe, relationnel et porteur de possibilités.
 level: approfondissement
 order: 3
-updated: 2026-11-28
 sources:
   - titre: The Record of the Orally Transmitted Teachings
     auteur: Nichiren

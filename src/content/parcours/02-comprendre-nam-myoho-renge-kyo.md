@@ -3,7 +3,6 @@ title: "Étape 2 — Comprendre Nam-myoho-renge-kyo"
 description: "Deuxième étape : comprendre ce que signifie la récitation de Nam-myoho-renge-kyo, ce qu'elle vise et ce qu'elle ne promet pas."
 level: débutant
 order: 2
-updated: 2026-11-28
 sources:
   - titre: "L'atteinte de la bouddhéité en cette existence"
     auteur: "Nichiren Daishonin"

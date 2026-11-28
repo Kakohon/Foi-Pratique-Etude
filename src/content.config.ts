@@ -8,12 +8,22 @@ const sourceSchema = z.object({
   url: z.string().optional(),
 });
 
+// Statut de relecture : honnête par défaut (en cours), jamais « relu » sans date et rôle.
+const reviewSchema = z.object({
+  status: z.enum(['brouillon', 'en-relecture', 'relu']).default('en-relecture'),
+  by: z.string().optional(),
+  date: z.string().optional(),
+});
+
 const articleSchema = z.object({
   title: z.string(),
   description: z.string(),
   level: z.enum(['débutant', 'intermédiaire', 'approfondissement']).default('débutant'),
   order: z.number().default(0),
+  // Date réelle de dernière modification (optionnelle). Ne pas renseigner sans
+  // modification effective : l'affichage est supprimé tant qu'elle est absente.
   updated: z.coerce.date().optional(),
+  review: reviewSchema.optional(),
   sources: z.array(sourceSchema).default([]),
   draft: z.boolean().default(false),
 });
@@ -29,6 +39,7 @@ export const collections = {
   foi: mdCollection('foi'),
   pratique: mdCollection('pratique'),
   etude: mdCollection('etude'),
+  transmission: mdCollection('transmission'),
   responsables: mdCollection('responsables'),
   presidents: mdCollection('presidents'),
   'sutra-du-lotus': mdCollection('sutra-du-lotus'),

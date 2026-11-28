@@ -1,9 +1,8 @@
 ---
 title: "Politique de sources et de validation"
-description: "Comment le site sélectionne, vérifie et cite ses sources : distinction des niveaux de texte, traductions de travail, validation avant publication et respect des droits d'auteur."
+description: "Comment le site sélectionne, vérifie et cite ses sources : niveaux de texte, traductions de travail et validation avant publication."
 level: débutant
 order: 4
-updated: 2026-11-28
 sources:
   - titre: "The Writings of Nichiren Daishonin (WND)"
     reference: "nichirenlibrary.org"

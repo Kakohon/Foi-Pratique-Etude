@@ -1,9 +1,8 @@
 ---
 title: "Questions de réflexion pour les réunions de groupe"
-description: "Une banque de questions ouvertes pour animer l'étude et le partage en réunion de discussion. Classées par thème, pour ouvrir un dialogue vrai plutôt qu'un cours magistral."
+description: "Une banque de questions ouvertes pour animer l'étude et le partage en réunion de discussion. Classées par thème, pour ouvrir un dialogue vrai plutôt."
 level: intermédiaire
 order: 7
-updated: 2026-11-28
 sources:
   - titre: "Réflexion éditoriale de la rédaction"
     reference: "Foi, Pratique et Étude"

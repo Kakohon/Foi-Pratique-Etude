@@ -3,7 +3,6 @@ title: "Étape 3 — Apprendre à réciter le Gongyo"
 description: "Troisième étape : découvrir le Gongyo, sa structure, et commencer à l'apprendre pas à pas, à votre rythme, avec le livret officiel."
 level: débutant
 order: 3
-updated: 2026-11-28
 sources:
   - titre: "La récitation des chapitres « Moyens opportuns » et « Durée de la vie »"
     auteur: "Nichiren Daishonin"
