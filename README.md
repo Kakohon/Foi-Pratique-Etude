@@ -20,6 +20,7 @@ npm run build      # build statique dans dist/
 npm run preview    # prévisualiser le build
 npm run validate   # valider les données JSON
 npm run check:output  # vérifications techniques post-build
+npm run preflight  # diagnostic d'environnement (à lancer si un build échoue)
 npm test           # validate + build + check:output
 ```
 
@@ -66,16 +67,40 @@ npm test           # validate + build + check:output
 
 Le site est statique : déployable sur **Netlify**, **Vercel** ou **GitHub Pages**.
 
-### Netlify / Vercel (recommandé, racine `/`)
+### Vercel (recommandé, racine `/`)
+
+Le fichier `vercel.json` à la racine fixe la configuration : framework `astro`, `npm ci`, `npm run build`, sortie `dist`, `BASE_PATH=/`.
+
+- **Aucune variable n'est obligatoire.** L'URL de production est détectée automatiquement (`VERCEL_PROJECT_PRODUCTION_URL`) et sert de canonical, d'`og:url` et de base au sitemap.
+- Pour forcer une origine (domaine personnalisé, aperçus), définir `SITE_URL=https://votre-domaine` dans *Settings → Environment Variables*. La valeur est normalisée : `mon-site.vercel.app`, `https://mon-site.vercel.app` et `https://mon-site.vercel.app/` donnent le même résultat, et une valeur inutilisable est ignorée avec un avertissement plutôt que de faire échouer le build.
+- Ne définir `BASE_PATH` que si le site est servi sous un sous-chemin (ce n'est pas le cas sur Vercel).
+
+Cas d'échec les plus fréquents, et leur symptôme :
+
+| Symptôme dans le log Vercel | Cause | Correction |
+|---|---|---|
+| `! site: Invalid url` | `SITE_URL` saisi sans `https://` | Corrigé automatiquement depuis cette version ; vérifier quand même la variable |
+| Canonical et sitemap pointant vers `kakohon.github.io` | Aucune URL fournie hors Vercel (aperçu local, autre CI) | Définir `SITE_URL`, ou construire sur Vercel pour la détection automatique |
+| Liens internes en `/Foi-Pratique-Etude/…` | `BASE_PATH` resté à la valeur GitHub Pages | Mettre `BASE_PATH=/` sur Vercel (`vercel.json` le fait déjà) |
+| `npm ci` en échec | `package-lock.json` désynchronisé de `package.json` | `npm install` en local puis commit du lockfile |
+| Build tué (mémoire) | Image ou dépendance lourde | `vercel.json` fixe déjà `NODE_OPTIONS=--max-old-space-size=4096` |
+
+### Netlify
+
 - Build : `npm run build` — Dossier de publication : `dist`.
-- Variables : `SITE_URL=https://votre-domaine` (optionnel).
+- Variable facultative : `SITE_URL=https://votre-domaine`.
+
+### Diagnostic
+
+`npm run preflight` affiche l'environnement réel (Node, plateforme), les variables de build, l'URL canonique résolue, la validité des 8 fichiers JSON et la présence des dépendances. À lancer en premier si un build échoue sur une plateforme : la sortie dit quoi corriger.
 
 ### GitHub Pages (sous-chemin projet)
+
 Le workflow `.github/workflows/deploy.yml` est fourni. Pour un site projet `https://<user>.github.io/Foi-Pratique-Etude` :
 - Variables : `SITE_URL=https://<user>.github.io` et `BASE_PATH=/Foi-Pratique-Etude`.
 - La base est appliquée à la construction : `withBase()` pour les liens des composants, plugin `remarkBase()` pour les liens Markdown. Aucune réécriture du HTML après coup (l'ancien `apply-base.mjs` a été supprimé : il doublait le préfixe).
+- **Pages doit être activé dans *Settings → Pages → Source : GitHub Actions***, sinon l'étape `configure-pages` échoue avec `Get Pages site failed`.
 - Vérification rapide : `SITE_URL=https://<user>.github.io BASE_PATH=/Foi-Pratique-Etude npm run build`, puis chercher `/Foi-Pratique-Etude/Foi-Pratique-Etude/` dans `dist/` (doit être vide).
-- Activer Pages via « GitHub Actions » dans les paramètres du dépôt.
 
 ## Formulaires et analytics
 
