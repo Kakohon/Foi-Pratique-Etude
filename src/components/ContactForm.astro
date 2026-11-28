@@ -18,6 +18,7 @@ const subjects = [
   'Autre demande',
 ];
 ---
+{endpoint ? (
 <form
   data-contact
   data-endpoint={endpoint}
@@ -121,6 +122,22 @@ const subjects = [
   </p>
   <div data-contact-status role="status" aria-live="polite"></div>
 </form>
+) : (
+<div class="callout callout-warning" role="note">
+  <p class="callout-title">Formulaire bientôt disponible</p>
+  <p>
+    Le formulaire sera activé dès qu’un canal de réponse <strong>privé</strong> sera configuré.
+    En attendant, nous ne collectons ni adresse e-mail, ni téléphone, ni ville : GitHub Issues est
+    un espace <strong>public</strong>, visible par tous, et ne doit jamais servir à transmettre des
+    coordonnées personnelles.
+  </p>
+  <p class="mb-0">
+    Pour une question générale ou une correction de contenu (sans donnée personnelle), vous pouvez
+    ouvrir une <a href={issuesUrl} target="_blank" rel="noopener noreferrer">issue publique sur GitHub</a>.
+    Pour une demande personnelle, patientez : nous ne voulons pas que vos coordonnées soient exposées.
+  </p>
+</div>
+)}
 
 <script>
   const form = document.querySelector<HTMLFormElement>('[data-contact]');
