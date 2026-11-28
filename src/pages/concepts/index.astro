@@ -1,0 +1,15 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import ArticleCard from '../../components/ArticleCard.astro';
+import { getCollection } from 'astro:content';
+import { withBase } from '../../lib/utils';
+const entries = (await getCollection('concepts')).filter((e) => !e.data.draft).sort((a,b) => a.data.order-b.data.order);
+---
+<BaseLayout title="Comprendre en profondeur" description="Guides progressifs sur les Dix Tels, les Dix Mondes, Ichinen Sanzen, les Neuf Consciences et Nam-myoho-renge-kyo.">
+  <section class="section"><div class="container">
+    <p class="eyebrow">Étude progressive</p><h1>Comprendre en profondeur</h1>
+    <p class="lead">Des repères pour étudier des concepts bouddhiques avec curiosité, prudence et respect des sources. Les fiches sont des introductions éditoriales, non des textes doctrinaux officiels.</p>
+    <div class="card-grid">{entries.map((entry) => <a class="card" href={withBase(`/concepts/${entry.id}/`)}><span class="badge badge-debutant">{entry.data.level}</span><h2>{entry.data.title}</h2><p>{entry.data.description}</p><span class="card-link">Lire le guide →</span></a>)}</div>
+    <aside class="callout callout-warning"><p><strong>À garder en tête :</strong> les traductions et interprétations varient selon les traditions et les éditions. Vérifiez les références, et ne substituez pas ces contenus à l’accompagnement humain ou professionnel.</p></aside>
+  </div></section>
+</BaseLayout>

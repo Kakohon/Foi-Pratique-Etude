@@ -32,6 +32,7 @@ export const collections = {
   responsables: mdCollection('responsables'),
   presidents: mdCollection('presidents'),
   'sutra-du-lotus': mdCollection('sutra-du-lotus'),
+  concepts: mdCollection('concepts'),
   parcours: mdCollection('parcours'),
   'a-propos': mdCollection('a-propos'),
 };
