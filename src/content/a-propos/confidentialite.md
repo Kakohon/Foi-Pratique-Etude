@@ -22,7 +22,7 @@ Le **formulaire de contact** demande un consentement explicite avant l'envoi. Le
 
 Aucun champ de santé, d'opinion ou de religion n'est demandé.
 
-**Sans service de formulaire configuré** (situation actuelle), rien n'est transmis à notre serveur : le message est assemblé **sur votre appareil**, copié dans votre presse-papiers, et un onglet GitHub Issues s'ouvre pour que vous le colliez vous-même. Aucune donnée n'est stockée par le site, et le presse-papiers peut être vidé à tout moment.
+**Sans service de formulaire configuré** (situation actuelle), le formulaire n'est pas affiché : aucune coordonnée n'est demandée ni collectée. GitHub Issues est un espace **public** ; il ne doit pas être utilisé pour transmettre un e-mail, un téléphone ou une ville.
 
 **Si un service de formulaire est configuré** (`PUBLIC_FORM_ENDPOINT`), les données sont transmises à ce prestataire selon sa propre politique de confidentialité ; l'éditeur doit alors le documenter ici.
 

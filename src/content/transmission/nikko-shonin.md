@@ -31,8 +31,8 @@ sources:
 | 1257-1282 | Disciple ; il gagne des fidèles dans les provinces de Suruga, Kai et Izu |
 | 8 octobre 1282 | Désigné, avec cinq autres, parmi les six disciples aînés (*roku rosō*) |
 | 1282-1285 | Veille sur la tombe de Nichiren au Mont Minobu ; il y assume la charge de la communauté |
-| vers 1291 | S'installe à Omosu (Suruga) et forme ses disciples |
 | 1290 | Fondation du temple Taiseki-ji par le seigneur Nanjō Tokimitsu, pour lui |
+| vers 1291 | S'installe à Omosu (Suruga) et forme ses disciples |
 | 7 février 1333 | Décès à 86 ans ; son disciple Nichimoku lui succède |
 
 Les dates anciennes varient d'une source à l'autre et certains documents invoqués pour sa succession sont discutés par les historiens : c'est une raison de plus pour ne pas les présenter comme des certitudes.
@@ -46,7 +46,7 @@ Il a aussi organisé la vie religieuse du Mont Minobu et la formation des discip
 ## Ce que les traditions disent de lui
 
 - **Les écoles issues de sa lignée** (Nichiren Shōshū, et par héritage la pratique de la Soka Gakkai) le considèrent comme le successeur légitime de Nichiren, en s'appuyant sur des documents dits de transmission.
-- **D'autres écoles de Nichiren** (Nichiren Shū notamment, issue de la lignée de Nikkō Minobu par Nikō) reconnaissent son importance historique mais contestent cette lecture exclusive de la succession.
+- **D'autres écoles de Nichiren** (dont la Nichiren Shū, qui se rattache à d'autres disciples aînés et au Mont Minobu) reconnaissent son importance historique mais contestent cette lecture exclusive de la succession.
 
 Ce site présente la pratique telle qu'elle est vécue dans la SGI. Il n'a pas à trancher ces questions : il les signale, avec leurs sources, pour que chacun puisse lire sans être surpris par des versions divergentes.
 
