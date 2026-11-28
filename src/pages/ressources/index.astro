@@ -1,0 +1,42 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import { withBase } from '../../lib/utils';
+const cards = [
+  { href: '/ressources/glossaire/', title: 'Glossaire', desc: '50 termes essentiels du bouddhisme de Nichiren, filtrables.' },
+  { href: '/ressources/faq/', title: 'FAQ', desc: 'Questions fréquentes sur la foi, la pratique et le site.' },
+  { href: '/ressources/livres/', title: 'Bibliothèque', desc: 'Livres essentiels et ressources officielles, par niveau.' },
+  { href: '/ressources/plans/', title: 'Plans 7·30·90 jours', desc: 'Plans de lecture et de pratique progressifs.' },
+  { href: '/ressources/telechargements/', title: 'Fiches à imprimer', desc: 'Fiches Gongyo, étude, réunion, suivi nouveau pratiquant.' },
+  { href: '/nichiren/', title: 'Chronologie de Nichiren', desc: 'La vie de Nichiren en 14 étapes interactives.' },
+  { href: '/etude/histoire-soka-gakkai-sgi/', title: 'Chronologie de la SGI', desc: 'Repères historiques de 1930 à aujourd’hui.' },
+  { href: '/encouragements/', title: 'Encouragements', desc: '30 encouragements quotidiens sourcés.' },
+  { href: '/contact/', title: 'Contact & accompagnement', desc: 'Poser une question ou être orienté vers un groupe.' },
+  { href: '/newsletter/', title: 'Newsletter', desc: 'Recevoir les encouragements par e-mail (consentement).' },
+];
+const official = [
+  { title: 'Soka Gakkai France', url: 'https://www.soka-bouddhisme.fr/', desc: 'Site officiel francophone : philosophie, ressources, contact.' },
+  { title: 'Soka Gakkai International', url: 'https://www.sokaglobal.org/', desc: 'Site officiel international : histoire, étude, paix.' },
+  { title: 'Nichiren Buddhism Library', url: 'https://www.nichirenlibrary.org/en/', desc: 'Écrits de Nichiren, Sutra du Lotus, dictionnaire (anglais).' },
+  { title: 'Daisaku Ikeda (site officiel)', url: 'https://www.daisakuikeda.org/', desc: 'Œuvres, dialogues et propositions pour la paix.' },
+];
+---
+<BaseLayout title="Ressources" description="Glossaire, FAQ, bibliothèque, chronologies, plans, fiches à imprimer, sources officielles, contact et newsletter.">
+  <div class="container">
+    <Breadcrumbs items={[{ label: 'Ressources' }]} />
+    <h1>Ressources</h1>
+    <p class="lead">Tout pour accompagner la découverte, la pratique et l'étude — et orienter vers les sources officielles et la communauté humaine.</p>
+    <div class="card-grid">
+      {cards.map((c) => <a class="card" href={withBase(c.href)}><h3>{c.title}</h3><p>{c.desc}</p><span class="card-link">Ouvrir →</span></a>)}
+    </div>
+    <h2>Sources officielles de la SGI</h2>
+    <p>Ce site est indépendant. Pour la doctrine, les publications et l'accompagnement, référez-vous toujours aux sources officielles :</p>
+    <div class="card-grid">
+      {official.map((o) => <a class="card" href={o.url} target="_blank" rel="noopener noreferrer"><h3>{o.title}</h3><p>{o.desc}</p><span class="card-link">Site officiel ↗</span></a>)}
+    </div>
+    <div class="callout callout-note">
+      <p class="callout-title">Annuaire des groupes locaux</p>
+      <p>Ce site ne publie pas d'annuaire des groupes locaux, faute d'autorisation organisationnelle. Pour trouver un groupe, contactez la <a href="https://www.soka-bouddhisme.fr/" target="_blank" rel="noopener noreferrer">Soka Gakkai France</a> ou la SGI de votre pays, ou utilisez notre <a href={withBase('/contact/')}>formulaire de contact</a> pour être orienté.</p>
+    </div>
+  </div>
+</BaseLayout>

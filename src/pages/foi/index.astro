@@ -1,0 +1,7 @@
+---
+import SectionIndex from '../../components/SectionIndex.astro';
+import { sortedEntries } from '../../lib/paths';
+const entries = await sortedEntries('foi');
+const section = { id: 'foi', title: 'Foi', href: '/foi/', description: 'Comprendre le sens de la foi, le Gohonzon, les dix états de vie, le karma et le message de Nichiren.' };
+---
+<SectionIndex section={section} entries={entries} />

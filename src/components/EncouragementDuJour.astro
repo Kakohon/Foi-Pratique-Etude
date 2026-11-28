@@ -1,0 +1,41 @@
+---
+import encouragements from '../data/encouragements.json';
+import { withBase } from '../lib/utils';
+const data = encouragements.map((x) => ({ ...x, lien: { ...x.lien, href: withBase(x.lien.href) } }));
+const first = data[0];
+---
+<section class="encouragement-card" data-encouragement aria-live="polite">
+  <span class="encouragement-label" data-enc-label>{first.type === 'citation' ? 'Citation vérifiée' : 'Réflexion éditoriale'}</span>
+  <p class="encouragement-quote" data-enc-quote>« {first.citation} »</p>
+  <p class="encouragement-source" data-enc-source>
+    {first.auteur}{first.source ? ` — ${first.source.ouvrage}, ${first.source.reference}` : ''}
+  </p>
+  <p data-enc-explication>{first.explication}</p>
+  <div class="callout callout-note" style="margin:1rem 0;">
+    <p class="callout-title">À méditer</p>
+    <p data-enc-question>{first.question}</p>
+  </div>
+  <p><strong>Aujourd’hui :</strong> <span data-enc-action>{first.action}</span></p>
+  <p class="mb-0"><a data-enc-link href={withBase(first.lien.href)}>{first.lien.label} →</a> · <a href={withBase('/encouragements/')}>Tous les encouragements</a></p>
+  <script type="application/json" data-enc-data set:html={JSON.stringify(data)} />
+</section>
+<script>
+  const root = document.querySelector<HTMLElement>('[data-encouragement]');
+  if (root) {
+    const dataEl = root.querySelector<HTMLScriptElement>('[data-enc-data]');
+    const items = dataEl ? JSON.parse(dataEl.textContent ?? '[]') : [];
+    if (items.length) {
+      const day = Math.floor(Date.now() / 86400000);
+      const e = items[day % items.length];
+      const set = (sel: string, txt: string) => { const el = root.querySelector(sel); if (el) el.textContent = txt; };
+      set('[data-enc-label]', e.type === 'citation' ? 'Citation vérifiée' : 'Réflexion éditoriale');
+      set('[data-enc-quote]', `« ${e.citation} »`);
+      set('[data-enc-source]', e.auteur + (e.source ? ` — ${e.source.ouvrage}, ${e.source.reference}` : ''));
+      set('[data-enc-explication]', e.explication);
+      set('[data-enc-question]', e.question);
+      set('[data-enc-action]', e.action);
+      const link = root.querySelector<HTMLAnchorElement>('[data-enc-link]');
+      if (link) { link.href = e.lien.href; link.textContent = `${e.lien.label} →`; }
+    }
+  }
+</script>

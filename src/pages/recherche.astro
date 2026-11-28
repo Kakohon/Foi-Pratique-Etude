@@ -1,0 +1,54 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import { withBase } from '../lib/utils';
+const indexUrl = withBase('/search-index.json');
+---
+<BaseLayout title="Recherche" description="Recherche globale dans Foi, Pratique et Étude : pages, termes, questions.">
+  <div class="container-narrow">
+    <Breadcrumbs items={[{ label: 'Recherche' }]} />
+    <h1>Recherche</h1>
+    <p class="lead">Cherchez une page, un terme ou une question. La recherche se fait entièrement dans votre navigateur.</p>
+    <div class="search-input-wrap">
+      <span class="search-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></span>
+      <input type="search" id="search-input" placeholder="Rechercher une page, un terme, une question…" aria-label="Rechercher" autofocus />
+    </div>
+    <p class="notice" id="search-count" role="status" aria-live="polite"></p>
+    <div id="search-results"></div>
+  </div>
+</BaseLayout>
+<script define:vars={{ indexUrl }}>
+  const norm = (s) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+  const input = document.getElementById('search-input');
+  const results = document.getElementById('search-results');
+  const count = document.getElementById('search-count');
+  let index = [];
+  const sectionNames = { foi: 'Foi', pratique: 'Pratique', etude: 'Étude', responsables: 'Responsables', presidents: 'Présidents', 'sutra-du-lotus': 'Sutra du Lotus', parcours: 'Parcours', 'a-propos': 'À propos', nichiren: 'Nichiren', encouragements: 'Encouragements', ressources: 'Ressources' };
+  fetch(indexUrl).then((r) => r.json()).then((d) => { index = d; search(); }).catch(() => { count.textContent = 'Index de recherche indisponible.'; });
+  function esc(s) { return s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c])); }
+  function highlight(text, terms) {
+    let out = esc(text);
+    terms.forEach((t) => { if (t.length < 3) return; const re = new RegExp('(' + t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + ')', 'gi'); out = out.replace(re, '<mark>$1</mark>'); });
+    return out;
+  }
+  function search() {
+    const q = norm(input.value.trim());
+    const terms = q.split(/\s+/).filter(Boolean);
+    if (!terms.length) { results.innerHTML = ''; count.textContent = `${index.length} pages indexées. Tapez un mot pour commencer.`; return; }
+    const scored = index.map((item) => {
+      const title = norm(item.title), desc = norm(item.description), text = norm(item.text || '');
+      let score = 0;
+      terms.forEach((t) => {
+        if (title.includes(t)) score += 10;
+        if (desc.includes(t)) score += 4;
+        if (text.includes(t)) score += 1;
+      });
+      return { item, score };
+    }).filter((x) => x.score > 0).sort((a, b) => b.score - a.score).slice(0, 20);
+    count.textContent = `${scored.length} résultat${scored.length > 1 ? 's' : ''}`;
+    if (!scored.length) { results.innerHTML = '<p class="notice">Aucun résultat. Essayez un autre mot, par exemple « gongyo », « karma » ou « réunion ».</p>'; return; }
+    results.innerHTML = scored.map(({ item }) => `<a class="search-result" href="${item.url}"><span class="result-section">${sectionNames[item.section] || item.section}</span><h3>${highlight(item.title, terms)}</h3><p>${highlight(item.description, terms)}</p></a>`).join('');
+  }
+  let timer;
+  input.addEventListener('input', () => { clearTimeout(timer); timer = setTimeout(search, 150); });
+</script>

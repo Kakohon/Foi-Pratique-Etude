@@ -1,0 +1,13 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import Journal from '../../components/Journal.astro';
+---
+<BaseLayout title="Journal de pratique personnel" description="Journal personnel : gratitude, réflexion, objectifs, apprentissages et actions. Stocké uniquement dans votre navigateur, sans compte.">
+  <div class="container-narrow">
+    <Breadcrumbs items={[{ label: 'Pratique', href: '/pratique/' }, { label: 'Journal' }]} />
+    <h1>Journal de pratique</h1>
+    <p class="lead">Un espace personnel pour déposer gratitude, réflexion, objectifs, apprentissages et actions. Rien n'est envoyé : tout reste dans votre navigateur.</p>
+    <Journal />
+  </div>
+</BaseLayout>

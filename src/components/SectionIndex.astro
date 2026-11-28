@@ -1,0 +1,24 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Breadcrumbs from './Breadcrumbs.astro';
+import ArticleCard from './ArticleCard.astro';
+import type { CollectionEntry } from 'astro:content';
+interface Props {
+  section: { id: string; title: string; href: string; description: string };
+  entries: CollectionEntry<any>[];
+  intro?: string;
+}
+const { section, entries, intro } = Astro.props;
+---
+<BaseLayout title={section.title} description={section.description}>
+  <div class="container">
+    <Breadcrumbs items={[{ label: section.title }]} />
+    <h1>{section.title}</h1>
+    <p class="lead">{intro ?? section.description}</p>
+    <div class="card-grid">
+      {entries.map((e) => (
+        <ArticleCard href={`${section.href}${e.id}/`} title={e.data.title} description={e.data.description} level={e.data.level} />
+      ))}
+    </div>
+  </div>
+</BaseLayout>

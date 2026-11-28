@@ -1,0 +1,770 @@
+{
+  "7": [
+    {
+      "jour": 1,
+      "titre": "Découvrir l'essentiel",
+      "action": "Lire la présentation du bouddhisme de Nichiren, sans rien décider.",
+      "lien": "/parcours/01-decouvrir/"
+    },
+    {
+      "jour": 2,
+      "titre": "Comprendre Nam-myoho-renge-kyo",
+      "action": "Lire ce que signifie la récitation et ce qu'elle n'est pas.",
+      "lien": "/parcours/02-comprendre-nam-myoho-renge-kyo/"
+    },
+    {
+      "jour": 3,
+      "titre": "Première récitation",
+      "action": "Réciter Nam-myoho-renge-kyo 3 minutes, calmement, sans objectif de performance.",
+      "lien": "/pratique/comment-reciter-nam-myoho-renge-kyo/"
+    },
+    {
+      "jour": 4,
+      "titre": "Découvrir le Gongyo",
+      "action": "Lire la structure du Gongyo et écouter un pratiquant le réciter.",
+      "lien": "/pratique/apprendre-le-gongyo/"
+    },
+    {
+      "jour": 5,
+      "titre": "Un mini-rituel",
+      "action": "Choisir un moment matin et soir pour 3 minutes de récitation.",
+      "lien": "/pratique/routine-durable/"
+    },
+    {
+      "jour": 6,
+      "titre": "Préparer une première réunion",
+      "action": "Lire comment se déroule une réunion de discussion, sans engagement.",
+      "lien": "/parcours/05-premiere-reunion/"
+    },
+    {
+      "jour": 7,
+      "titre": "Bilan et gratitude",
+      "action": "Noter dans le journal ce que cette semaine a apporté, et une gratitude.",
+      "lien": "/pratique/journal/"
+    }
+  ],
+  "30": [
+    {
+      "jour": 1,
+      "titre": "Découvrir",
+      "action": "Lire la présentation générale.",
+      "lien": "/parcours/01-decouvrir/"
+    },
+    {
+      "jour": 2,
+      "titre": "Nam-myoho-renge-kyo",
+      "action": "Comprendre le sens de la récitation.",
+      "lien": "/parcours/02-comprendre-nam-myoho-renge-kyo/"
+    },
+    {
+      "jour": 3,
+      "titre": "Réciter",
+      "action": "3 minutes de daimoku, tranquillement.",
+      "lien": "/pratique/comment-reciter-nam-myoho-renge-kyo/"
+    },
+    {
+      "jour": 4,
+      "titre": "Le Gongyo",
+      "action": "Lire la structure et le rythme.",
+      "lien": "/pratique/apprendre-le-gongyo/"
+    },
+    {
+      "jour": 5,
+      "titre": "Routine",
+      "action": "Fixer un moment matin et soir.",
+      "lien": "/pratique/routine-durable/"
+    },
+    {
+      "jour": 6,
+      "titre": "La foi",
+      "action": "Lire ce que signifie la foi.",
+      "lien": "/foi/qu-est-ce-que-la-foi/"
+    },
+    {
+      "jour": 7,
+      "titre": "Bilan 1",
+      "action": "Noter une gratitude et une question.",
+      "lien": "/pratique/journal/"
+    },
+    {
+      "jour": 8,
+      "titre": "Le Gohonzon",
+      "action": "Comprendre sa signification et le respect.",
+      "lien": "/foi/gohonzon/"
+    },
+    {
+      "jour": 9,
+      "titre": "Dix états",
+      "action": "Observer ses états de vie dans la journée.",
+      "lien": "/foi/dix-etats-de-vie/"
+    },
+    {
+      "jour": 10,
+      "titre": "Karma",
+      "action": "Créer une cause positive concrète.",
+      "lien": "/foi/causalite-karma-responsabilite/"
+    },
+    {
+      "jour": 11,
+      "titre": "Étudier",
+      "action": "Lire pourquoi et comment étudier.",
+      "lien": "/etude/pourquoi-etudier/"
+    },
+    {
+      "jour": 12,
+      "titre": "Un Gosho court",
+      "action": "Lire « L'hiver se transforme toujours en printemps ».",
+      "lien": "/encouragements/"
+    },
+    {
+      "jour": 13,
+      "titre": "Prière matin/soir",
+      "action": "Comprendre le sens des prières silencieuses.",
+      "lien": "/pratique/priere-matin-soir/"
+    },
+    {
+      "jour": 14,
+      "titre": "Bilan 2",
+      "action": "Relire le journal et ajuster la routine.",
+      "lien": "/pratique/journal/"
+    },
+    {
+      "jour": 15,
+      "titre": "Sutra du Lotus",
+      "action": "Lire la présentation accessible.",
+      "lien": "/sutra-du-lotus/presentation-generale/"
+    },
+    {
+      "jour": 16,
+      "titre": "Chapitres 2 et 16",
+      "action": "Découvrir les deux chapitres du Gongyo.",
+      "lien": "/sutra-du-lotus/chapitres-essentiels/"
+    },
+    {
+      "jour": 17,
+      "titre": "Méthode d'étude",
+      "action": "Lire, questionner, discuter, appliquer, partager.",
+      "lien": "/etude/methode-etude/"
+    },
+    {
+      "jour": 18,
+      "titre": "Daimoku",
+      "action": "Quand, comment et pourquoi réciter.",
+      "lien": "/pratique/daimoku-quand-comment-pourquoi/"
+    },
+    {
+      "jour": 19,
+      "titre": "En groupe",
+      "action": "Lire comment pratiquer avec d'autres.",
+      "lien": "/pratique/pratiquer-seul-famille-groupe/"
+    },
+    {
+      "jour": 20,
+      "titre": "Une question",
+      "action": "Écrire une question honnête à poser.",
+      "lien": "/responsables/questions-ecoute/"
+    },
+    {
+      "jour": 21,
+      "titre": "Bilan 3",
+      "action": "Noter un apprentissage et une action.",
+      "lien": "/pratique/journal/"
+    },
+    {
+      "jour": 22,
+      "titre": "Réunion",
+      "action": "Lire comment préparer une réunion de discussion.",
+      "lien": "/pratique/preparer-une-reunion-de-discussion/"
+    },
+    {
+      "jour": 23,
+      "titre": "Participer",
+      "action": "Assister à une réunion, en observateur libre.",
+      "lien": "/parcours/05-premiere-reunion/"
+    },
+    {
+      "jour": 24,
+      "titre": "Erreurs à éviter",
+      "action": "Lire les erreurs fréquentes (recette miracle, comparaison…).",
+      "lien": "/foi/erreurs-frequentes/"
+    },
+    {
+      "jour": 25,
+      "titre": "Encouragements",
+      "action": "Choisir 3 encouragements qui parlent.",
+      "lien": "/encouragements/"
+    },
+    {
+      "jour": 26,
+      "titre": "Périodes difficiles",
+      "action": "Lire comment pratiquer dans la fatigue ou le doute.",
+      "lien": "/pratique/pratique-periodes-difficiles/"
+    },
+    {
+      "jour": 27,
+      "titre": "Checklist",
+      "action": "Faire le point avec la checklist hebdomadaire.",
+      "lien": "/pratique/checklist/"
+    },
+    {
+      "jour": 28,
+      "titre": "Planifier",
+      "action": "Préparer le mois suivant à mon rythme.",
+      "lien": "/ressources/plans/"
+    },
+    {
+      "jour": 29,
+      "titre": "Bilan 30 jours",
+      "action": "Relire le journal et célébrer le chemin parcouru.",
+      "lien": "/pratique/journal/"
+    },
+    {
+      "jour": 30,
+      "titre": "Continuer",
+      "action": "Choisir un plan 90 jours ou un thème à approfondir.",
+      "lien": "/ressources/plans/"
+    }
+  ],
+  "90": [
+    {
+      "jour": 1,
+      "titre": "Découvrir l'essentiel",
+      "action": "Lire la présentation générale.",
+      "lien": "/parcours/01-decouvrir/"
+    },
+    {
+      "jour": 2,
+      "titre": "Nam-myoho-renge-kyo",
+      "action": "Comprendre le sens de la récitation.",
+      "lien": "/parcours/02-comprendre-nam-myoho-renge-kyo/"
+    },
+    {
+      "jour": 3,
+      "titre": "Première récitation",
+      "action": "Réciter 3 minutes calmement.",
+      "lien": "/pratique/comment-reciter-nam-myoho-renge-kyo/"
+    },
+    {
+      "jour": 4,
+      "titre": "Structure du Gongyo",
+      "action": "Lire les étapes du Gongyo.",
+      "lien": "/pratique/apprendre-le-gongyo/"
+    },
+    {
+      "jour": 5,
+      "titre": "Mini-rituel",
+      "action": "Fixer un moment matin et soir.",
+      "lien": "/pratique/routine-durable/"
+    },
+    {
+      "jour": 6,
+      "titre": "Première réunion",
+      "action": "Lire comment elle se déroule.",
+      "lien": "/parcours/05-premiere-reunion/"
+    },
+    {
+      "jour": 7,
+      "titre": "Bilan et gratitude",
+      "action": "Noter dans le journal.",
+      "lien": "/pratique/journal/"
+    },
+    {
+      "jour": 8,
+      "titre": "Qu'est-ce que la foi ?",
+      "action": "Lire la page fondatrice.",
+      "lien": "/foi/qu-est-ce-que-la-foi/"
+    },
+    {
+      "jour": 9,
+      "titre": "Le Gohonzon",
+      "action": "Comprendre signification et respect.",
+      "lien": "/foi/gohonzon/"
+    },
+    {
+      "jour": 10,
+      "titre": "Les dix états",
+      "action": "Observer ses états dans la journée.",
+      "lien": "/foi/dix-etats-de-vie/"
+    },
+    {
+      "jour": 11,
+      "titre": "Le karma",
+      "action": "Créer une cause positive concrète.",
+      "lien": "/foi/causalite-karma-responsabilite/"
+    },
+    {
+      "jour": 12,
+      "titre": "Pourquoi étudier ?",
+      "action": "Lire la page d'introduction.",
+      "lien": "/etude/pourquoi-etudier/"
+    },
+    {
+      "jour": 13,
+      "titre": "Un Gosho court",
+      "action": "Lire une lettre d'encouragement.",
+      "lien": "/encouragements/"
+    },
+    {
+      "jour": 14,
+      "titre": "Bilan semaine 2",
+      "action": "Relire le journal, ajuster.",
+      "lien": "/pratique/journal/"
+    },
+    {
+      "jour": 15,
+      "titre": "Sutra du Lotus",
+      "action": "Lire la présentation accessible.",
+      "lien": "/sutra-du-lotus/presentation-generale/"
+    },
+    {
+      "jour": 16,
+      "titre": "Chapitres 2 et 16",
+      "action": "Découvrir les chapitres du Gongyo.",
+      "lien": "/sutra-du-lotus/chapitres-essentiels/"
+    },
+    {
+      "jour": 17,
+      "titre": "Méthode d'étude",
+      "action": "Lire, questionner, appliquer.",
+      "lien": "/etude/methode-etude/"
+    },
+    {
+      "jour": 18,
+      "titre": "Question d'étude",
+      "action": "Écrire une question honnête.",
+      "lien": "/etude/questions-reflexion-reunions/"
+    },
+    {
+      "jour": 19,
+      "titre": "Partager une idée",
+      "action": "En parler à une personne de confiance.",
+      "lien": "/etude/methode-etude/"
+    },
+    {
+      "jour": 20,
+      "titre": "Daimoku",
+      "action": "Quand, comment, pourquoi réciter.",
+      "lien": "/pratique/daimoku-quand-comment-pourquoi/"
+    },
+    {
+      "jour": 21,
+      "titre": "Bilan semaine 3",
+      "action": "Noter un apprentissage.",
+      "lien": "/pratique/journal/"
+    },
+    {
+      "jour": 22,
+      "titre": "Routine durable",
+      "action": "Ancrer la pratique dans le réel.",
+      "lien": "/pratique/routine-durable/"
+    },
+    {
+      "jour": 23,
+      "titre": "En famille ou en groupe",
+      "action": "Lire les repères.",
+      "lien": "/pratique/pratiquer-seul-famille-groupe/"
+    },
+    {
+      "jour": 24,
+      "titre": "Préparer une réunion",
+      "action": "Lire le guide.",
+      "lien": "/pratique/preparer-une-reunion-de-discussion/"
+    },
+    {
+      "jour": 25,
+      "titre": "Participer à une réunion",
+      "action": "Y aller librement, observer.",
+      "lien": "/parcours/05-premiere-reunion/"
+    },
+    {
+      "jour": 26,
+      "titre": "Journal de réflexion",
+      "action": "Écrire une réflexion honnête.",
+      "lien": "/pratique/journal/"
+    },
+    {
+      "jour": 27,
+      "titre": "Erreurs à éviter",
+      "action": "Lire les pièges fréquents.",
+      "lien": "/foi/erreurs-frequentes/"
+    },
+    {
+      "jour": 28,
+      "titre": "Trois encouragements",
+      "action": "Choisir ceux qui parlent.",
+      "lien": "/encouragements/"
+    },
+    {
+      "jour": 29,
+      "titre": "Planifier le mois 2",
+      "action": "Choisir un cap à mon rythme.",
+      "lien": "/ressources/plans/"
+    },
+    {
+      "jour": 30,
+      "titre": "Bilan 30 jours",
+      "action": "Célébrer le chemin parcouru.",
+      "lien": "/pratique/journal/"
+    },
+    {
+      "jour": 31,
+      "titre": "Nichiren : naissance",
+      "action": "Lire la chronologie (1222).",
+      "lien": "/nichiren/"
+    },
+    {
+      "jour": 32,
+      "titre": "Nichiren : études",
+      "action": "Lire la période d'études.",
+      "lien": "/nichiren/"
+    },
+    {
+      "jour": 33,
+      "titre": "Nichiren : 1253",
+      "action": "Lire la déclaration de l'enseignement.",
+      "lien": "/nichiren/"
+    },
+    {
+      "jour": 34,
+      "titre": "Rissho Ankoku Ron",
+      "action": "Lire le contexte du traité (1260).",
+      "lien": "/nichiren/"
+    },
+    {
+      "jour": 35,
+      "titre": "Exil d'Izu",
+      "action": "Lire la première épreuve.",
+      "lien": "/nichiren/"
+    },
+    {
+      "jour": 36,
+      "titre": "Komatsubara / Tatsunokuchi",
+      "action": "Lire les événements de 1271.",
+      "lien": "/nichiren/"
+    },
+    {
+      "jour": 37,
+      "titre": "Exil de Sado",
+      "action": "Lire la période et L'ouverture des yeux.",
+      "lien": "/nichiren/"
+    },
+    {
+      "jour": 38,
+      "titre": "Minobu et les lettres",
+      "action": "Lire la période de transmission.",
+      "lien": "/nichiren/"
+    },
+    {
+      "jour": 39,
+      "titre": "Message central",
+      "action": "Lire la synthèse de son message.",
+      "lien": "/foi/vie-nichiren-daishonin/"
+    },
+    {
+      "jour": 40,
+      "titre": "Bilan Nichiren",
+      "action": "Écrire ce qui m'inspire.",
+      "lien": "/pratique/journal/"
+    },
+    {
+      "jour": 41,
+      "titre": "Makiguchi : enfance",
+      "action": "Lire la fiche président.",
+      "lien": "/presidents/tsunesaburo-makiguchi/"
+    },
+    {
+      "jour": 42,
+      "titre": "Makiguchi : création de valeur",
+      "action": "Comprendre le concept de soka.",
+      "lien": "/presidents/tsunesaburo-makiguchi/"
+    },
+    {
+      "jour": 43,
+      "titre": "Makiguchi : courage",
+      "action": "Lire son choix face à l'oppression.",
+      "lien": "/presidents/tsunesaburo-makiguchi/"
+    },
+    {
+      "jour": 44,
+      "titre": "Toda : reconstruction",
+      "action": "Lire la fiche président.",
+      "lien": "/presidents/josei-toda/"
+    },
+    {
+      "jour": 45,
+      "titre": "Toda : déclaration 1957",
+      "action": "Lire l'appel pour l'abolition nucléaire.",
+      "lien": "/presidents/josei-toda/"
+    },
+    {
+      "jour": 46,
+      "titre": "Toda : révolution humaine",
+      "action": "Comprendre le concept.",
+      "lien": "/presidents/josei-toda/"
+    },
+    {
+      "jour": 47,
+      "titre": "Ikeda : rencontre avec Toda",
+      "action": "Lire la fiche président.",
+      "lien": "/presidents/daisaku-ikeda/"
+    },
+    {
+      "jour": 48,
+      "titre": "Ikeda : SGI et dialogue",
+      "action": "Lire son engagement mondial.",
+      "lien": "/presidents/daisaku-ikeda/"
+    },
+    {
+      "jour": 49,
+      "titre": "Ikeda : héritage",
+      "action": "Lire les leçons pour aujourd'hui.",
+      "lien": "/presidents/daisaku-ikeda/"
+    },
+    {
+      "jour": 50,
+      "titre": "Bilan présidents",
+      "action": "Relier une idée à ma vie.",
+      "lien": "/pratique/journal/"
+    },
+    {
+      "jour": 51,
+      "titre": "Rôle du responsable",
+      "action": "Lire la page (même sans être responsable).",
+      "lien": "/responsables/role-etat-esprit/"
+    },
+    {
+      "jour": 52,
+      "titre": "Écoute",
+      "action": "Pratiquer une écoute totale.",
+      "lien": "/responsables/accompagner-avec-ecoute/"
+    },
+    {
+      "jour": 53,
+      "titre": "Accueillir",
+      "action": "Accueillir une personne qui découvre.",
+      "lien": "/responsables/accueillir-une-personne-qui-decouvre/"
+    },
+    {
+      "jour": 54,
+      "titre": "30-60-90 jours",
+      "action": "Comprendre l'accompagnement progressif.",
+      "lien": "/responsables/accompagnement-30-60-90-jours/"
+    },
+    {
+      "jour": 55,
+      "titre": "Questions d'écoute",
+      "action": "Préparer des questions ouvertes.",
+      "lien": "/responsables/questions-ecoute/"
+    },
+    {
+      "jour": 56,
+      "titre": "Soutenir sans imposer",
+      "action": "Lire les repères éthiques.",
+      "lien": "/responsables/soutenir-sans-imposer/"
+    },
+    {
+      "jour": 57,
+      "titre": "Repérer les besoins",
+      "action": "Lire la grille de discernement.",
+      "lien": "/responsables/reperer-les-besoins/"
+    },
+    {
+      "jour": 58,
+      "titre": "Situations sensibles",
+      "action": "Lire l'orientation vers les compétents.",
+      "lien": "/responsables/situations-sensibles/"
+    },
+    {
+      "jour": 59,
+      "titre": "Équilibre personnel",
+      "action": "Prendre soin de moi aussi.",
+      "lien": "/responsables/equilibre-personnel/"
+    },
+    {
+      "jour": 60,
+      "titre": "Bilan communauté",
+      "action": "Poser un geste pour les autres.",
+      "lien": "/pratique/journal/"
+    },
+    {
+      "jour": 61,
+      "titre": "Ichinen sanzen",
+      "action": "Lire le glossaire et approfondir.",
+      "lien": "/ressources/glossaire/"
+    },
+    {
+      "jour": 62,
+      "titre": "Esho funi",
+      "action": "Comprendre l'unité soi/environnement.",
+      "lien": "/ressources/glossaire/"
+    },
+    {
+      "jour": 63,
+      "titre": "Hendoku iyaku",
+      "action": "Comprendre poison en remède.",
+      "lien": "/foi/causalite-karma-responsabilite/"
+    },
+    {
+      "jour": 64,
+      "titre": "Kosen-rufu",
+      "action": "Comprendre l'idéal de paix.",
+      "lien": "/ressources/glossaire/"
+    },
+    {
+      "jour": 65,
+      "titre": "Dix états : approfondir",
+      "action": "Relire et observer finement.",
+      "lien": "/foi/dix-etats-de-vie/"
+    },
+    {
+      "jour": 66,
+      "titre": "Causalité : approfondir",
+      "action": "Relire et créer des causes.",
+      "lien": "/foi/causalite-karma-responsabilite/"
+    },
+    {
+      "jour": 67,
+      "titre": "Gosho : lettre aux frères",
+      "action": "Lire un extrait et son contexte.",
+      "lien": "/etude/ecrits-de-nichiren/"
+    },
+    {
+      "jour": 68,
+      "titre": "Gosho : trois trésors",
+      "action": "Lire et relier à ma vie.",
+      "lien": "/encouragements/"
+    },
+    {
+      "jour": 69,
+      "titre": "Quiz d'étude",
+      "action": "Tester ses repères avec bienveillance.",
+      "lien": "/etude/quiz/"
+    },
+    {
+      "jour": 70,
+      "titre": "Bilan + fiche",
+      "action": "Rédiger une fiche d'étude personnelle.",
+      "lien": "/ressources/telechargements/"
+    },
+    {
+      "jour": 71,
+      "titre": "Dialogue",
+      "action": "Préparer une conversation vraie.",
+      "lien": "/responsables/accompagner-avec-ecoute/"
+    },
+    {
+      "jour": 72,
+      "titre": "Contribution",
+      "action": "Rendre un service concret.",
+      "lien": "/parcours/09-responsabilite-contribution/"
+    },
+    {
+      "jour": 73,
+      "titre": "Paix",
+      "action": "Poser un geste de paix autour de moi.",
+      "lien": "/foi/foi-sagesse-courage-action/"
+    },
+    {
+      "jour": 74,
+      "titre": "Gratitude",
+      "action": "Exprimer une reconnaissance.",
+      "lien": "/pratique/journal/"
+    },
+    {
+      "jour": 75,
+      "titre": "Encourager",
+      "action": "Envoyer un message sincère.",
+      "lien": "/responsables/modeles-messages/"
+    },
+    {
+      "jour": 76,
+      "titre": "Partager un passage",
+      "action": "Étudier à deux ou en groupe.",
+      "lien": "/etude/methode-etude/"
+    },
+    {
+      "jour": 77,
+      "titre": "Animer un temps",
+      "action": "Proposer un temps de partage.",
+      "lien": "/responsables/mener-une-reunion-de-discussion/"
+    },
+    {
+      "jour": 78,
+      "titre": "Mentor-disciple",
+      "action": "Comprendre la relation shitei.",
+      "lien": "/ressources/glossaire/"
+    },
+    {
+      "jour": 79,
+      "titre": "Responsabilité",
+      "action": "Choisir un engagement à ma mesure.",
+      "lien": "/parcours/09-responsabilite-contribution/"
+    },
+    {
+      "jour": 80,
+      "titre": "Bilan contribution",
+      "action": "Noter ce que j'ai donné et reçu.",
+      "lien": "/pratique/journal/"
+    },
+    {
+      "jour": 81,
+      "titre": "Relire mon journal",
+      "action": "Mesurer le chemin intérieur.",
+      "lien": "/pratique/journal/"
+    },
+    {
+      "jour": 82,
+      "titre": "Chemin parcouru",
+      "action": "Reconnaître mes progrès réels.",
+      "lien": "/pratique/journal/"
+    },
+    {
+      "jour": 83,
+      "titre": "Ajuster ma routine",
+      "action": "Garder ce qui aide, alléger le reste.",
+      "lien": "/pratique/routine-durable/"
+    },
+    {
+      "jour": 84,
+      "titre": "Thème choisi",
+      "action": "Approfondir un sujet qui me nourrit.",
+      "lien": "/etude/pourquoi-etudier/"
+    },
+    {
+      "jour": 85,
+      "titre": "Préparer un partage",
+      "action": "Écrire un partage de 2 minutes.",
+      "lien": "/pratique/preparer-une-reunion-de-discussion/"
+    },
+    {
+      "jour": 86,
+      "titre": "Partager en réunion",
+      "action": "Offrir mon expérience humblement.",
+      "lien": "/parcours/05-premiere-reunion/"
+    },
+    {
+      "jour": 87,
+      "titre": "Proposer une aide",
+      "action": "Offrir un coup de main concret.",
+      "lien": "/responsables/soutenir-sans-imposer/"
+    },
+    {
+      "jour": 88,
+      "titre": "Mon engagement",
+      "action": "Écrire mon cap pour les 90 jours suivants.",
+      "lien": "/pratique/journal/"
+    },
+    {
+      "jour": 89,
+      "titre": "Célébrer et remercier",
+      "action": "Reconnaître le chemin et les soutiens.",
+      "lien": "/pratique/journal/"
+    },
+    {
+      "jour": 90,
+      "titre": "Bilan final",
+      "action": "Choisir la suite : plan, étude, service.",
+      "lien": "/ressources/plans/"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+---
+import { withBase } from '../lib/utils';
+interface Item { question: string; categorie: string; reponse: string; lien?: string }
+interface Props { items: Item[] }
+const { items } = Astro.props;
+const categories = [...new Set(items.map((i) => i.categorie))];
+---
+<div data-faq>
+  <div class="tag-list" role="group" aria-label="Filtrer par catégorie">
+    <button class="btn btn-secondary btn-sm" data-faq-cat="" aria-pressed="true">Toutes</button>
+    {categories.map((c) => <button class="btn btn-secondary btn-sm" data-faq-cat={c} aria-pressed="false">{c}</button>)}
+  </div>
+  <div data-faq-list>
+    {items.map((i) => (
+      <details class="accordion" data-faq-item data-cat={i.categorie}>
+        <summary>{i.question}</summary>
+        <div class="accordion-body">
+          <p>{i.reponse}</p>
+          {i.lien && <p><a href={withBase(i.lien)}>En savoir plus →</a></p>}
+        </div>
+      </details>
+    ))}
+  </div>
+</div>
+<script>
+  const root = document.querySelector<HTMLElement>('[data-faq]');
+  if (root) {
+    const items = [...root.querySelectorAll<HTMLElement>('[data-faq-item]')];
+    const btns = [...root.querySelectorAll<HTMLButtonElement>('[data-faq-cat]')];
+    btns.forEach((b) => b.addEventListener('click', () => {
+      const cat = b.dataset.faqCat ?? '';
+      btns.forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+      items.forEach((it) => { it.style.display = !cat || it.dataset.cat === cat ? '' : 'none'; });
+    }));
+  }
+</script>

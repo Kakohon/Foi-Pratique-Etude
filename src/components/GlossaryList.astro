@@ -1,0 +1,54 @@
+---
+interface Term { terme: string; categorie: string; definition: string }
+interface Props { terms: Term[] }
+const { terms } = Astro.props;
+const categories = [...new Set(terms.map((t) => t.categorie))];
+---
+<div data-glossary>
+  <div class="search-input-wrap">
+    <span class="search-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></span>
+    <input type="search" data-glossary-search placeholder="Filtrer les termes…" aria-label="Filtrer les termes du glossaire" />
+  </div>
+  <div class="tag-list" role="group" aria-label="Filtrer par catégorie">
+    <button class="btn btn-secondary btn-sm" data-glossary-cat="" aria-pressed="true">Toutes</button>
+    {categories.map((c) => <button class="btn btn-secondary btn-sm" data-glossary-cat={c} aria-pressed="false">{c}</button>)}
+  </div>
+  <p class="notice" data-glossary-count>{terms.length} termes</p>
+  <div data-glossary-list>
+    {terms.map((t) => (
+      <details class="accordion" data-glossary-item data-cat={t.categorie} data-text={`${t.terme} ${t.definition}`.toLowerCase()}>
+        <summary><span>{t.terme}</span><span class="badge badge-intermediaire">{t.categorie}</span></summary>
+        <div class="accordion-body"><p>{t.definition}</p></div>
+      </details>
+    ))}
+  </div>
+</div>
+<script>
+  const root = document.querySelector<HTMLElement>('[data-glossary]');
+  if (root) {
+    const input = root.querySelector<HTMLInputElement>('[data-glossary-search]');
+    const items = [...root.querySelectorAll<HTMLElement>('[data-glossary-item]')];
+    const count = root.querySelector<HTMLElement>('[data-glossary-count]');
+    const catBtns = [...root.querySelectorAll<HTMLButtonElement>('[data-glossary-cat]')];
+    let cat = '';
+    const norm = (s: string) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+    function apply() {
+      const q = norm(input?.value ?? '').toLowerCase();
+      let n = 0;
+      items.forEach((it) => {
+        const okCat = !cat || it.dataset.cat === cat;
+        const okText = !q || norm(it.dataset.text ?? '').includes(q);
+        const show = okCat && okText;
+        it.style.display = show ? '' : 'none';
+        if (show) n++;
+      });
+      if (count) count.textContent = `${n} terme${n > 1 ? 's' : ''}`;
+    }
+    input?.addEventListener('input', apply);
+    catBtns.forEach((b) => b.addEventListener('click', () => {
+      cat = b.dataset.glossaryCat ?? '';
+      catBtns.forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+      apply();
+    }));
+  }
+</script>

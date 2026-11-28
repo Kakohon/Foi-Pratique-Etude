@@ -1,0 +1,45 @@
+---
+const endpoint = (import.meta.env.PUBLIC_FORM_ENDPOINT as string | undefined) ?? '';
+---
+<form data-contact data-endpoint={endpoint} class="card" style="cursor:default;">
+  <div class="form-field"><label for="c-nom">Nom ou prénom</label><input type="text" id="c-nom" name="nom" required autocomplete="name" /></div>
+  <div class="form-field"><label for="c-email">Adresse e-mail</label><input type="email" id="c-email" name="email" required autocomplete="email" /><p class="form-hint">Utilisée uniquement pour vous répondre.</p></div>
+  <div class="form-field"><label for="c-sujet">Sujet</label>
+    <select id="c-sujet" name="sujet">
+      <option>Question sur le site</option>
+      <option>Demande d’accompagnement / orientation</option>
+      <option>Proposer une correction ou une contribution</option>
+      <option>Signaler un problème de source</option>
+      <option>Autre</option>
+    </select>
+  </div>
+  <div class="form-field"><label for="c-message">Message</label><textarea id="c-message" name="message" rows="6" required></textarea></div>
+  <div class="form-field checkbox-field"><input type="checkbox" id="c-consent" name="consent" required /><label for="c-consent">J’accepte que mes informations soient utilisées pour traiter ma demande, conformément à la <a href="/a-propos/confidentialite/">politique de confidentialité</a>. Aucune donnée sensible n’est demandée.</label></div>
+  <button class="btn btn-primary" type="submit">Envoyer</button>
+  <p class="form-hint" data-contact-note>{endpoint ? 'Votre message est transmis au service de formulaire configuré.' : 'Aucun serveur n’est configuré : l’envoi ouvrira votre logiciel de messagerie avec le message pré-rempli. Aucune donnée n’est stockée par le site.'}</p>
+  <div data-contact-status role="status" aria-live="polite"></div>
+</form>
+<script>
+  const form = document.querySelector<HTMLFormElement>('[data-contact]');
+  if (form) {
+    const status = form.querySelector<HTMLElement>('[data-contact-status]')!;
+    form.addEventListener('submit', async (ev) => {
+      ev.preventDefault();
+      const data = Object.fromEntries(new FormData(form).entries());
+      const endpoint = form.dataset.endpoint;
+      const show = (msg: string, ok: boolean) => { status.innerHTML = `<div class="form-status ${ok ? 'ok' : 'err'}">${msg}</div>`; };
+      if (endpoint) {
+        try {
+          const res = await fetch(endpoint, { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify(data) });
+          if (res.ok) { show('Merci, votre message a bien été envoyé. Nous vous répondrons dès que possible.', true); form.reset(); }
+          else show('L’envoi a échoué. Vous pouvez réessayer ou nous écrire directement.', false);
+        } catch { show('L’envoi a échoué. Vérifiez votre connexion ou réessayez plus tard.', false); }
+      } else {
+        const subject = encodeURIComponent(`[Foi, Pratique et Étude] ${data.sujet}`);
+        const body = encodeURIComponent(`Nom : ${data.nom}\nE-mail : ${data.email}\nSujet : ${data.sujet}\n\n${data.message}`);
+        window.location.href = `mailto:contact@foi-pratique-etude.example?subject=${subject}&body=${body}`;
+        show('Votre logiciel de messagerie va s’ouvrir avec le message pré-rempli. Si rien ne se passe, écrivez-nous via le dépôt GitHub du projet.', true);
+      }
+    });
+  }
+</script>

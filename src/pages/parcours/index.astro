@@ -1,0 +1,7 @@
+---
+import SectionIndex from '../../components/SectionIndex.astro';
+import { sortedEntries } from '../../lib/paths';
+const entries = await sortedEntries('parcours');
+const section = { id: 'parcours', title: 'Parcours du débutant', href: '/parcours/', description: 'Neuf étapes progressives pour découvrir, pratiquer, étudier et contribuer, à votre rythme.' };
+---
+<SectionIndex section={section} entries={entries} />

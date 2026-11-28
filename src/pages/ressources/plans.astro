@@ -1,0 +1,14 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import PlanTabs from '../../components/PlanTabs.astro';
+import plans from '../../data/plans.json';
+---
+<BaseLayout title="Plans 7, 30 et 90 jours" description="Plans de lecture et de pratique progressifs sur 7, 30 et 90 jours, à votre rythme. Progression enregistrée localement.">
+  <div class="container-narrow">
+    <Breadcrumbs items={[{ label: 'Ressources', href: '/ressources/' }, { label: 'Plans' }]} />
+    <h1>Plans de pratique et de lecture</h1>
+    <p class="lead">Trois parcours progressifs : 7 jours pour découvrir, 30 jours pour ancrer, 90 jours pour approfondir. Ce sont des invitations, pas des obligations — adaptez à votre rythme.</p>
+    <PlanTabs plans={plans} />
+  </div>
+</BaseLayout>

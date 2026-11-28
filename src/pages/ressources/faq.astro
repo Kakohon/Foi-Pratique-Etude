@@ -1,0 +1,20 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import FaqList from '../../components/FaqList.astro';
+import items from '../../data/faq.json';
+import { withBase } from '../../lib/utils';
+const jsonLd = [{
+  '@context': 'https://schema.org', '@type': 'FAQPage',
+  mainEntity: items.map((i) => ({ '@type': 'Question', name: i.question, acceptedAnswer: { '@type': 'Answer', text: i.reponse } })),
+}];
+---
+<BaseLayout title="FAQ" description="Questions fréquentes sur la foi, la pratique, la communauté et le site Foi, Pratique et Étude." jsonLd={jsonLd}>
+  <div class="container-narrow">
+    <Breadcrumbs items={[{ label: 'Ressources', href: '/ressources/' }, { label: 'FAQ' }]} />
+    <h1>Questions fréquentes</h1>
+    <p class="lead">Des réponses claires, sans promesse ni pression. Filtrez par catégorie.</p>
+    <FaqList items={items} />
+    <div class="callout callout-note" style="margin-top:2rem;"><p class="callout-title">Votre question n'est pas là ?</p><p>Posez-la via le <a href={withBase('/contact/')}>formulaire de contact</a>. Nous y répondrons ou l'ajouterons à la FAQ.</p></div>
+  </div>
+</BaseLayout>

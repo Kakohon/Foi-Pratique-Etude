@@ -1,0 +1,7 @@
+---
+import SectionIndex from '../../components/SectionIndex.astro';
+import { sortedEntries } from '../../lib/paths';
+const entries = await sortedEntries('pratique');
+const section = { id: 'pratique', title: 'Pratique', href: '/pratique/', description: 'Pas à pas : Nam-myoho-renge-kyo, Gongyo, routine quotidienne, pratique en période difficile.' };
+---
+<SectionIndex section={section} entries={entries} />

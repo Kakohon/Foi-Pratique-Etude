@@ -1,0 +1,14 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import Quiz from '../../components/Quiz.astro';
+import questions from '../../data/quiz.json';
+---
+<BaseLayout title="Quiz d’étude" description="Un quiz bienveillant de 10 questions pour tester ses repères sur le bouddhisme de Nichiren. Aucune donnée envoyée.">
+  <div class="container-narrow">
+    <Breadcrumbs items={[{ label: 'Étude', href: '/etude/' }, { label: 'Quiz' }]} />
+    <h1>Quiz d'étude</h1>
+    <p class="lead">Dix questions pour vérifier vos repères, sans compétition. L'erreur fait partie de l'apprentissage.</p>
+    <Quiz questions={questions} />
+  </div>
+</BaseLayout>

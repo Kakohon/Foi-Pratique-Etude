@@ -1,0 +1,29 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import PrintButton from '../../components/PrintButton.astro';
+---
+<BaseLayout title="Suivi nouveau pratiquant" description="Grille imprimable 30-60-90 jours pour accompagner un nouveau pratiquant avec bienveillance, sans pression.">
+  <div class="container-narrow">
+    <Breadcrumbs items={[{ label: 'Ressources', href: '/ressources/' }, { label: 'Fiches', href: '/ressources/telechargements/' }, { label: 'Suivi nouveau pratiquant' }]} />
+    <div class="page-meta"><h1 style="margin:0;">Suivi nouveau pratiquant</h1><PrintButton /></div>
+    <div class="prose">
+      <p class="lead">Des repères souples, pas des échéances. Chaque personne avance à son rythme. Ne pas collecter de données sensibles sans consentement.</p>
+      <h2>30 jours — découvrir et accueillir</h2>
+      <p>Objectif : se sentir accueilli, libre, respecté.</p>
+      <p>Gestes : écouter, proposer une récitation courte, présenter la communauté.</p>
+      <p>Vigilance : ne rien imposer, respecter les silences.</p>
+      <h2>60 jours — ancrer</h2>
+      <p>Objectif : pratique personnelle réaliste, début d'étude.</p>
+      <p>Gestes : pratique minimale, apprentissage du Gongyo, une réunion.</p>
+      <p>Vigilance : ne pas culpabiliser les interruptions.</p>
+      <h2>90 jours — approfondir et contribuer</h2>
+      <p>Objectif : trouver sa place, contribuer à sa mesure.</p>
+      <p>Gestes : partage en réunion, petit service, étude choisie.</p>
+      <p>Vigilance : favoriser l'autonomie, pas la dépendance.</p>
+      <h2>Rappel éthique</h2>
+      <p>Confidentialité · respect des limites · non-jugement · absence de pression · orientation vers les professionnels compétents.</p>
+      <p class="notice">Foi, Pratique et Étude — ressource indépendante. Cette grille est un support de bienveillance, pas un dossier d'évaluation.</p>
+    </div>
+  </div>
+</BaseLayout>

@@ -1,0 +1,59 @@
+---
+import { withBase } from '../lib/utils';
+interface Day { jour: number; titre: string; action: string; lien: string }
+interface Props { plans: Record<string, Day[]> }
+const { plans } = Astro.props;
+const keys = Object.keys(plans);
+---
+<div data-plans>
+  <div class="tag-list" role="tablist" aria-label="Durée du plan">
+    {keys.map((k, i) => (
+      <button class="btn btn-secondary btn-sm" role="tab" id={`tab-${k}`} aria-selected={i === 0 ? 'true' : 'false'} aria-controls={`panel-${k}`} data-plan-tab={k}>{k} jours</button>
+    ))}
+  </div>
+  {keys.map((k, i) => (
+    <div role="tabpanel" id={`panel-${k}`} aria-labelledby={`tab-${k}`} data-plan-panel={k} hidden={i !== 0}>
+      <p class="notice">Cochez les jours accomplis : votre progression est enregistrée uniquement dans votre navigateur. <button class="btn btn-secondary btn-sm" data-plan-reset={k} type="button">Réinitialiser</button></p>
+      <ol class="steps">
+        {plans[k].map((d) => (
+          <li>
+            <div style="flex:1">
+              <h3>Jour {d.jour} — {d.titre}</h3>
+              <p>{d.action} <a href={withBase(d.lien)}>Ouvrir →</a></p>
+            </div>
+            <label class="checkbox-field" style="flex:none;align-items:center;">
+              <input type="checkbox" data-plan-check={`${k}-${d.jour}`} aria-label={`Jour ${d.jour} accompli`} />
+            </label>
+          </li>
+        ))}
+      </ol>
+    </div>
+  ))}
+</div>
+<script>
+  const root = document.querySelector<HTMLElement>('[data-plans]');
+  if (root) {
+    const tabs = [...root.querySelectorAll<HTMLButtonElement>('[data-plan-tab]')];
+    const panels = [...root.querySelectorAll<HTMLElement>('[data-plan-panel]')];
+    tabs.forEach((t) => t.addEventListener('click', () => {
+      const k = t.dataset.planTab;
+      tabs.forEach((x) => x.setAttribute('aria-selected', String(x === t)));
+      panels.forEach((p) => { p.hidden = p.dataset.planPanel !== k; });
+    }));
+    const KEY = 'fpe-plans';
+    const read = (): Record<string, boolean> => { try { return JSON.parse(localStorage.getItem(KEY) ?? '{}'); } catch { return {}; } };
+    const write = (s: Record<string, boolean>) => { try { localStorage.setItem(KEY, JSON.stringify(s)); } catch {} };
+    const state = read();
+    root.querySelectorAll<HTMLInputElement>('[data-plan-check]').forEach((c) => {
+      const id = c.dataset.planCheck!;
+      c.checked = !!state[id];
+      c.addEventListener('change', () => { state[id] = c.checked; write(state); });
+    });
+    root.querySelectorAll<HTMLButtonElement>('[data-plan-reset]').forEach((b) => b.addEventListener('click', () => {
+      const k = b.dataset.planReset!;
+      Object.keys(state).filter((id) => id.startsWith(k + '-')).forEach((id) => delete state[id]);
+      write(state);
+      root.querySelectorAll<HTMLInputElement>(`[data-plan-check^="${k}-"]`).forEach((c) => { c.checked = false; });
+    }));
+  }
+</script>

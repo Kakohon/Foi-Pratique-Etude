@@ -1,0 +1,47 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import FavoriteButton from '../../components/FavoriteButton.astro';
+import PrintButton from '../../components/PrintButton.astro';
+import encouragements from '../../data/encouragements.json';
+import { withBase } from '../../lib/utils';
+export function getStaticPaths() {
+  return encouragements.map((e, i) => ({
+    params: { jour: String(e.id) },
+    props: { e, prev: encouragements[i - 1], next: encouragements[i + 1] },
+  }));
+}
+const { e, prev, next } = Astro.props;
+const url = withBase(`/encouragements/${e.id}/`);
+---
+<BaseLayout title={`Encouragement ${e.id} — ${e.type === 'citation' ? 'citation vérifiée' : 'réflexion éditoriale'}`} description={e.explication} ogType="article">
+  <div class="container-narrow">
+    <Breadcrumbs items={[{ label: 'Encouragements', href: '/encouragements/' }, { label: `Jour ${e.id}` }]} />
+    <article>
+      <header>
+        <h1>Encouragement du jour {e.id}</h1>
+        <div class="page-meta">
+          <span class="badge" style={e.type === 'citation' ? 'background:var(--gold-soft);color:var(--primary);' : 'background:var(--bg-alt);color:var(--text-muted);'}>{e.type === 'citation' ? 'Citation vérifiée' : 'Réflexion éditoriale'}</span>
+          <FavoriteButton url={url} title={`Encouragement ${e.id}`} section="Encouragements" />
+          <PrintButton />
+        </div>
+      </header>
+      <div class="encouragement-card">
+        <p class="encouragement-quote">« {e.citation} »</p>
+        <p class="encouragement-source">
+          {e.auteur}{e.source ? ` — ${e.source.ouvrage}, ${e.source.reference}` : ''}
+          {e.source?.url && <> · <a href={e.source.url} target="_blank" rel="noopener noreferrer">Source officielle</a></>}
+        </p>
+        {e.note && <p class="notice">{e.note}</p>}
+        <p>{e.explication}</p>
+        <div class="callout callout-note"><p class="callout-title">À méditer</p><p>{e.question}</p></div>
+        <p><strong>Aujourd'hui :</strong> {e.action}</p>
+        <p class="mb-0"><a href={withBase(e.lien.href)}>{e.lien.label} →</a></p>
+      </div>
+      <nav class="prev-next" aria-label="Encouragements précédent et suivant">
+        {prev ? <a href={withBase(`/encouragements/${prev.id}/`)}><span class="pn-label">← Précédent</span><span class="pn-title">Jour {prev.id}</span></a> : <span />}
+        {next ? <a class="next" href={withBase(`/encouragements/${next.id}/`)}><span class="pn-label">Suivant →</span><span class="pn-title">Jour {next.id}</span></a> : <span />}
+      </nav>
+    </article>
+  </div>
+</BaseLayout>

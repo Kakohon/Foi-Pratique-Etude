@@ -1,0 +1,7 @@
+---
+import SectionIndex from '../../components/SectionIndex.astro';
+import { sortedEntries } from '../../lib/paths';
+const entries = await sortedEntries('responsables');
+const section = { id: 'responsables', title: 'Responsables', href: '/responsables/', description: 'Accueillir, écouter, accompagner : guides éthiques et pratiques pour les responsables.' };
+---
+<SectionIndex section={section} entries={entries} />

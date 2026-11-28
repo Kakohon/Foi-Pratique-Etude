@@ -1,0 +1,14 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { withBase } from '../lib/utils';
+---
+<BaseLayout title="Page introuvable" description="Cette page n'existe pas ou a été déplacée.">
+  <div class="container-narrow center" style="padding:4rem 1.25rem;">
+    <h1>Page introuvable</h1>
+    <p class="lead">Cette page n'existe pas ou a été déplacée. Pas d'inquiétude : le chemin continue.</p>
+    <div class="hero-actions" style="justify-content:center;">
+      <a class="btn btn-primary" href={withBase('/')}>Retour à l'accueil</a>
+      <a class="btn btn-secondary" href={withBase('/recherche/')}>Rechercher</a>
+    </div>
+  </div>
+</BaseLayout>

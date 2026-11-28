@@ -1,0 +1,22 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import { withBase } from '../../lib/utils';
+const fiches = [
+  { href: '/ressources/fiche-gongyo/', title: 'Fiche Gongyo', desc: 'Structure et méthode d’apprentissage (sans la liturgie protégée). À imprimer ou exporter en PDF.' },
+  { href: '/ressources/fiche-etude/', title: 'Fiche d’étude', desc: 'Trame : lire, questionner, discuter, appliquer, partager. À remplir en groupe ou seul.' },
+  { href: '/ressources/fiche-reunion/', title: 'Fiche de réunion', desc: 'Déroulé type : accueil, chant, étude, partage, conclusion.' },
+  { href: '/ressources/suivi-nouveau-pratiquant/', title: 'Suivi nouveau pratiquant', desc: 'Grille 30-60-90 jours, bienveillante et sans pression.' },
+];
+---
+<BaseLayout title="Fiches à imprimer / PDF" description="Fiches Gongyo, fiches d’étude, modèles de réunion et suivi de nouveau pratiquant, à imprimer ou exporter en PDF depuis le navigateur.">
+  <div class="container">
+    <Breadcrumbs items={[{ label: 'Ressources', href: '/ressources/' }, { label: 'Téléchargements' }]} />
+    <h1>Fiches à imprimer / PDF</h1>
+    <p class="lead">Ces fiches sont conçues pour l'impression : ouvrez-les puis utilisez le bouton « Imprimer / PDF » (ou Ctrl/Cmd + P). Aucune donnée n'est envoyée.</p>
+    <div class="card-grid">
+      {fiches.map((f) => <a class="card" href={withBase(f.href)}><h3>{f.title}</h3><p>{f.desc}</p><span class="card-link">Ouvrir la fiche →</span></a>)}
+    </div>
+    <div class="callout callout-note"><p class="callout-title">Modèles complémentaires</p><p>Les modèles de messages, de réunion et de suivi sont aussi disponibles dans la rubrique <a href={withBase('/responsables/')}>Responsables</a> et dans le dossier <code>docs/modeles</code> du dépôt GitHub.</p></div>
+  </div>
+</BaseLayout>

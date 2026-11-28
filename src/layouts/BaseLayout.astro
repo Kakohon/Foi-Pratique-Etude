@@ -1,0 +1,68 @@
+---
+import '../styles/global.css';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import { withBase } from '../lib/utils';
+import { useTranslations, type Lang } from '../i18n/ui';
+
+interface Props {
+  title: string;
+  description: string;
+  lang?: Lang;
+  ogType?: 'website' | 'article';
+  image?: string;
+  jsonLd?: object[];
+}
+const { title, description, lang = 'fr', ogType = 'website', image = '/images/hero.jpg', jsonLd = [] } = Astro.props;
+const t = useTranslations(lang);
+const canonical = new URL(withBase(Astro.url.pathname), Astro.site ?? 'https://kakohon.github.io').href;
+const ogImage = new URL(withBase(image), Astro.site ?? 'https://kakohon.github.io').href;
+const fullTitle = title.includes('Foi, Pratique') ? title : `${title} — Foi, Pratique et Étude`;
+const analyticsUrl = import.meta.env.PUBLIC_ANALYTICS_URL as string | undefined;
+const analyticsDomain = import.meta.env.PUBLIC_ANALYTICS_DOMAIN as string | undefined;
+---
+<!doctype html>
+<html lang={lang} data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    <link rel="icon" type="image/svg+xml" href={withBase('/favicon.svg')} />
+    <link rel="sitemap" href={withBase('/sitemap-index.xml')} />
+    <meta name="generator" content={Astro.generator} />
+    <meta property="og:site_name" content="Foi, Pratique et Étude" />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:type" content={ogType} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={ogImage} />
+    <meta property="og:locale" content={lang === 'fr' ? 'fr_FR' : 'en_US'} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#16324f" />
+    <script is:inline>
+      (function () {
+        try {
+          var t = localStorage.getItem('fpe-theme');
+          if (!t) t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+          document.documentElement.dataset.theme = t;
+          var f = localStorage.getItem('fpe-fontsize');
+          if (f) document.documentElement.dataset.fontsize = f;
+        } catch (e) {}
+      })();
+    </script>
+    {jsonLd.map((obj) => <script type="application/ld+json" set:html={JSON.stringify(obj)} />)}
+    {analyticsUrl && (
+      <script is:inline defer src={analyticsUrl} data-domain={analyticsDomain ?? canonical} />
+    )}
+  </head>
+  <body>
+    <a class="skip-link" href="#main">{t('skip')}</a>
+    <Header lang={lang} />
+    <main id="main">
+      <slot />
+    </main>
+    <Footer lang={lang} />
+  </body>
+</html>
