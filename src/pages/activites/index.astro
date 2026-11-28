@@ -1,17 +1,13 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import Calendrier from '../../components/calendrier/Calendrier.astro';
 import { withBase } from '../../lib/utils';
 ---
-<BaseLayout title="Activités et agenda" description="Trouvez une rencontre communautaire au Maroc par ville, date, langue et type d’activité, librement et sans pression.">
-  <div class="container section">
+<BaseLayout title="Activités communautaires" description="Les informations sur les activités communautaires seront accessibles dans un espace privé après validation de ses protections.">
+  <div class="container-narrow section">
     <p class="community-eyebrow">SE RENCONTRER · À SON RYTHME</p>
-    <h1>Trouver une activité près de chez moi</h1>
-    <p class="lead">Réunions de discussion, études, rencontres de jeunes ou initiatives solidaires : découvrez les activités annoncées, en ligne ou près de chez vous.</p>
-    <div class="callout callout-note"><strong>Un agenda en construction.</strong> Seules les activités confirmées sont affichées. Les inscriptions et rappels en ligne ne sont pas encore disponibles.</div>
-    <h2>Calendrier des activités</h2><Calendrier />
-    <h2>Les rencontres envisagées</h2>
-    <p>Discussion, étude, Gongyo commun, célébration, jeunes, étudiants, culture, solidarité, formation et coordination : ces formats sont des idées, pas des événements programmés.</p>
-    <p>Pour préparer une première rencontre, consultez le <a href={withBase('/pratique/')}>guide de pratique</a> et les <a href={withBase('/responsables/')}>ressources pour responsables</a>.</p>
+    <h1>Activités communautaires</h1>
+    <p class="lead">Les rencontres permettent de partager étude, pratique et dialogue, librement et sans pression.</p>
+    <div class="callout callout-note"><strong>Agenda privé : bientôt disponible.</strong> Pour protéger les personnes, aucun programme, lieu précis ni horaire n’est publié ici. Les comptes et inscriptions ne sont pas encore actifs.</div>
+    <p>Pour découvrir les bases, consultez le <a href={withBase('/pratique/')}>guide de pratique</a> ou les <a href={withBase('/responsables/')}>ressources pour responsables</a>.</p>
   </div>
 </BaseLayout>

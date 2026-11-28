@@ -58,5 +58,25 @@ for (const f of htmlFiles) {
   }
 }
 
+// Garde-fou : aucune donnée communautaire ne doit être ajoutée au build statique.
+// Ce contrôle n'est pas une détection générale de toutes les données personnelles.
+for (const name of ['activites', 'villes', 'groupes', 'temoignages']) {
+  const file = `src/data/${name}.json`;
+  const entries = JSON.parse(fs.readFileSync(file, 'utf8'));
+  if (!Array.isArray(entries) || entries.length) errors.push(`${file}: doit rester un tableau vide : données communautaires privées interdites`);
+}
+const forbiddenFixtures = ['FICTIF-UN', 'FICTIF-DEUX', 'VILLE-FICTIVE', 'fiction-one@example.invalid', 'fiction-two@example.invalid'];
+function scanDist(dir) {
+  for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+    const file = path.join(dir, entry.name);
+    if (entry.isDirectory()) scanDist(file);
+    else if (/\.(html|json|xml|txt|js)$/.test(file)) {
+      const content = fs.readFileSync(file, 'utf8');
+      for (const marker of forbiddenFixtures) if (content.includes(marker)) errors.push(`${file}: marqueur privé de test ${marker}`);
+    }
+  }
+}
+scanDist(dist);
+
 if (errors.length) { console.error('❌ Vérifications post-build échouées:\n' + errors.slice(0, 30).join('\n')); process.exit(1); }
 console.log(`✅ ${htmlFiles.length} pages HTML vérifiées (lang, title, description, skip-link, liens internes, préfixe) + sitemap + robots.`);
