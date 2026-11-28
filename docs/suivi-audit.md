@@ -55,3 +55,7 @@ Légende : ✅ fait et vérifié — 🟡 partiel — ⬜ à faire.
 | `SITE_URL` mal saisi | ✅ | Cause du `! site: Invalid url` : une origine sans `https://`. Elle est désormais normalisée ; une valeur inutilisable est ignorée avec un avertissement, le build ne casse plus. |
 | Diagnostic en cas d'échec | ✅ | `npm run preflight` (sans dépendance) affiche environnement, variables, URL résolue, validité des JSON et présence des dépendances. |
 | Déploiement GitHub Pages | ⬜ | Échoue sur `configure-pages` : **Pages n'est pas activé** sur le dépôt. À faire dans *Settings → Pages → Source : GitHub Actions*. Sans droits d'administration sur le dépôt, cette étape ne peut pas être automatisée. |
+
+## Volet communautaire privé — état actuel
+
+Les indications historiques ci-dessus concernant formulaire, newsletter, analytics et agenda public sont supplantées par cette section : les formulaires et le suivi tiers sont désactivés, l'agenda public ne rend aucune donnée et les fichiers communautaires statiques doivent rester vides. Un socle SQL RLS et des tests SQL isolés ont été ajoutés mais **ne sont ni déployés ni exécutés ici**. Aucun compte, invitation, validation opérationnelle ni suppression complète ne fonctionne. Durée de conservation, région et obligations CNDP sont à valider par un juriste avant collecte. Voir `docs/communaute.md` et `docs/lancement-finalisation.md`. Contrôles de fuite statique limités aux tableaux interdits et marqueurs de test ; audit manuel indispensable.

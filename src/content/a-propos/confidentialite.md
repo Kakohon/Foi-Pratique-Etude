@@ -22,7 +22,7 @@ Aucun formulaire de contact privé ni inscription à la newsletter n'est actif. 
 
 ## Statistiques
 
-Par défaut, aucune statistique de suivi n'est activée. Si l'éditeur active un outil respectueux de la vie privée (Plausible, GoatCounter), ses caractéristiques et les données traitées dépendent du service et de sa configuration. **Ce choix doit être documenté par l'éditeur.**
+Aucun outil de suivi tiers n'est intégré. L'hébergeur peut traiter des journaux techniques ; ses pratiques doivent être documentées avant lancement.
 
 ## Données sensibles
 

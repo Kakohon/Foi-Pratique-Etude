@@ -22,8 +22,6 @@ const t = useTranslations(lang);
 const canonical = canonicalUrl ?? new URL(Astro.url.pathname, Astro.site ?? 'https://kakohon.github.io').href;
 const ogImage = new URL(withBase(image), Astro.site ?? 'https://kakohon.github.io').href;
 const fullTitle = title.includes('Foi, Pratique') ? title : `${title} — Foi, Pratique et Étude`;
-const analyticsUrl = import.meta.env.PUBLIC_ANALYTICS_URL as string | undefined;
-const analyticsDomain = import.meta.env.PUBLIC_ANALYTICS_DOMAIN as string | undefined;
 ---
 <!doctype html>
 <html lang={lang} data-theme="light">
@@ -62,9 +60,6 @@ const analyticsDomain = import.meta.env.PUBLIC_ANALYTICS_DOMAIN as string | unde
       })();
     </script>
     {jsonLd.map((obj) => <script type="application/ld+json" set:html={JSON.stringify(obj)} />)}
-    {analyticsUrl && (
-      <script is:inline defer src={analyticsUrl} data-domain={analyticsDomain ?? canonical} />
-    )}
   </head>
   <body>
     <a class="skip-link" href="#main">{t('skip')}</a>

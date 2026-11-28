@@ -107,7 +107,7 @@ Le workflow `.github/workflows/deploy.yml` est fourni. Pour un site projet `http
 - **Contact** : aucun formulaire privé actif ; les issues GitHub sont publiques et réservées aux questions sans données personnelles.
 - **Newsletter** : désactivée. Son activation exige une implémentation et une validation distinctes, notamment du consentement et de la désinscription.
 - **Flux RSS** : `/rss.xml` diffuse les 30 encouragements sans collecte de données.
-- **Analytics** : aucun par défaut. Optionnel sans cookies via `PUBLIC_ANALYTICS_URL` (Plausible / GoatCounter) + `PUBLIC_ANALYTICS_DOMAIN`.
+- **Analytics** : aucun outil de suivi tiers n’est activé.
 - Voir `.env.example`.
 
 ## Accessibilité & performance
@@ -137,7 +137,7 @@ Le français est complet. L'anglais est amorcé (`/en/`, dictionnaire `src/i18n/
 
 ## Parcours communautaires au Maroc
 
-Les pages communauté, agenda, étudiants, jeunes, entraide et vie au Maroc complètent les ressources de foi, pratique et étude sans inscription. L'agenda utilise `src/data/activites.json`, vide jusqu'à publication d'événements confirmés ; les autres fichiers communautaires vides ne contiennent aucune donnée personnelle. Les comptes, annuaire, inscriptions, rappels et outils de gestion ne sont pas implémentés. Un formulaire de contact nécessite une implémentation privée et des politiques validées avant activation ; GitHub Issues est public.
+Les pages communauté, agenda, étudiants, jeunes, entraide et vie au Maroc complètent les ressources de foi, pratique et étude sans inscription. L’agenda public ne publie aucune activité ; `src/data/activites.json` doit rester vide ; les autres fichiers communautaires vides ne contiennent aucune donnée personnelle. Les comptes, annuaire, inscriptions, rappels et outils de gestion ne sont pas implémentés. Un formulaire de contact nécessite une implémentation privée et des politiques validées avant activation ; GitHub Issues est public.
 
 Les livrables de conception, les maquettes, les 30 idées d'activités, les 50 idées de contenus et le plan à 90 jours sont dans [docs/plan-communautaire.md](docs/plan-communautaire.md). Voir aussi les politiques et modèles dans `docs/` ; les documents de confidentialité sont des propositions à valider avant toute collecte.
 
