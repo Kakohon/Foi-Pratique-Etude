@@ -1,9 +1,8 @@
 ---
 title: "Apprendre le Gongyo étape par étape"
-description: "Le Gongyo est la récitation quotidienne, matin et soir, d'extraits du Sutra du Lotus suivis de daimoku. Ce guide progressif explique la structure et la méthode d'apprentissage, sans reproduire la liturgie protégée."
+description: "Le Gongyo est la récitation quotidienne, matin et soir, d'extraits du Sutra du Lotus suivis de daimoku. Structure et premiers pas."
 level: débutant
 order: 3
-updated: 2026-11-28
 sources:
   - titre: "La récitation des chapitres « Moyens opportuns » et « Durée de la vie »"
     auteur: "Nichiren Daishonin"
@@ -66,7 +65,7 @@ Aujourd'hui, écoutez un Gongyo ou récitez seulement le daimoku pendant cinq mi
 
 - [Le Gongyo : structure, rythme et prononciation](/pratique/gongyo-structure-rythme-prononciation/)
 - [Textes du Gongyo et droits](/pratique/textes-du-gongyo/)
-- [La prière du matin et du soir](/pratique/priere-matin-soir/)
+- [La prière du matin et du soir](/pratique/routine-durable/)
 - [Fiche Gongyo à imprimer](/ressources/telechargements/)
 
 ## Conseils pour les responsables

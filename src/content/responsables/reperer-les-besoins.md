@@ -1,9 +1,8 @@
 ---
 title: "Repérer les besoins : pratique, étude, participation, difficultés, solitude, doute"
-description: "Une grille de discernement pour repérer les besoins d'une personne : pratique, étude, participation, difficultés personnelles, solitude, doute. Pour orienter avec justesse, sans étiqueter."
+description: "Une grille de discernement pour repérer les besoins d'une personne : pratique, étude, participation, difficultés, solitude, doute."
 level: intermédiaire
 order: 8
-updated: 2026-11-28
 sources:
   - titre: "Réflexion éditoriale de la rédaction"
     reference: "Foi, Pratique et Étude"

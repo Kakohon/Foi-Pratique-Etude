@@ -3,7 +3,6 @@ title: "Étape 7 — Trouver un accompagnement et une communauté"
 description: "Septième étape : trouver un accompagnement humain et une communauté, via les organisations officielles de la SGI, pour ne pas avancer seul."
 level: débutant
 order: 7
-updated: 2026-11-28
 sources:
   - titre: "Soka Gakkai France"
     reference: "soka-bouddhisme.fr"

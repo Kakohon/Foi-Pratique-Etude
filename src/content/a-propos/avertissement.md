@@ -1,9 +1,8 @@
 ---
 title: "Avertissement : une ressource d'accompagnement, pas une source officielle"
-description: "Ce site est une ressource d'accompagnement indépendante. Il ne remplace ni les publications officielles de la SGI, ni les responsables locaux, ni l'étude en groupe, ni les professionnels compétents."
+description: "Ce site est une ressource d'accompagnement indépendante : ni site officiel de la SGI, ni source doctrinale autonome. À lire avant toute pratique."
 level: débutant
 order: 7
-updated: 2026-11-28
 sources:
   - titre: "Réflexion éditoriale de la rédaction"
     reference: "Foi, Pratique et Étude"

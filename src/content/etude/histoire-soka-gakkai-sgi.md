@@ -1,9 +1,8 @@
 ---
 title: "Histoire de la Soka Gakkai et de la SGI"
-description: "De la société d'éducateurs fondée en 1930 au mouvement mondial pour la paix, la culture et l'éducation : repères historiques sur la Soka Gakkai et la SGI, fondés sur les sources officielles."
+description: "De la société d'éducateurs fondée en 1930 au mouvement mondial pour la paix, la culture et l'éducation : repères historiques sur la SGI."
 level: intermédiaire
 order: 5
-updated: 2026-11-28
 sources:
   - titre: "Our History (Notre histoire)"
     reference: "Soka Gakkai International — sokaglobal.org"
@@ -39,7 +38,7 @@ Le **26 janvier 1975**, la **Soka Gakkai International (SGI)** est fondée pour 
 
 ## Aujourd'hui
 
-La SGI est un mouvement bouddhiste laïc, actif pour la paix, la culture et l'éducation, fondé sur le respect de la dignité de la vie. Elle est distincte des écoles sacerdotales de Nichiren (Nichiren Shu, Nichiren Shoshu), avec lesquelles elle entretient une histoire complexe.
+La SGI est un mouvement bouddhiste laïc, actif pour la paix, la culture et l'éducation, fondé sur le respect de la dignité de la vie. Elle est distincte des écoles sacerdotales de Nichiren (Nichiren Shū, Nichiren Shōshū). Cette histoire est documentée : voir [les écoles après Nichiren](/transmission/ecoles-apres-nichiren/), [Nikko Shonin](/transmission/nikko-shonin/) et [la séparation de 1991](/transmission/rupture-1991/).
 
 ## Questions de réflexion
 
@@ -56,6 +55,7 @@ Lisez la [fiche d'un président fondateur](/presidents/) et notez une leçon pou
 - [Les présidents fondateurs](/presidents/)
 - [Combats et héritage des présidents](/etude/combats-heritage-presidents/)
 - [Chronologie de la SGI (ressources)](/ressources/)
+- [1991 : la séparation entre la Soka Gakkai et le clergé](/transmission/rupture-1991/)
 
 ## Conseils pour les responsables
 

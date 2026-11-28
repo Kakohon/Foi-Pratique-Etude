@@ -3,7 +3,6 @@ title: "Étape 4 — Établir une pratique quotidienne"
 description: "Quatrième étape : ancrer une pratique réaliste et durable dans la vie quotidienne, avec une pratique minimale et sans culpabilité."
 level: débutant
 order: 4
-updated: 2026-11-28
 sources:
   - titre: "Réflexion éditoriale de la rédaction"
     reference: "Foi, Pratique et Étude"

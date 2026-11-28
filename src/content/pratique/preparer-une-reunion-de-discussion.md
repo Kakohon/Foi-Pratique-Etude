@@ -1,9 +1,8 @@
 ---
 title: "Comment préparer une réunion de discussion"
-description: "La réunion de discussion est le lieu de base de la vie communautaire. Ce guide aide à la préparer avec soin : accueil, étude, partage, chant et conclusion, dans un esprit de liberté et de respect."
+description: "La réunion de discussion est le lieu de base de la vie communautaire. Ce guide aide à la préparer : accueil, étude, partage, chant."
 level: intermédiaire
 order: 11
-updated: 2026-11-28
 sources:
   - titre: "Réflexion éditoriale de la rédaction"
     reference: "Foi, Pratique et Étude"

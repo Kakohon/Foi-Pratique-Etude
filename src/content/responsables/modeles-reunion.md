@@ -1,9 +1,8 @@
 ---
 title: "Modèles de réunion : ouverture, partage, étude, chant, conclusion"
-description: "Des déroulés types pour une réunion de discussion : ouverture, chant, étude, partage, conclusion. Souple, accueillant et respectueux de la liberté de chacun."
+description: "Des déroulés types pour une réunion de discussion : ouverture, chant, étude, partage, conclusion. Souple et respectueux de la liberté."
 level: intermédiaire
 order: 12
-updated: 2026-11-28
 sources:
   - titre: "Réflexion éditoriale de la rédaction"
     reference: "Foi, Pratique et Étude"

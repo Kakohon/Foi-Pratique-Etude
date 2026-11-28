@@ -1,9 +1,8 @@
 ---
 title: "Rappel éthique : confidentialité, respect des limites, non-jugement, absence de pression"
-description: "Le socle éthique de tout accompagnement : confidentialité, respect des limites, non-jugement, absence de pression, orientation vers les professionnels. À relire régulièrement."
+description: "Le socle éthique de tout accompagnement : confidentialité, respect des limites, non-jugement, absence de pression et orientation."
 level: intermédiaire
 order: 14
-updated: 2026-11-28
 sources:
   - titre: "Réflexion éditoriale de la rédaction"
     reference: "Foi, Pratique et Étude"

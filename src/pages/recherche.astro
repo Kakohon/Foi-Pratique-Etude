@@ -4,14 +4,14 @@ import Breadcrumbs from '../components/Breadcrumbs.astro';
 import { withBase } from '../lib/utils';
 const indexUrl = withBase('/search-index.json');
 ---
-<BaseLayout title="Recherche" description="Recherche globale dans Foi, Pratique et Étude : pages, termes, questions.">
+<BaseLayout title="Recherche" description="Recherche globale dans Foi, Pratique et Étude : pages, termes, questions." noindex={true}>
   <div class="container-narrow">
     <Breadcrumbs items={[{ label: 'Recherche' }]} />
     <h1>Recherche</h1>
     <p class="lead">Cherchez une page, un terme ou une question. La recherche se fait entièrement dans votre navigateur.</p>
     <div class="search-input-wrap">
       <span class="search-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></span>
-      <input type="search" id="search-input" placeholder="Rechercher une page, un terme, une question…" aria-label="Rechercher" autofocus />
+      <input type="search" id="search-input" placeholder="Rechercher une page, un terme, une question…" aria-label="Rechercher" />
     </div>
     <p class="notice" id="search-count" role="status" aria-live="polite"></p>
     <div id="search-results"></div>
@@ -23,7 +23,7 @@ const indexUrl = withBase('/search-index.json');
   const results = document.getElementById('search-results');
   const count = document.getElementById('search-count');
   let index = [];
-  const sectionNames = { foi: 'Foi', pratique: 'Pratique', etude: 'Étude', responsables: 'Responsables', presidents: 'Présidents', 'sutra-du-lotus': 'Sutra du Lotus', parcours: 'Parcours', 'a-propos': 'À propos', nichiren: 'Nichiren', encouragements: 'Encouragements', ressources: 'Ressources' };
+  const sectionNames = { foi: 'Foi', pratique: 'Pratique', etude: 'Étude', responsables: 'Responsables', presidents: 'Présidents', 'sutra-du-lotus': 'Sutra du Lotus', parcours: 'Parcours', 'a-propos': 'À propos', concepts: 'Comprendre', nichiren: 'Nichiren', encouragements: 'Encouragements', ressources: 'Ressources' };
   fetch(indexUrl).then((r) => r.json()).then((d) => { index = d; search(); }).catch(() => { count.textContent = 'Index de recherche indisponible.'; });
   function esc(s) { return s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c])); }
   function highlight(text, terms) {

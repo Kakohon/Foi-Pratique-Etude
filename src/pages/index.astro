@@ -1,16 +1,10 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import EncouragementDuJour from '../components/EncouragementDuJour.astro';
-import ArticleCard from '../components/ArticleCard.astro';
 import { withBase } from '../lib/utils';
-import { sortedEntries } from '../lib/paths';
 import faq from '../data/faq.json';
 import livres from '../data/livres.json';
 
-const pratique = await sortedEntries('pratique');
-const foi = await sortedEntries('foi');
-const debutant = pratique.find((e) => e.id === 'premiers-pas');
-const gongyo = pratique.find((e) => e.id === 'apprendre-le-gongyo');
 const aLire = livres.filter((l) => l.niveau === 'débutant').slice(0, 3);
 const faqHome = faq.slice(0, 4);
 const jsonLd = [{
@@ -20,18 +14,28 @@ const jsonLd = [{
   inLanguage: 'fr',
   url: new URL(withBase('/'), Astro.site ?? 'https://kakohon.github.io').href,
 }];
+const steps = [
+  { href: '/parcours/01-decouvrir/', title: 'Découvrir', text: 'Lire une présentation simple, sans rien décider.' },
+  { href: '/parcours/02-comprendre-nam-myoho-renge-kyo/', title: 'Comprendre Nam-myoho-renge-kyo', text: 'Explorer son sens sans attendre de résultat magique.' },
+  { href: '/parcours/03-apprendre-le-gongyo/', title: 'Apprendre le Gongyo', text: 'Découvrir la structure et les premiers pas.' },
+  { href: '/parcours/04-pratique-quotidienne/', title: 'Établir une pratique', text: 'Choisir une routine douce et durable.' },
+  { href: '/parcours/05-premiere-reunion/', title: 'Participer à une première réunion', text: 'Découvrir une réunion, librement et sans pression.' },
+  { href: '/parcours/06-etude-sutra-du-lotus/', title: 'Commencer l’étude', text: 'Explorer le Sutra du Lotus et les concepts essentiels.' },
+  { href: '/parcours/07-accompagnement-communaute/', title: 'Trouver un accompagnement', text: 'Identifier une personne de confiance et une communauté.' },
+  { href: '/parcours/08-vie-nichiren/', title: 'Approfondir la vie de Nichiren', text: 'Lire la chronologie et les écrits.' },
+  { href: '/parcours/09-responsabilite-contribution/', title: 'Contribuer à son rythme', text: 'Relier sa réflexion à des actions bienveillantes.' },
+];
 ---
-<BaseLayout title="Foi, Pratique et Étude — bouddhisme de Nichiren (SGI)" description="Une porte d’entrée vers la foi, la pratique et l’étude dans le bouddhisme de Nichiren. Ressource francophone indépendante, sourcée et bienveillante." jsonLd={jsonLd}>
+<BaseLayout title="Bouddhisme de Nichiren : guide francophone indépendant pour débuter" description="Une porte d’entrée vers la foi, la pratique et l’étude dans le bouddhisme de Nichiren. Ressource francophone indépendante, sourcée et bienveillante." jsonLd={jsonLd} alternates={[{ lang: 'fr', href: '/' }, { lang: 'en', href: '/en/' }]}>
   <section class="hero">
     <div class="container hero-grid">
       <div>
         <h1>Une porte d’entrée vers la foi, la pratique et l’étude</h1>
         <p class="lead">Une ressource chaleureuse et sourcée pour découvrir, pratiquer et étudier le bouddhisme de Nichiren tel que pratiqué dans la Soka Gakkai Internationale. Chacun avance à son rythme.</p>
         <div class="hero-actions">
-          <a class="btn btn-primary" href={withBase('/parcours/')}>Découvrir</a>
+          <a class="btn btn-primary" href={withBase('/parcours/')}>Commencer le parcours en 9 étapes</a>
           <a class="btn btn-secondary" href={withBase('/pratique/apprendre-le-gongyo/')}>Apprendre le Gongyo</a>
-          <a class="btn btn-gold" href={withBase('/encouragements/')}>Encouragement du jour</a>
-          <a class="btn btn-secondary" href={withBase('/responsables/')}>Ressources responsables</a>
+          <a class="btn btn-secondary" href={withBase('/encouragements/')}>Encouragement du jour</a>
         </div>
       </div>
       <img class="hero-img" src={withBase('/images/hero.jpg')} alt="Illustration apaisée d’un lotus et d’une lumière douce au lever du jour" width="640" height="400" />
@@ -59,23 +63,30 @@ const jsonLd = [{
           <p>Sutra du Lotus, écrits de Nichiren, présidents de la SGI, méthode d’étude et bibliothèque.</p>
           <span class="card-link">Explorer l’étude →</span>
         </a>
+        <a class="card" href={withBase('/transmission/')}>
+          <span class="card-icon" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12h16M12 4v16"/><circle cx="12" cy="12" r="8"/></svg></span>
+          <h3>Histoire et transmission</h3>
+          <p>Nikko Shonin, les écoles issues de Nichiren et la séparation de 1991 : des faits datés, sans polémique.</p>
+          <span class="card-link">Lire les repères historiques →</span>
+        </a>
       </div>
     </div>
   </section>
 
   <section class="section">
     <div class="container">
-      <div class="section-title"><h2>Par où commencer ?</h2><a class="section-link" href={withBase('/parcours/')}>Le parcours complet →</a></div>
+      <div class="section-title"><h2>Par où commencer ? Neuf étapes</h2><a class="section-link" href={withBase('/parcours/')}>Le parcours complet →</a></div>
       <ol class="steps">
-        <li><div><h3>Découvrir</h3><p>Lire une présentation simple, sans rien décider.</p></div></li>
-        <li><div><h3>Comprendre Nam-myoho-renge-kyo</h3><p>Explorer son sens sans attendre de résultat magique.</p></div></li>
-        <li><div><h3>Apprendre le Gongyo</h3><p>Découvrir la structure et les premiers pas.</p></div></li>
-        <li><div><h3>Établir une pratique</h3><p>Choisir une routine douce et durable.</p></div></li>
-        <li><div><h3>Poser ses questions</h3><p>Lire, questionner et comparer les sources.</p></div></li>
-        <li><div><h3>Rencontrer la communauté</h3><p>Découvrir une réunion, librement et sans pression.</p></div></li>
-        <li><div><h3>Étudier progressivement</h3><p>Explorer le Sutra du Lotus et les concepts essentiels.</p></div></li>
-        <li><div><h3>Contribuer à son rythme</h3><p>Relier sa réflexion à des actions bienveillantes.</p></div></li>
+        {steps.map((s) => (
+          <li>
+            <div>
+              <h3><a href={withBase(s.href)}>{s.title}</a></h3>
+              <p>{s.text}</p>
+            </div>
+          </li>
+        ))}
       </ol>
+      <p class="notice">Vous préférez un premier pas très simple ? Lisez <a href={withBase('/pratique/premiers-pas/')}>Premiers pas : commencer sa pratique</a> (10 minutes, sans engagement).</p>
     </div>
   </section>
 
@@ -139,7 +150,7 @@ const jsonLd = [{
     <div class="container-narrow">
       <div class="callout callout-warning">
         <p class="callout-title">Sources et avertissement éditorial</p>
-        <p>Ce site est une ressource communautaire indépendante, <strong>ni site officiel de la SGI, ni source doctrinale autonome</strong>. Il ne remplace ni l’accompagnement humain, ni l’étude en groupe, ni les publications officielles. Chaque citation est sourcée ; les réflexions éditoriales sont signalées. La pratique ne remplace aucun soin ni accompagnement professionnel.</p>
+        <p>Ce site est une ressource communautaire indépendante, <strong>ni site officiel de la SGI, ni source doctrinale autonome</strong>. Il ne remplace ni l’accompagnement humain, ni l’étude en groupe, ni les publications officielles. Les citations sont sourcées et les traductions de travail sont signalées ; les réflexions éditoriales sont signalées. La pratique ne remplace aucun soin ni accompagnement professionnel.</p>
         <a href={withBase('/a-propos/avertissement/')}>Lire l’avertissement complet →</a> · <a href={withBase('/a-propos/politique-sources/')}>Politique de sources →</a>
       </div>
     </div>

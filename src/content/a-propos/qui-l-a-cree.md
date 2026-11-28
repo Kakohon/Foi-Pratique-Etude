@@ -1,9 +1,8 @@
 ---
-title: "Qui a créé ce site ?"
-description: "Foi, Pratique et Étude est un projet communautaire indépendant, porté par des pratiquants et des contributeurs. Le code et les contenus sont versionnés publiquement sur GitHub."
+title: "Qui édite ce site, et qui le relit ?"
+description: "Foi, Pratique et Étude est un projet communautaire indépendant, porté par des pratiquants et des contributeurs."
 level: débutant
 order: 2
-updated: 2026-11-28
 sources:
   - titre: "Dépôt GitHub du projet"
     reference: "github.com/Kakohon/Foi-Pratique-Etude"
@@ -20,7 +19,7 @@ Le code source et les contenus sont versionnés publiquement sur GitHub : [Kakoh
 
 ## Relecture
 
-Les contenus sont relus selon une checklist de validation doctrinale, éditoriale, juridique et technique. Toute contribution est soumise à cette relecture avant publication. Le site invite les personnes compétentes et les responsables à signaler les erreurs.
+Les contenus sont **en cours de relecture** selon une checklist de validation doctrinale, éditoriale, juridique et technique. Chaque page affiche son statut de relecture (« en cours de relecture » ou « relu par … le … ») : aucune page n'est présentée comme relue tant qu'une personne compétente ne l'a pas effectivement relue. Le site invite les personnes compétentes et les responsables à signaler les erreurs via le [formulaire de contact](/contact/) ou une issue GitHub.
 
 ## Contact
 

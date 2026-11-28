@@ -1,9 +1,8 @@
 ---
 title: "Accompagner avec écoute, respect et encouragement"
-description: "L'écoute est le cœur de l'accompagnement. Cette page explique comment écouter vraiment, respecter le rythme de l'autre et encourager sans flatter ni minimiser."
+description: "L'écoute est le cœur de l'accompagnement : écouter vraiment, respecter le rythme de l'autre et encourager sans flatter ni forcer."
 level: intermédiaire
 order: 2
-updated: 2026-11-28
 sources:
   - titre: "Réflexion éditoriale de la rédaction"
     reference: "Foi, Pratique et Étude"

@@ -1,9 +1,8 @@
 ---
 title: "Modèles de messages d'encouragement, de suivi et d'invitation"
-description: "Des modèles de messages sobres, chaleureux et sans pression : bienvenue, suivi, invitation, encouragement dans l'épreuve, relance douce. À adapter avec sincérité."
+description: "Des modèles de messages sobres, chaleureux et sans pression : bienvenue, suivi, invitation, encouragement dans l'épreuve, relance douce. À adapter."
 level: intermédiaire
 order: 11
-updated: 2026-11-28
 sources:
   - titre: "Réflexion éditoriale de la rédaction"
     reference: "Foi, Pratique et Étude"

@@ -1,9 +1,8 @@
 ---
-title: "Gérer les situations sensibles avec discernement"
-description: "Détresse psychologique, conflit, deuil, maladie, emprise, difficultés financières : repères pour reconnaître les situations qui dépassent l'accompagnement spirituel et orienter vers les personnes compétentes."
+title: "Quand orienter vers un professionnel : repères et numéros"
+description: "Détresse psychologique, conflit, deuil, maladie, emprise : repères pour orienter vers les professionnels."
 level: approfondissement
 order: 9
-updated: 2026-11-28
 sources:
   - titre: "Réflexion éditoriale de la rédaction"
     reference: "Foi, Pratique et Étude"
@@ -13,14 +12,23 @@ sources:
 
 Un responsable n'est ni médecin, ni psychologue, ni juriste, ni conseiller financier. Certaines situations dépassent le cadre de l'accompagnement spirituel et exigent une orientation vers des professionnels. Reconnaître cette limite est un acte de responsabilité et de compassion.
 
+## Numéros utiles (France)
+
+- **Urgences : 15 (SAMU) ou 112** (numéro européen) — danger immédiat, malaise, blessure.
+- **Détresse psychologique : 3114** — numéro national de prévention du suicide, 24 h/24, gratuit et confidentiel.
+- **Enfance en danger : 119** (Allô Enfance en Danger).
+- **Violences conjugales : 3919** (SOS Hommes Battus / Violences Conjugales).
+
+Ces numéros sont valables en France métropolitaine ; vérifiez-les sur [service-public.fr](https://www.service-public.fr/) avant de les diffuser. Hors de France, orientez vers les services d'urgence locaux.
+
 ## Situations qui exigent une orientation
 
-- **Détresse psychologique** : idées noires, angoisses envahissantes, dépression → professionnel de santé mentale.
+- **Détresse psychologique** : idées noires, angoisses envahissantes, dépression → professionnel de santé mentale (3114 en cas de crise).
 - **Maladie** : symptômes, douleur, traitement → médecin. La pratique ne remplace jamais les soins.
 - **Deuil compliqué** : peine qui empêche de vivre → accompagnement spécialisé.
-- **Conflit ou violence** : violence conjugale, harcèlement, emprise → professionnels et autorités compétentes.
+- **Conflit ou violence** : violence conjugale (3919), harcèlement, emprise → professionnels et autorités compétentes.
 - **Difficultés financières ou juridiques** : dettes, litiges → conseillers compétents.
-- **Mineurs en danger** : protection de l'enfance → autorités compétentes.
+- **Mineurs en danger** : protection de l'enfance (119) → autorités compétentes.
 
 ## Comment orienter avec tact
 
@@ -40,7 +48,7 @@ Un responsable n'est ni médecin, ni psychologue, ni juriste, ni conseiller fina
 
 ## Exemple concret
 
-Une personne confie des idées noires. Le responsable écoute avec gravité, ne minimise pas, et propose avec tact de consulter un professionnel, tout en restant présent. Il en parle à un responsable plus expérimenté. C'est la juste mesure.
+Une personne confie des idées noires. Le responsable écoute avec gravité, ne minimise pas, propose avec tact de consulter un professionnel (3114 en cas de crise), tout en restant présent. Il en parle à un responsable plus expérimenté. C'est la juste mesure.
 
 ## Questions de réflexion
 
@@ -60,4 +68,4 @@ Identifiez les ressources professionnelles disponibles dans votre région (sant�
 
 ## Conseils pour les responsables
 
-En cas de danger immédiat, contactez les services d'urgence. Ne restez jamais seul face à une situation grave. La bienveillance inclut l'orientation vers les compétents.
+En cas de danger immédiat, contactez les services d'urgence (15 ou 112). Ne restez jamais seul face à une situation grave : informez un responsable plus expérimenté. La bienveillance inclut l'orientation vers les compétents.

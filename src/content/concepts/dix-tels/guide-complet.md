@@ -1,16 +1,15 @@
 ---
-title: '« Les Dix Tels : guide complet pour débutants »'
+title: "Les Dix Tels : dix angles pour lire une situation"
 description: Une lecture progressive des dix aspects de la réalité, dans le contexte du chapitre des Moyens du Sutra du Lotus.
 level: débutant
 order: 1
-updated: 2026-11-28
 sources:
   - titre: The Lotus Sutra
     auteur: Burton Watson, trad.
     reference: Chapitre 2, Expedient Means
   - titre: The Record of the Orally Transmitted Teachings
     auteur: Nichiren
-    reference: Sélection à vérifier dans l’édition autorisée avant citation
+    reference: Voir l’édition autorisée (ACEP / WND) pour la citation exacte
 ---
 
 ## En une phrase
@@ -70,4 +69,4 @@ Choisissez une situation ordinaire, décrivez séparément ce qui est observable
 1. Pourquoi distinguer apparence et nature ? 2. Quelles conditions influencent une action ? 3. En quoi une capacité diffère-t-elle d’une action ? 4. Comment éviter le fatalisme ? 5. Quelle traduction votre édition emploie-t-elle ?
 
 ## Sources et limites
-Sutra du Lotus, chap. 2, dans une traduction publiée et identifiée ; Nichiren, écrits et commentaires dans une édition autorisée à préciser ; ressources d’étude officielles de la SGI. Aucune citation littérale n’est reproduite ici. Les interprétations sont présentées comme repères pédagogiques, à vérifier et faire relire par des personnes compétentes avant publication doctrinale.
+Sutra du Lotus, chap. 2, dans une traduction publiée et identifiée ; Nichiren, écrits et commentaires dans une édition autorisée à préciser ; ressources d’étude officielles de la SGI. Aucune citation littérale n’est reproduite ici. Les interprétations sont présentées comme repères pédagogiques, présentées comme repères pédagogiques ; une relecture par une personne compétente est en cours.

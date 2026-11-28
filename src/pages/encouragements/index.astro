@@ -5,15 +5,15 @@ import EncouragementDuJour from '../../components/EncouragementDuJour.astro';
 import encouragements from '../../data/encouragements.json';
 import { withBase } from '../../lib/utils';
 ---
-<BaseLayout title="Encouragements quotidiens" description="30 encouragements : 12 citations vérifiées (avec source exacte) et 18 réflexions éditoriales originales. Une méditation, une question et une action par jour.">
+<BaseLayout title="Encouragements quotidiens" description="30 encouragements : 12 citations sourcées (avec source exacte) et 18 réflexions éditoriales originales. Une méditation, une question et une action par jour.">
   <div class="container-narrow">
     <Breadcrumbs items={[{ label: 'Encouragements' }]} />
     <h1>Encouragements quotidiens</h1>
     <p class="lead">Trente encouragements pour nourrir la pratique : une citation ou une réflexion, une explication, une question et une action concrète. L'encouragement du jour change automatiquement chaque jour.</p>
     <EncouragementDuJour />
     <div class="callout callout-note" style="margin-top:2rem;">
-      <p class="callout-title">Citations vérifiées ou réflexions éditoriales ?</p>
-      <p>Les <strong>citations vérifiées</strong> sont attribuées à un auteur, un ouvrage et une référence précis. Les <strong>réflexions éditoriales</strong> sont des méditations originales de la rédaction, clairement signalées — jamais présentées comme des paroles canoniques. <a href={withBase('/foi/encouragements-et-citations/')}>Notre politique de citation →</a></p>
+      <p class="callout-title">Citations sourcées ou réflexions éditoriales ?</p>
+      <p>Les <strong>citations sourcées</strong> sont attribuées à un auteur, un ouvrage et une référence précis. Les <strong>réflexions éditoriales</strong> sont des méditations originales de la rédaction, clairement signalées — jamais présentées comme des paroles canoniques. <a href={withBase('/foi/encouragements-et-citations/')}>Notre politique de citation →</a></p>
     </div>
     <h2>Les 30 encouragements</h2>
     {encouragements.map((e) => (

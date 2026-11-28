@@ -1,9 +1,8 @@
 ---
 title: "La causalité, le karma et la responsabilité"
-description: "Le karma n'est pas une fatalité : c'est l'ensemble des causes et des effets que nous créons. Cette page explique la causalité bouddhique et la responsabilité personnelle qu'elle implique."
+description: "Le karma n'est pas une fatalité : c'est l'ensemble des causes et des effets que nous créons. Causalité bouddhique et responsabilité."
 level: intermédiaire
 order: 7
-updated: 2026-11-28
 sources:
   - titre: "Le Daimoku du Sutra du Lotus"
     auteur: "Nichiren Daishonin, citant Nagarjuna"
@@ -50,7 +49,7 @@ Identifiez une habitude négative (parole, réaction, pensée). Aujourd'hui, cr�
 
 ## Pour aller plus loin
 
-- [Les dix états de vie](/foi/dix-etats-de-vie/)
+- [Les dix états de vie](/concepts/dix-mondes/guide-complet/)
 - [Foi, espoir et transformation intérieure](/foi/foi-espoir-transformation/)
 - [Glossaire : karma, causalité, hendoku iyaku](/ressources/glossaire/)
 

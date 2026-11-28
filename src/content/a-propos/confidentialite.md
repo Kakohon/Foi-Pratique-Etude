@@ -1,9 +1,8 @@
 ---
 title: "Politique de confidentialité"
-description: "Le site respecte la vie privée : pas de compte obligatoire, pas de cookies de suivi par défaut, données locales dans le navigateur, formulaires avec consentement explicite."
+description: "Le site respecte la vie privée : pas de compte obligatoire, pas de cookies de suivi par défaut, données locales dans le navigateur, formulaires avec."
 level: débutant
 order: 6
-updated: 2026-11-28
 sources:
   - titre: "Réflexion éditoriale de la rédaction"
     reference: "Foi, Pratique et Étude"

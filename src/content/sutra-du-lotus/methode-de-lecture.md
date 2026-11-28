@@ -3,7 +3,6 @@ title: "Sutra du Lotus : méthode de lecture pour débutant"
 description: "Une méthode progressive pour lire le Sutra du Lotus : par où commencer, comment lire, comment relier le texte à la vie, et comment partager."
 level: débutant
 order: 6
-updated: 2026-11-28
 sources:
   - titre: "Le Sutra du Lotus"
     reference: "nichirenlibrary.org"

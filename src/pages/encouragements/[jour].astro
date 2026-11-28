@@ -14,14 +14,14 @@ export function getStaticPaths() {
 const { e, prev, next } = Astro.props;
 const url = withBase(`/encouragements/${e.id}/`);
 ---
-<BaseLayout title={`Encouragement ${e.id} — ${e.type === 'citation' ? 'citation vérifiée' : 'réflexion éditoriale'}`} description={e.explication} ogType="article">
+<BaseLayout title={`Encouragement ${e.id} — ${e.type === 'citation' ? 'citation sourcée' : 'réflexion éditoriale'}`} description={e.explication} ogType="article">
   <div class="container-narrow">
     <Breadcrumbs items={[{ label: 'Encouragements', href: '/encouragements/' }, { label: `Jour ${e.id}` }]} />
     <article>
       <header>
         <h1>Encouragement du jour {e.id}</h1>
         <div class="page-meta">
-          <span class="badge" style={e.type === 'citation' ? 'background:var(--gold-soft);color:var(--primary);' : 'background:var(--bg-alt);color:var(--text-muted);'}>{e.type === 'citation' ? 'Citation vérifiée' : 'Réflexion éditoriale'}</span>
+          <span class="badge" style={e.type === 'citation' ? 'background:var(--gold-soft);color:var(--primary);' : 'background:var(--bg-alt);color:var(--text-muted);'}>{e.type === 'citation' ? 'Citation sourcée' : 'Réflexion éditoriale'}</span>
           <FavoriteButton url={url} title={`Encouragement ${e.id}`} section="Encouragements" />
           <PrintButton />
         </div>

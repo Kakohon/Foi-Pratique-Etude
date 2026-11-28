@@ -1,9 +1,8 @@
 ---
 title: "La pratique en période de difficulté, de doute, de fatigue ou de deuil"
-description: "Quand la vie pèse, la pratique peut soutenir — sans nier la douleur ni remplacer les soins. Repères doux pour pratiquer dans la fatigue, le doute, l'épreuve ou le deuil."
+description: "Quand la vie pèse, la pratique peut soutenir — sans nier la douleur ni remplacer les soins. Repères doux pour pratiquer dans la fatigue, le doute."
 level: intermédiaire
 order: 10
-updated: 2026-11-28
 sources:
   - titre: "L'hiver se transforme toujours en printemps"
     auteur: "Nichiren Daishonin"

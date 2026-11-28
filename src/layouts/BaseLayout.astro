@@ -12,10 +12,14 @@ interface Props {
   ogType?: 'website' | 'article';
   image?: string;
   jsonLd?: object[];
+  noindex?: boolean;
+  alternates?: { lang: string; href: string }[];
+  canonicalUrl?: string;
 }
-const { title, description, lang = 'fr', ogType = 'website', image = '/images/hero.jpg', jsonLd = [] } = Astro.props;
+const { title, description, lang = 'fr', ogType = 'website', image = '/images/hero.jpg', jsonLd = [], noindex = false, alternates = [], canonicalUrl } = Astro.props;
 const t = useTranslations(lang);
-const canonical = new URL(withBase(Astro.url.pathname), Astro.site ?? 'https://kakohon.github.io').href;
+// Astro.url.pathname inclut déjà la base : ne pas appliquer withBase (double préfixe).
+const canonical = canonicalUrl ?? new URL(Astro.url.pathname, Astro.site ?? 'https://kakohon.github.io').href;
 const ogImage = new URL(withBase(image), Astro.site ?? 'https://kakohon.github.io').href;
 const fullTitle = title.includes('Foi, Pratique') ? title : `${title} — Foi, Pratique et Étude`;
 const analyticsUrl = import.meta.env.PUBLIC_ANALYTICS_URL as string | undefined;
@@ -28,9 +32,14 @@ const analyticsDomain = import.meta.env.PUBLIC_ANALYTICS_DOMAIN as string | unde
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{fullTitle}</title>
     <meta name="description" content={description} />
+    {noindex && <meta name="robots" content="noindex, nofollow" />}
     <link rel="canonical" href={canonical} />
+    {alternates.map((a) => (
+      <link rel="alternate" hreflang={a.lang} href={new URL(withBase(a.href), Astro.site ?? 'https://kakohon.github.io').href} />
+    ))}
     <link rel="icon" type="image/svg+xml" href={withBase('/favicon.svg')} />
     <link rel="sitemap" href={withBase('/sitemap-index.xml')} />
+    <link rel="alternate" type="application/rss+xml" title="Encouragements — Foi, Pratique et Étude" href={withBase('/rss.xml')} />
     <meta name="generator" content={Astro.generator} />
     <meta property="og:site_name" content="Foi, Pratique et Étude" />
     <meta property="og:title" content={fullTitle} />

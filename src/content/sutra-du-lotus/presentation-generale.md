@@ -3,7 +3,6 @@ title: "Sutra du Lotus : présentation générale"
 description: "Le Sutra du Lotus est le texte fondateur du bouddhisme de Nichiren. Présentation simple de son origine, de son message et de sa place dans la pratique."
 level: débutant
 order: 1
-updated: 2026-11-28
 sources:
   - titre: "Le Sutra du Lotus (The Lotus Sutra), trad. Burton Watson"
     reference: "Columbia University Press ; nichirenlibrary.org"
@@ -35,4 +34,6 @@ Lisez le chapitre 2 dans une édition de référence et notez une phrase qui vou
 
 - [Contexte et structure](/sutra-du-lotus/contexte-et-structure/)
 - [Idées centrales](/sutra-du-lotus/idees-centrales/)
-- [Le Sutra du Lotus dans la foi](/foi/sutra-du-lotus-presentation/)
+- [Chapitres essentiels du Gongyo](/sutra-du-lotus/chapitres-essentiels/)
+- [Méthode de lecture](/sutra-du-lotus/methode-de-lecture/)
+- [Pourquoi étudier le Sutra aujourd'hui](/etude/pourquoi-etudier/)

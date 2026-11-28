@@ -1,9 +1,8 @@
 ---
 title: "Sutra du Lotus : chapitres essentiels"
-description: "Les chapitres clés du Sutra du Lotus pour la pratique de Nichiren : « Moyens opportuns » (2), « Durée de la vie » (16), et quelques autres repères pour la lecture."
+description: "Les chapitres clés du Sutra du Lotus pour la pratique de Nichiren : « Moyens opportuns » (2), « Durée de la vie » (16), et quelques autres repères."
 level: intermédiaire
 order: 4
-updated: 2026-11-28
 sources:
   - titre: "Le Sutra du Lotus, chapitres 2 et 16"
     reference: "nichirenlibrary.org"

@@ -1,9 +1,8 @@
 ---
 title: "La récitation de Nam-myoho-renge-kyo"
-description: "Nam-myoho-renge-kyo est le cœur de la pratique de Nichiren. Cette page explique ce que la récitation signifie, ce qu'elle vise — et ce qu'elle ne promet pas."
+description: "Nam-myoho-renge-kyo est le cœur de la pratique de Nichiren. Cette page explique ce que la récitation signifie, ce qu'elle vise — et ce qu'elle ne."
 level: débutant
 order: 3
-updated: 2026-11-28
 sources:
   - titre: "L'atteinte de la bouddhéité en cette existence"
     auteur: "Nichiren Daishonin"

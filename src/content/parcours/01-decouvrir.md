@@ -3,7 +3,6 @@ title: "Étape 1 — Découvrir le bouddhisme de Nichiren"
 description: "Première étape du parcours du débutant : découvrir le bouddhisme de Nichiren tel que pratiqué dans la SGI, sans rien décider, avec curiosité et liberté."
 level: débutant
 order: 1
-updated: 2026-11-28
 sources:
   - titre: "Soka Gakkai International — philosophie"
     reference: "sokaglobal.org"

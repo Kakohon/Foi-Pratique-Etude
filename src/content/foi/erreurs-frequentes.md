@@ -1,9 +1,8 @@
 ---
 title: "Erreurs fréquentes à éviter"
-description: "Recette miracle, comparaison, passivité, culpabilité, prosélytisme : cette page recense les méprises courantes sur la foi et la pratique, et propose des repères plus justes."
+description: "Recette miracle, comparaison, passivité, culpabilité, prosélytisme : cette page recense les méprises courantes sur la foi et la pratique, et propose."
 level: débutant
 order: 12
-updated: 2026-11-28
 sources:
   - titre: "L'atteinte de la bouddhéité en cette existence"
     auteur: "Nichiren Daishonin"

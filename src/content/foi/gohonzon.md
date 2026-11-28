@@ -1,9 +1,8 @@
 ---
 title: "Le Gohonzon : signification, respect et place dans la pratique"
-description: "Le Gohonzon est le support de la récitation dans le bouddhisme de Nichiren. Loin d'être une puissance extérieure, il est le miroir de la bouddhéité inhérente à chaque personne."
+description: "Le Gohonzon est le support de la récitation dans le bouddhisme de Nichiren. Loin d'être une puissance extérieure, il est le miroir de la bouddhéité."
 level: débutant
 order: 4
-updated: 2026-11-28
 sources:
   - titre: "La véritable nature du Gohonzon"
     auteur: "Nichiren Daishonin"
@@ -56,7 +55,7 @@ Avant votre prochaine récitation, prenez un instant pour saluer votre propre vi
 
 - [La récitation de Nam-myoho-renge-kyo](/foi/recitation-nam-myoho-renge-kyo/)
 - [Apprendre le Gongyo](/pratique/apprendre-le-gongyo/)
-- [Les dix états de vie](/foi/dix-etats-de-vie/)
+- [Les dix états de vie](/concepts/dix-mondes/guide-complet/)
 
 ## Conseils pour les responsables
 

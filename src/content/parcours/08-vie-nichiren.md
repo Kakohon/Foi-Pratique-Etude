@@ -3,7 +3,6 @@ title: "Étape 8 — Approfondir la vie de Nichiren Daishonin"
 description: "Huitième étape : approfondir la vie de Nichiren Daishonin, ses épreuves et son message, pour relier sa conviction à votre propre vie."
 level: débutant
 order: 8
-updated: 2026-11-28
 sources:
   - titre: "The Writings of Nichiren Daishonin — introduction"
     reference: "nichirenlibrary.org"

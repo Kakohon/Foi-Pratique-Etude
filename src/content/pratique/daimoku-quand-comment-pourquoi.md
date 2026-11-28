@@ -1,9 +1,8 @@
 ---
 title: "Daimoku : quand, comment et pourquoi le réciter"
-description: "Le daimoku — la récitation de Nam-myoho-renge-kyo — peut se pratiquer dans le Gongyo ou seul, à tout moment. Cette page explore quand, comment et pourquoi le réciter au-delà du rituel."
+description: "Le daimoku, récitation de Nam-myoho-renge-kyo, se pratique dans le Gongyo ou seul, à tout moment : quand, comment et pourquoi."
 level: débutant
 order: 7
-updated: 2026-11-28
 sources:
   - titre: "Le Daimoku du Sutra du Lotus"
     auteur: "Nichiren Daishonin"

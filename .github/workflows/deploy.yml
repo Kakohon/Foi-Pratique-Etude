@@ -30,7 +30,10 @@ jobs:
           SITE_URL: https://${{ github.repository_owner }}.github.io
           BASE_PATH: /${{ github.event.repository.name }}
         run: npm run build
-      - run: npm run check:output
+      - name: Vérifications post-build (liens internes, préfixe doublé)
+        env:
+          BASE_PATH: /${{ github.event.repository.name }}
+        run: npm run check:output
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

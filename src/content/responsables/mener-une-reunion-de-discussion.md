@@ -1,9 +1,8 @@
 ---
 title: "Mener une réunion de discussion : préparation, animation, suivi"
-description: "Guide complet pour préparer, animer et suivre une réunion de discussion : accueil, chant, étude, partage, conclusion et relance bienveillante. Un lieu de liberté et de reliance."
+description: "Guide pour préparer et animer une réunion de discussion : accueil, chant, étude, partage, conclusion et relance bienveillante."
 level: intermédiaire
 order: 5
-updated: 2026-11-28
 sources:
   - titre: "Réflexion éditoriale de la rédaction"
     reference: "Foi, Pratique et Étude"

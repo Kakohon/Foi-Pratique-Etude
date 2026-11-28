@@ -3,7 +3,6 @@ title: "Sutra du Lotus : contexte et structure"
 description: "Origine, composition en 28 chapitres, division en deux moitiés (shakumon et honmon) : repères pour situer le Sutra du Lotus et comprendre son architecture."
 level: intermédiaire
 order: 2
-updated: 2026-11-28
 sources:
   - titre: "Le Sutra du Lotus (The Lotus Sutra), trad. Burton Watson"
     reference: "nichirenlibrary.org"

@@ -1,9 +1,8 @@
 ---
 title: "Accueillir une personne qui découvre le bouddhisme de Nichiren"
-description: "La première rencontre ne cherche ni à convaincre ni à enrôler. Elle offre écoute, respect et liberté. Ce guide aide à accueillir une personne curieuse sans pression."
+description: "La première rencontre ne cherche ni à convaincre ni à enrôler. Elle offre écoute, respect et liberté. Ce guide aide à accueillir une personne."
 level: intermédiaire
 order: 3
-updated: 2026-11-28
 sources:
   - titre: "Réflexion éditoriale de la rédaction"
     reference: "Foi, Pratique et Étude"

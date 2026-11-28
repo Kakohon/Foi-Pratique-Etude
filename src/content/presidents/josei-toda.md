@@ -1,9 +1,8 @@
 ---
 title: "Josei Toda (1900-1958)"
-description: "Deuxième président de la Soka Gakkai, éducateur et éditeur. Reconstruit le mouvement après-guerre et prononce, le 8 septembre 1957, une déclaration historique pour l'abolition des armes nucléaires."
+description: "Deuxième président de la Soka Gakkai, éducateur et éditeur. Reconstruit le mouvement après-guerre et prononce, le 8 septembre 1957, une déclaration."
 level: intermédiaire
 order: 2
-updated: 2026-11-28
 sources:
   - titre: "Legacy of the Founding Presidents"
     reference: "Soka Gakkai International"
@@ -50,7 +49,7 @@ Comme Makiguchi, Toda refuse de soutenir le militarisme. Il est arrêté en **19
 
 Toda laisse l'idée que la paix commence par la transformation intérieure de chaque personne, et que la jeunesse porte l'avenir. Son appel pour l'abolition nucléaire reste une référence de l'engagement Soka pour la paix.
 
-## Citations vérifiées
+## Citations sourcées
 
 La déclaration du 8 septembre 1957 est un document historique attesté par les sources officielles de la SGI. Ce site en présente l'esprit (abolition des armes nucléaires, menace absolue pour le droit à la vie) sans reproduire de traduction mot à mot non vérifiée. Pour le texte exact, se reporter aux publications officielles de la SGI et à *La Révolution humaine*.
 

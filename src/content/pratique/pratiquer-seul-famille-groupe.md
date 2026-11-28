@@ -1,9 +1,8 @@
 ---
 title: "Pratiquer seul, en famille ou en groupe"
-description: "La pratique se vit seul, en famille ou en communauté. Cette page explore les forces et les repères de chaque cadre, pour une pratique libre, respectueuse et reliée."
+description: "La pratique se vit seul, en famille ou en communauté. Cette page explore les forces et les repères de chaque cadre, pour une pratique libre."
 level: débutant
 order: 9
-updated: 2026-11-28
 sources:
   - titre: "Réflexion éditoriale de la rédaction"
     reference: "Foi, Pratique et Étude"

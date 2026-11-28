@@ -1,9 +1,8 @@
 ---
 title: "Qu'est-ce que la foi dans le bouddhisme de Nichiren ?"
-description: "La foi n'est ni une croyance aveugle ni une recette miracle. Dans le bouddhisme de Nichiren, elle est une confiance active dans la dignité de la vie, qui se vérifie dans l'expérience, l'étude et l'action."
+description: "La foi n'est ni une croyance aveugle ni une recette miracle. Dans le bouddhisme de Nichiren, elle est une confiance active dans la dignité de la vie."
 level: débutant
 order: 1
-updated: 2026-11-28
 sources:
   - titre: "L'atteinte de la bouddhéité en cette existence"
     auteur: "Nichiren Daishonin"

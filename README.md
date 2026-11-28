@@ -8,7 +8,8 @@ Ressource francophone communautaire d'accompagnement au **bouddhisme de Nichiren
 - Site **statique** (Astro), contenus en **Markdown**, données en **JSON**.
 - Accessibilité **WCAG 2.2 AA** visée : contrastes, clavier, thème sombre/clair, taille de texte ajustable.
 - Recherche globale, favoris locaux, journal, checklist, plans 7/30/90 jours, quiz.
-- Aucune donnée personnelle collectée par défaut ; formulaires avec consentement explicite.
+- Aucune donnée personnelle collectée par défaut ; contact via GitHub Issues, newsletter désactivée tant qu'aucun service n'est configuré.
+- Repères d'urgence signalés (3114, 15 ou 112, 119, 3919) ; la pratique ne remplace jamais un soin.
 
 ## Démarrage rapide
 
@@ -32,8 +33,8 @@ npm test           # validate + build + check:output
 │   ├── assets/            # visuels
 │   ├── components/        # composants Astro (en-tête, cartes, chronologie, quiz…)
 │   ├── content/           # contenus Markdown par rubrique
-│   │   ├── foi/ pratique/ etude/ responsables/
-│   │   ├── presidents/ sutra-du-lotus/ parcours/ a-propos/
+│   │   ├── foi/ pratique/ etude/ transmission/ responsables/
+│   │   ├── presidents/ sutra-du-lotus/ concepts/ parcours/ a-propos/
 │   │   └── encouragements/ nichiren/ livres/ faq/  (données JSON, voir src/data)
 │   ├── data/              # données structurées JSON
 │   │   ├── encouragements.json (30)
@@ -51,13 +52,13 @@ npm test           # validate + build + check:output
 │   └── styles/            # charte graphique CSS
 ├── public/                # favicon, images, assets statiques
 ├── docs/                  # charte éditoriale, checklists, maquettes, modèles, plan 90 jours
-├── scripts/               # validation des données, vérifications post-build, base GitHub Pages
+├── scripts/               # validation des données et vérifications post-build
 └── .github/workflows/     # déploiement continu GitHub Pages
 ```
 
 ## Modifier le contenu
 
-- **Articles** : fichiers Markdown dans `src/content/<rubrique>/`. Frontmatter : `title`, `description`, `level` (débutant/intermédiaire/approfondissement), `order`, `updated`, `sources[]`. Le corps suit la trame : sections, exemple, questions de réflexion, action simple, « Pour aller plus loin », « Conseils pour les responsables ». Voir `docs/modeles/fiche-article.md`.
+- **Articles** : fichiers Markdown dans `src/content/<rubrique>/`. Frontmatter : `title`, `description` (70 à 160 caractères, phrase complète), `level` (débutant/intermédiaire/approfondissement), `order`, `sources[]`, et éventuellement `review: {status, by, date}` (`en-relecture` par défaut). Ne renseignez `updated` qu'après une modification réelle : aucune date n'est affichée sans elle. Le corps suit la trame : sections, exemple, questions de réflexion, action simple, « Pour aller plus loin », « Conseils pour les responsables ». Voir `docs/modeles/fiche-article.md`.
 - **Données** : fichiers JSON dans `src/data/`. Après modification, lancer `npm run validate`.
 - **Nouvel article** : créer le `.md`, puis il apparaît automatiquement dans la rubrique et la recherche.
 
@@ -72,12 +73,15 @@ Le site est statique : déployable sur **Netlify**, **Vercel** ou **GitHub Pages
 ### GitHub Pages (sous-chemin projet)
 Le workflow `.github/workflows/deploy.yml` est fourni. Pour un site projet `https://<user>.github.io/Foi-Pratique-Etude` :
 - Variables : `SITE_URL=https://<user>.github.io` et `BASE_PATH=/Foi-Pratique-Etude`.
-- Le script `scripts/apply-base.mjs` réécrit les liens internes du HTML pour le sous-chemin.
+- La base est appliquée à la construction : `withBase()` pour les liens des composants, plugin `remarkBase()` pour les liens Markdown. Aucune réécriture du HTML après coup (l'ancien `apply-base.mjs` a été supprimé : il doublait le préfixe).
+- Vérification rapide : `SITE_URL=https://<user>.github.io BASE_PATH=/Foi-Pratique-Etude npm run build`, puis chercher `/Foi-Pratique-Etude/Foi-Pratique-Etude/` dans `dist/` (doit être vide).
 - Activer Pages via « GitHub Actions » dans les paramètres du dépôt.
 
 ## Formulaires et analytics
 
-- **Formulaires** (contact, newsletter) : sans endpoint, ils ouvrent le logiciel de messagerie (mailto), sans stockage. Pour un envoi réel, configurer `PUBLIC_FORM_ENDPOINT` (Formspree, Netlify Forms, backend dédié) et documenter le traitement dans la politique de confidentialité.
+- **Contact** : formulaire qui compose un message (copie dans le presse-papiers) et renvoie vers les **issues GitHub** du dépôt ; aucune adresse e-mail factice.
+- **Newsletter** : masquée tant que `PUBLIC_FORM_ENDPOINT` n'est pas configuré. Pour l'activer, brancher un service (Formspree, Netlify Forms, backend dédié) avec double consentement et désinscription, puis documenter le traitement dans la politique de confidentialité.
+- **Flux RSS** : `/rss.xml` diffuse les 30 encouragements sans collecte de données.
 - **Analytics** : aucun par défaut. Optionnel sans cookies via `PUBLIC_ANALYTICS_URL` (Plausible / GoatCounter) + `PUBLIC_ANALYTICS_DOMAIN`.
 - Voir `.env.example`.
 
@@ -91,7 +95,7 @@ Le workflow `.github/workflows/deploy.yml` est fourni. Pour un site projet `http
 
 ## Multilingue
 
-Le français est complet. L'anglais est amorcé (`/en/`, dictionnaire `src/i18n/ui.ts`). Pour ajouter une langue : compléter le dictionnaire, créer les pages `/<lang>/…` et traduire les contenus en respectant la charte.
+Le français est complet. L'anglais est amorcé (`/en/`, dictionnaire `src/i18n/ui.ts`) et marqué `noindex` avec `hreflang` réciproque tant qu'il reste une page de présentation. Pour ajouter une langue : compléter le dictionnaire, créer les pages `/<lang>/…` et traduire les contenus en respectant la charte.
 
 ## Fiabilité et éthique
 

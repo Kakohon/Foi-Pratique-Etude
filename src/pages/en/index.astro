@@ -2,7 +2,7 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { withBase } from '../../lib/utils';
 ---
-<BaseLayout title="Faith, Practice and Study" description="A gateway to faith, practice and study in Nichiren Buddhism (SGI). The full English version is in progress; the French version is complete." lang="en">
+<BaseLayout title="Faith, Practice and Study" description="A gateway to faith, practice and study in Nichiren Buddhism (SGI). The full English version is in progress; the French version is complete." lang="en" noindex={true} alternates={[{ lang: 'fr', href: '/' }, { lang: 'en', href: '/en/' }]}>
   <div class="container-narrow">
     <h1>Faith, Practice and Study</h1>
     <p class="lead">A gateway to faith, practice and study in Nichiren Buddhism as practiced in the Soka Gakkai International (SGI).</p>

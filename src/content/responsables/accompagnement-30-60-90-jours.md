@@ -1,9 +1,8 @@
 ---
 title: "Accompagner un nouveau pratiquant : 30, 60 et 90 premiers jours"
-description: "Un accompagnement progressif et souple : découvrir et se sentir accueilli (30 jours), ancrer la pratique et l'étude (60 jours), approfondir et contribuer (90 jours). Des invitations, pas des échéances."
+description: "Un accompagnement progressif et souple : accueillir (30 jours), ancrer la pratique et l'étude (60 jours), approfondir et transmettre (90)."
 level: intermédiaire
 order: 4
-updated: 2026-11-28
 sources:
   - titre: "Réflexion éditoriale de la rédaction"
     reference: "Foi, Pratique et Étude"

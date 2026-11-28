@@ -1,9 +1,8 @@
 ---
 title: "Combats, héritage et idées centrales des présidents de la SGI"
-description: "Au-delà des biographies, cette page synthétise les combats, les idées et l'héritage des trois présidents fondateurs : création de valeur, révolution humaine, abolition nucléaire, dialogue et paix."
+description: "Au-delà des biographies, cette page synthétise les combats, les idées et l'héritage des trois présidents fondateurs : création de valeur, révolution."
 level: intermédiaire
 order: 6
-updated: 2026-11-28
 sources:
   - titre: "Legacy of the Founding Presidents"
     reference: "Soka Gakkai International"

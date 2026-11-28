@@ -1,7 +1,49 @@
 ---
-import SectionIndex from '../../components/SectionIndex.astro';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import { sortedEntries } from '../../lib/paths';
+import { withBase } from '../../lib/utils';
 const entries = await sortedEntries('parcours');
-const section = { id: 'parcours', title: 'Parcours du débutant', href: '/parcours/', description: 'Neuf étapes progressives pour découvrir, pratiquer, étudier et contribuer, à votre rythme.' };
+// Points d'entrée par besoin : le hub ne présuppose aucun parcours unique.
+const shortcuts = [
+  { href: '/pratique/premiers-pas/', title: 'Je veux simplement commencer', text: '10 minutes de lecture, sans engagement : quoi faire les premiers jours.' },
+  { href: '/pratique/apprendre-le-gongyo/', title: 'Je veux apprendre le Gongyo', text: 'Structure, rythme, prononciation, avec le livret officiel.' },
+  { href: '/etude/methode-etude/', title: 'Je veux étudier', text: 'Une méthode simple pour lire, questionner et appliquer.' },
+  { href: '/transmission/nikko-shonin/', title: 'Je veux comprendre l’histoire', text: 'Nikko Shonin, les écoles issues de Nichiren, la rupture de 1991.' },
+  { href: '/responsables/', title: 'J’accompagne quelqu’un', text: 'Accueillir, écouter, orienter sans imposer.' },
+  { href: '/pratique/pratique-periodes-difficiles/', title: 'Je traverse une période difficile', text: 'Repères doux, sans promesse, et orientation vers les professionnels.' },
+];
 ---
-<SectionIndex section={section} entries={entries} />
+<BaseLayout title="Parcours du débutant" description="Neuf étapes progressives pour découvrir, pratiquer, étudier et contribuer à votre rythme — et des raccourcis selon votre besoin du moment.">
+  <div class="container">
+    <Breadcrumbs items={[{ label: 'Parcours du débutant' }]} />
+    <h1>Parcours du débutant</h1>
+    <p class="lead">Neuf étapes progressives, à suivre dans l’ordre ou à picorer. Rien n’est obligatoire et aucun résultat n’est promis : vous avancez à votre rythme, et vous pouvez vous arrêter à tout moment.</p>
+
+    <div class="callout callout-note">
+      <p class="callout-title">Pas envie d’un parcours complet ?</p>
+      <p>Choisissez directement ce dont vous avez besoin aujourd’hui.</p>
+      <ul class="tag-list">
+        {shortcuts.map((s) => (
+          <li><a href={withBase(s.href)}>{s.title}</a></li>
+        ))}
+      </ul>
+    </div>
+
+    <h2>Les neuf étapes</h2>
+    <ol class="steps">
+      {entries.map((e) => (
+        <li>
+          <div>
+            <h3><a href={withBase(`/parcours/${e.id}/`)}>{e.data.title}</a></h3>
+            <p>{e.data.description}</p>
+          </div>
+        </li>
+      ))}
+    </ol>
+
+    <h2>Ce que ce parcours ne fait pas</h2>
+    <p>Il ne remplace ni une rencontre humaine, ni les publications officielles de la SGI, ni un accompagnement médical ou psychologique. Il ne promet aucun bénéfice matériel : la pratique bouddhique est un chemin de transformation intérieure, pas une technique de résultat.</p>
+    <p><a class="btn btn-secondary" href={withBase('/pratique/premiers-pas/')}>Commencer par les tout premiers pas</a></p>
+  </div>
+</BaseLayout>

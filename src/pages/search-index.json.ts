@@ -1,8 +1,11 @@
 import type { APIRoute } from 'astro';
 import { getCollection } from 'astro:content';
 import { stripMarkdown, withBase } from '../lib/utils';
+import glossaire from '../data/glossaire.json';
+import faq from '../data/faq.json';
+import encouragements from '../data/encouragements.json';
 
-const collections = ['foi', 'pratique', 'etude', 'responsables', 'presidents', 'sutra-du-lotus', 'parcours', 'a-propos'] as const;
+const collections = ['foi', 'pratique', 'etude', 'responsables', 'presidents', 'sutra-du-lotus', 'parcours', 'a-propos', 'concepts', 'transmission'] as const;
 
 export const GET: APIRoute = async () => {
   const items: any[] = [];
@@ -20,10 +23,43 @@ export const GET: APIRoute = async () => {
       });
     }
   }
+  // Glossaire entrée par entrée : chaque terme est trouvable par son nom.
+  for (const t of glossaire) {
+    items.push({
+      title: t.terme,
+      url: withBase('/ressources/glossaire/'),
+      description: t.definition,
+      section: 'ressources',
+      level: 'débutant',
+      text: `${t.terme} ${t.categorie} ${t.definition}`,
+    });
+  }
+  // FAQ entrée par entrée.
+  for (const f of faq) {
+    items.push({
+      title: f.question,
+      url: withBase('/ressources/faq/'),
+      description: f.reponse,
+      section: 'ressources',
+      level: 'débutant',
+      text: `${f.question} ${f.reponse}`,
+    });
+  }
+  // Encouragements entrée par entrée.
+  for (const e of encouragements) {
+    items.push({
+      title: `Encouragement ${e.id} — ${e.type === 'citation' ? 'citation sourcée' : 'réflexion éditoriale'}`,
+      url: withBase(`/encouragements/${e.id}/`),
+      description: e.explication,
+      section: 'encouragements',
+      level: 'débutant',
+      text: `${e.citation} ${e.explication} ${e.question} ${e.action} ${e.auteur}`,
+    });
+  }
   const staticPages = [
     { title: 'Accueil', url: '/', description: 'Une porte d’entrée vers la foi, la pratique et l’étude dans le bouddhisme de Nichiren.', section: 'accueil', text: 'foi pratique étude gongyo encouragement responsables parcours' },
     { title: 'Chronologie de Nichiren Daishonin', url: '/nichiren/', description: 'La vie de Nichiren en 14 étapes : naissance, études, déclaration, persécutions, exils, héritage.', section: 'nichiren', text: 'nichiren chronologie 1222 1253 sado minobu perseculion exile' },
-    { title: 'Encouragements quotidiens', url: '/encouragements/', description: '30 encouragements : citations vérifiées et réflexions éditoriales, avec source exacte.', section: 'encouragements', text: 'encouragement citation gosho reflexion quotidienne' },
+    { title: 'Encouragements quotidiens', url: '/encouragements/', description: '30 encouragements : citations sourcées et réflexions éditoriales, avec source exacte.', section: 'encouragements', text: 'encouragement citation gosho reflexion quotidienne' },
     { title: 'Glossaire', url: '/ressources/glossaire/', description: '50 termes essentiels du bouddhisme de Nichiren.', section: 'ressources', text: 'glossaire lexique termes daimoku gongyo gohonzon karma' },
     { title: 'FAQ', url: '/ressources/faq/', description: 'Questions fréquentes sur la foi, la pratique et le site.', section: 'ressources', text: 'faq questions frequentes' },
     { title: 'Bibliothèque de lecture', url: '/ressources/livres/', description: 'Livres essentiels et ressources officielles, classés par niveau.', section: 'ressources', text: 'livres bibliotheque lecture gosho sutra ikeda' },

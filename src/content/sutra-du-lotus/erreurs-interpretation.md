@@ -1,9 +1,8 @@
 ---
 title: "Sutra du Lotus : erreurs d'interprétation à éviter"
-description: "Lecture littérale, magique, exclusive ou culpabilisante : les méprises courantes dans l'interprétation du Sutra du Lotus, et des repères pour une lecture juste."
+description: "Lecture littérale, magique, exclusive ou culpabilisante : les méprises courantes dans l'interprétation du Sutra du Lotus, et des repères."
 level: approfondissement
 order: 8
-updated: 2026-11-28
 sources:
   - titre: "Réflexion éditoriale de la rédaction"
     reference: "Foi, Pratique et Étude"

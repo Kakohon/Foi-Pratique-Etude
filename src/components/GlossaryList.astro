@@ -3,6 +3,12 @@ interface Term { terme: string; categorie: string; definition: string }
 interface Props { terms: Term[] }
 const { terms } = Astro.props;
 const categories = [...new Set(terms.map((t) => t.categorie))];
+const catBadge = (c: string) => {
+  if (c === 'Pratique') return 'badge-debutant';
+  if (c === 'Doctrine' || c === 'Concepts') return 'badge-intermediaire';
+  if (c === 'Écrits') return 'badge-approfondissement';
+  return 'badge-review';
+};
 ---
 <div data-glossary>
   <div class="search-input-wrap">
@@ -17,7 +23,7 @@ const categories = [...new Set(terms.map((t) => t.categorie))];
   <div data-glossary-list>
     {terms.map((t) => (
       <details class="accordion" data-glossary-item data-cat={t.categorie} data-text={`${t.terme} ${t.definition}`.toLowerCase()}>
-        <summary><span>{t.terme}</span><span class="badge badge-intermediaire">{t.categorie}</span></summary>
+        <summary><span>{t.terme}</span><span class={`badge ${catBadge(t.categorie)}`}>{t.categorie}</span></summary>
         <div class="accordion-body"><p>{t.definition}</p></div>
       </details>
     ))}

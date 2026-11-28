@@ -1,9 +1,8 @@
 ---
 title: "Comment réciter Nam-myoho-renge-kyo"
-description: "Un guide pratique et rassurant pour la récitation : posture, rythme, prononciation, intention. Pour les nouveaux comme pour les pratiquants réguliers qui veulent retrouver la simplicité."
+description: "Un guide pratique et rassurant pour la récitation : posture, rythme, prononciation, intention. Pour les nouveaux comme pour les pratiquants réguliers."
 level: débutant
 order: 2
-updated: 2026-11-28
 sources:
   - titre: "L'atteinte de la bouddhéité en cette existence"
     auteur: "Nichiren Daishonin"

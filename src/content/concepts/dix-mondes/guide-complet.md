@@ -1,10 +1,15 @@
 ---
-title: '« Les Dix Mondes : guide complet »'
-description: Comprendre dix états de vie comme des expériences humaines changeantes, non comme des lieux.
+title: "Les Dix Mondes : dix états de vie"
+description: "Les dix états de vie, de l'enfer à la bouddha : une cartographie changeante, jamais une étiquette, et des repères de pratique."
 level: débutant
 order: 2
-updated: 2026-11-28
+review:
+  status: en-relecture
 sources:
+  - titre: "Lettre à Gijo-bo"
+    auteur: "Nichiren Daishonin"
+    reference: "The Writings of Nichiren Daishonin, vol. 1, p. 389-390"
+    url: "https://www.nichirenlibrary.org/en/wnd-1/Content/41"
   - titre: The Lotus Sutra
     auteur: Burton Watson, trad.
     reference: Chapitres 2 et 16
@@ -53,3 +58,16 @@ Dans la tradition SGI, daimoku et Gongyo sont pratiqués comme moyens de faire �
 
 ## Sources et prudence
 Sutra du Lotus, notamment chapitres 2 et 16, dans une traduction identifiée ; dictionnaires bouddhiques et publications SGI à citer avec édition/page. Les termes et interprétations varient. Les difficultés de santé ou de sécurité ne doivent pas être attribuées au karma ; chercher une aide compétente est pleinement légitime.
+
+## Pour aller plus loin
+
+- [Les Dix Tels : dix angles pour lire une situation](/concepts/dix-tels/guide-complet/)
+- [Ichinen Sanzen : trois mille mondes dans un instant de vie](/concepts/ichinen-sanzen/guide-debutants/)
+- [Les Neuf Consciences](/concepts/neuf-consciences/guide-debutants/)
+- [Causalité, karma et responsabilité](/foi/causalite-karma-responsabilite/)
+- [Glossaire : les dix états](/ressources/glossaire/)
+- [Parcours du débutant](/parcours/)
+
+## Conseils pour les responsables
+
+Utilisez les dix états comme un outil de compréhension, jamais comme une étiquette pour juger quelqu'un. Aidez la personne à observer ses états avec bienveillance et à choisir celui depuis lequel elle veut agir.

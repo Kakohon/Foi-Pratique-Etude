@@ -1,9 +1,8 @@
 ---
 title: "Textes du Gongyo : traduction, explications et droits"
-description: "Pourquoi ce site ne reproduit pas la liturgie intégrale du Gongyo, où trouver les textes officiels, et comment les étudier dans le respect des droits d'auteur."
+description: "Pourquoi ce site ne reproduit pas la liturgie intégrale du Gongyo, où trouver les textes officiels, et comment les étudier dans le respect des droits."
 level: débutant
 order: 5
-updated: 2026-11-28
 sources:
   - titre: "Le Sutra du Lotus (The Lotus Sutra)"
     reference: "nichirenlibrary.org"

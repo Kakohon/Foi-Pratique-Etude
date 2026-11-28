@@ -1,9 +1,8 @@
 ---
 title: "Tsunesaburo Makiguchi (1871-1944)"
-description: "Premier président fondateur de la Soka Gakkai, éducateur et géographe, père de la pédagogie de la création de valeur. Mort en prison pour avoir refusé de soutenir le militarisme, il incarne le courage de la conscience."
+description: "Premier président fondateur de la Soka Gakkai, éducateur et géographe, père de la pédagogie de la création de valeur. Mort en prison pour avoir."
 level: intermédiaire
 order: 1
-updated: 2026-11-28
 sources:
   - titre: "Legacy of the Founding Presidents"
     reference: "Soka Gakkai International"
@@ -48,7 +47,7 @@ Makiguchi refuse de compromettre ses convictions : il s'oppose à l'enrôlement 
 
 Makiguchi laisse une pédagogie humaniste et un témoignage de conscience. Son idée que l'éducation doit servir le bonheur des enfants continue d'inspirer les institutions Soka et les éducateurs du monde entier.
 
-## Citations vérifiées
+## Citations sourcées
 
 Aucune citation directe mot à mot n'est reproduite ici faute de vérification suffisante. Ses idées sont présentées comme une synthèse éditoriale d'après les sources officielles. Pour ses textes, se reporter à *Education for Creative Living* (trad. Dayle Bethel, Iowa State University Press, 1989) et aux publications de la SGI.
 

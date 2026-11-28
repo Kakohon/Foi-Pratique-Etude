@@ -3,7 +3,6 @@ title: "Sutra du Lotus : questions d'étude"
 description: "Une banque de questions pour étudier le Sutra du Lotus en groupe ou seul : sens, application, images et lien avec la vie quotidienne."
 level: intermédiaire
 order: 7
-updated: 2026-11-28
 sources:
   - titre: "Réflexion éditoriale de la rédaction"
     reference: "Foi, Pratique et Étude"

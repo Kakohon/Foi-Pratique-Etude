@@ -1,16 +1,15 @@
 ---
-title: '« Les Neuf Consciences : guide pour débutants »'
+title: "Les Neuf Consciences : de la perception à la vie fondamentale"
 description: Présentation traditionnelle des niveaux de conscience, sans les confondre avec un modèle clinique moderne.
 level: approfondissement
 order: 4
-updated: 2026-11-28
 sources:
   - titre: The Soka Gakkai Dictionary of Buddhism
     auteur: Soka Gakkai
     reference: Entrées consciousness, alaya-vijñāna et amala-vijñāna
   - titre: Awakening to the Lotus Sutra
     auteur: Daisaku Ikeda
-    reference: Édition et pages à compléter lors de la vérification
+    reference: Voir l’édition française (ACEP) pour les pages exactes
 ---
 
 ## En une phrase

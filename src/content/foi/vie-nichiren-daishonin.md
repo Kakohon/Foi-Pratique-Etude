@@ -1,9 +1,8 @@
 ---
 title: "La vie de Nichiren Daishonin et son message"
-description: "Moine japonais du XIIIe siècle, Nichiren a établi la pratique de Nam-myoho-renge-kyo au prix de persécutions et d'exils. Sa vie est celle d'une conviction mise au service de la dignité de la vie et de la paix."
+description: "Moine japonais du XIIIe siècle, Nichiren a établi la pratique de Nam-myoho-renge-kyo au prix de persécutions et d'exils. Sa vie est celle d'une."
 level: débutant
 order: 8
-updated: 2026-11-28
 sources:
   - titre: "The Writings of Nichiren Daishonin — introduction et notices historiques"
     reference: "nichirenlibrary.org"
@@ -61,7 +60,7 @@ Lisez la [chronologie interactive](/nichiren/) et choisissez un événement. Éc
 
 - [Chronologie de Nichiren Daishonin](/nichiren/)
 - [Les écrits de Nichiren](/etude/ecrits-de-nichiren/)
-- [Le Sutra du Lotus : présentation](/foi/sutra-du-lotus-presentation/)
+- [Le Sutra du Lotus : présentation](/sutra-du-lotus/presentation-generale/)
 
 ## Conseils pour les responsables
 

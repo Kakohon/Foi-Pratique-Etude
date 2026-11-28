@@ -1,9 +1,8 @@
 ---
 title: "Préserver l'équilibre personnel du responsable"
-description: "Un responsable qui s'épuise ne peut plus soutenir personne. Prendre soin de son sommeil, de ses limites, de sa pratique et de sa joie est un acte de responsabilité, pas un luxe."
+description: "Un responsable qui s'épuise ne peut plus soutenir personne. Prendre soin de son sommeil, de ses limites et de sa pratique est essentiel."
 level: intermédiaire
 order: 10
-updated: 2026-11-28
 sources:
   - titre: "Réflexion éditoriale de la rédaction"
     reference: "Foi, Pratique et Étude"

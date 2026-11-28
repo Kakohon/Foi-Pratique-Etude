@@ -1,0 +1,7 @@
+---
+import SectionIndex from '../../components/SectionIndex.astro';
+import { sortedEntries } from '../../lib/paths';
+const entries = await sortedEntries('transmission');
+const section = { id: 'transmission', title: 'Histoire et transmission', href: '/transmission/', description: 'Nikko Shonin, les écoles issues de Nichiren et la séparation de 1991 : des faits datés et des lectures attribuées, sans polémique.' };
+---
+<SectionIndex section={section} entries={entries} />
