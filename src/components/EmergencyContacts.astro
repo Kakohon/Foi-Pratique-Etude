@@ -1,0 +1,78 @@
+---
+// Numéros d'urgence : la communauté vit au Maroc, est issue de la SGI Côte d'Ivoire
+// et le site est aussi lu depuis la France. Les trois jeux sont affichés, chaque
+// numéro rattaché explicitement à son pays — un numéro valable dans un pays ne
+// l'est pas dans un autre (le 3114 français, par exemple, ne répond pas au Maroc).
+interface Props {
+  compact?: boolean;
+  exclude?: string[];
+}
+const { compact = false, exclude = [] } = Astro.props;
+const countries = [
+  {
+    id: 'maroc',
+    label: 'Maroc',
+    lines: [
+      { num: '141', what: 'SAMU — urgence médicale' },
+      { num: '15', what: 'Protection civile — incendie, accident, secours' },
+      { num: '19', what: 'Police (ville)' },
+      { num: '177', what: 'Gendarmerie royale (routes, zones rurales)' },
+      { num: '112', what: 'Urgences depuis un mobile' },
+    ],
+  },
+  {
+    id: "cote-divoire",
+    label: "Côte d'Ivoire",
+    lines: [
+      { num: '185', what: 'SAMU — urgence médicale' },
+      { num: '180', what: 'Sapeurs-pompiers' },
+      { num: '110 / 111 / 170', what: 'Police secours' },
+    ],
+  },
+  {
+    id: 'france',
+    label: 'France',
+    lines: [
+      { num: '15 ou 112', what: 'Urgence médicale' },
+      { num: '3114', what: 'Prévention du suicide (24 h/24, gratuit)' },
+      { num: '119', what: 'Enfance en danger' },
+      { num: '3919', what: 'Violences faites aux femmes' },
+    ],
+  },
+].filter((c) => !exclude.includes(c.id));
+---
+{
+  compact ? (
+    <p class="emergency-inline">
+      <strong>Urgence — Maroc :</strong> 141 (SAMU) · 15 (secours) · 19 (police) · 177 (gendarmerie).
+      {' '}<strong>Côte d’Ivoire :</strong> 185 (SAMU) · 180 (pompiers) · 110 (police).
+      {' '}<strong>France :</strong> 15 ou 112 · 3114.
+    </p>
+  ) : (
+    <div class="callout callout-urgent" role="note">
+      <p class="callout-title">En cas d’urgence, n’utilisez pas ce formulaire</p>
+      <p>
+        Appelez directement les secours de votre pays. Nous répondons aussi vite que possible, mais
+        nous ne sommes pas un service d’urgence et nous ne pouvons pas intervenir.
+      </p>
+      <div class="emergency-grid">
+        {countries.map((c) => (
+          <div>
+            <p class="emergency-country">{c.label}</p>
+            <ul class="emergency-list">
+              {c.lines.map((l) => (
+                <li><strong>{l.num}</strong> — {l.what}</li>
+              ))}
+            </ul>
+          </div>
+        ))}
+      </div>
+      <p class="notice">
+        La pratique bouddhique ne remplace jamais un soin, un traitement ni une aide d’urgence.
+        Au Maroc, en cas de détresse psychologique aiguë, rendez-vous aux urgences de l’hôpital
+        le plus proche ou appelez le 141 : il n’existe pas de ligne nationale de prévention du
+        suicide équivalente au 3114 français.
+      </p>
+    </div>
+  )
+}

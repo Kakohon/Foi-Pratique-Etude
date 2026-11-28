@@ -12,23 +12,42 @@ sources:
 
 Un responsable n'est ni médecin, ni psychologue, ni juriste, ni conseiller financier. Certaines situations dépassent le cadre de l'accompagnement spirituel et exigent une orientation vers des professionnels. Reconnaître cette limite est un acte de responsabilité et de compassion.
 
-## Numéros utiles (France)
+## Numéros utiles selon le pays
 
-- **Urgences : 15 (SAMU) ou 112** (numéro européen) — danger immédiat, malaise, blessure.
-- **Détresse psychologique : 3114** — numéro national de prévention du suicide, 24 h/24, gratuit et confidentiel.
-- **Enfance en danger : 119** (Allô Enfance en Danger).
-- **Violences conjugales : 3919** (SOS Hommes Battus / Violences Conjugales).
+Un numéro d'urgence n'est valable que dans son pays : le 3114 français ne répond pas au Maroc, le 141 marocain ne répond pas en France. Vérifiez toujours le numéro local avant de le communiquer.
 
-Ces numéros sont valables en France métropolitaine ; vérifiez-les sur [service-public.fr](https://www.service-public.fr/) avant de les diffuser. Hors de France, orientez vers les services d'urgence locaux.
+### Maroc
+
+- **141** — SAMU, urgence médicale.
+- **15** — Protection civile : incendie, accident, secours.
+- **19** — Police (en ville) ; **177** — Gendarmerie royale (routes et zones rurales).
+- **112** — urgences depuis un mobile.
+
+Il n'existe pas, à notre connaissance, de ligne nationale de prévention du suicide équivalente au 3114 français. En cas de détresse aiguë, orientez vers les urgences de l'hôpital le plus proche ou le 141.
+
+### Côte d'Ivoire
+
+- **185** — SAMU, urgence médicale.
+- **180** — Sapeurs-pompiers.
+- **110 / 111 / 170** — Police secours.
+
+### France
+
+- **15 ou 112** — urgence médicale.
+- **3114** — prévention du suicide, 24 h/24, gratuit et confidentiel.
+- **119** — Allô Enfance en Danger.
+- **3919** — violences faites aux femmes.
+
+Hors de ces trois pays, orientez vers les services d'urgence locaux et vers un professionnel de santé.
 
 ## Situations qui exigent une orientation
 
-- **Détresse psychologique** : idées noires, angoisses envahissantes, dépression → professionnel de santé mentale (3114 en cas de crise).
+- **Détresse psychologique** : idées noires, angoisses envahissantes, dépression → professionnel de santé mentale (urgences locales en cas de crise).
 - **Maladie** : symptômes, douleur, traitement → médecin. La pratique ne remplace jamais les soins.
 - **Deuil compliqué** : peine qui empêche de vivre → accompagnement spécialisé.
-- **Conflit ou violence** : violence conjugale (3919), harcèlement, emprise → professionnels et autorités compétentes.
+- **Conflit ou violence** : violence conjugale, harcèlement, emprise → professionnels et autorités compétentes.
 - **Difficultés financières ou juridiques** : dettes, litiges → conseillers compétents.
-- **Mineurs en danger** : protection de l'enfance (119) → autorités compétentes.
+- **Mineurs en danger** : protection de l'enfance → autorités compétentes.
 
 ## Comment orienter avec tact
 
@@ -68,4 +87,4 @@ Identifiez les ressources professionnelles disponibles dans votre région (sant�
 
 ## Conseils pour les responsables
 
-En cas de danger immédiat, contactez les services d'urgence (15 ou 112). Ne restez jamais seul face à une situation grave : informez un responsable plus expérimenté. La bienveillance inclut l'orientation vers les compétents.
+En cas de danger immédiat, contactez les services d'urgence de votre pays (Maroc : 141 ou 15 ; France : 15 ou 112). Ne restez jamais seul face à une situation grave : informez un responsable plus expérimenté. La bienveillance inclut l'orientation vers les compétents.

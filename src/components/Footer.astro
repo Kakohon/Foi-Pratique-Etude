@@ -2,6 +2,7 @@
 import { withBase } from '../lib/utils';
 import { sections } from '../lib/sections';
 import { useTranslations, type Lang } from '../i18n/ui';
+import EmergencyContacts from './EmergencyContacts.astro';
 interface Props { lang?: Lang }
 const { lang = 'fr' } = Astro.props;
 const t = useTranslations(lang);
@@ -14,7 +15,7 @@ const year = new Date().getFullYear();
         <h2>Foi, Pratique et Étude</h2>
         <p>{t('footer.notice')}</p>
         <p>Ce site ne remplace ni l’accompagnement humain, ni l’étude en groupe, ni les responsables locaux, ni les publications officielles de la SGI.</p>
-        <p><strong>En cas d’urgence (France) : 15 ou 112</strong> · <strong>Détresse : 3114</strong> · <strong>Enfance en danger : 119</strong> · <strong>Violences conjugales : 3919</strong>.</p>
+        <EmergencyContacts compact />
       </div>
       <nav aria-label="Rubriques">
         <h3>Rubriques</h3>

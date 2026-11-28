@@ -2,25 +2,80 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Breadcrumbs from '../components/Breadcrumbs.astro';
 import ContactForm from '../components/ContactForm.astro';
+import EmergencyContacts from '../components/EmergencyContacts.astro';
 import { withBase } from '../lib/utils';
 ---
-<BaseLayout title="Contact" description="Poser une question, demander une orientation vers un groupe local, ou proposer une correction. Formulaire avec consentement explicite.">
+<BaseLayout title="Contact et mise en relation" description="Écrire à la communauté : poser une question, demander à rejoindre un groupe au Maroc ou être mis en relation avec la SGI, en Côte d'Ivoire ou ailleurs.">
   <div class="container-narrow">
     <Breadcrumbs items={[{ label: 'Contact' }]} />
-    <h1>Contact & demande d'accompagnement</h1>
-    <p class="lead">Une question, une demande d'orientation vers un groupe, ou une correction à proposer ? Écrivez-nous. Nous ne sommes pas un service officiel de la SGI ; pour l'accompagnement local, nous vous orienterons vers les organisations compétentes.</p>
-    <div class="callout callout-urgent" role="note">
-      <p class="callout-title">En cas d'urgence, ne passez pas par ce formulaire</p>
-      <p><strong>Urgences (France) : 15 ou 112</strong> · <strong>Détresse psychologique : 3114</strong> (24 h/24, gratuit) · <strong>Enfance en danger : 119</strong> · <strong>Violences conjugales : 3919</strong>. La pratique ne remplace jamais un soin ni une aide urgente. Numéros valables en France métropolitaine — vérifiez sur <a href="https://www.service-public.fr/" target="_blank" rel="noopener noreferrer">service-public.fr</a>.</p>
+
+    <h1>Contactez-nous</h1>
+    <p class="lead">
+      Une question sur la pratique, une demande pour rejoindre un groupe, une correction à
+      proposer ? Écrivez-nous : nous vous répondons personnellement, sans engagement et sans
+      prosélytisme.
+    </p>
+
+    <div class="callout callout-note">
+      <p class="callout-title">Qui sommes-nous ?</p>
+      <p>
+        Une petite communauté francophone de pratiquants du bouddhisme de Nichiren <strong>issue de
+        la Soka Gakkai International de Côte d’Ivoire</strong>, aujourd’hui installée au
+        <strong>Maroc</strong>. Ce site est un projet <strong>indépendant</strong> : il n’est ni un
+        site officiel de la SGI, ni une source doctrinale autonome, et il ne remplace ni les
+        responsables locaux, ni les publications officielles.
+      </p>
+      <p class="notice">
+        Pour un rattachement officiel à la SGI Côte d’Ivoire, nous vous orientons vers
+        l’organisation compétente plutôt que d’agir en son nom.
+      </p>
     </div>
+
+    <h2>Nous écrire</h2>
+    <p>
+      Dites-nous où vous en êtes : simple curiosité, reprise de pratique, recherche d’un groupe près
+      de chez vous, question d’étude. Aucune question n’est naïve et rien ne vous engage.
+    </p>
     <ContactForm />
-    <div class="callout callout-note" style="margin-top:2rem;">
-      <p class="callout-title">Pour trouver un groupe local</p>
-      <p>Le plus fiable est de contacter directement la <a href="https://www.soka-bouddhisme.fr/" target="_blank" rel="noopener noreferrer">Soka Gakkai France</a> ou la <a href="https://www.sokaglobal.org/" target="_blank" rel="noopener noreferrer">SGI</a> de votre pays. Ce site peut vous aider à être orienté, sans engagement.</p>
+
+    <h2>Rejoindre un groupe ou une réunion de discussion</h2>
+    <p>
+      Les réunions de discussion se tiennent chaque mois, partout dans le monde. C’est le lieu le
+      plus simple pour rencontrer des pratiquants et découvrir l’enseignement de Nichiren sans rien
+      décider. Indiquez votre ville dans le formulaire : nous vous aiderons à trouver le groupe le
+      plus proche.
+    </p>
+    <div class="callout">
+      <p class="callout-title">Vous êtes au Maroc</p>
+      <p>
+        Nous sommes une équipe réduite et bénévole : selon les villes, il n’existe pas encore de
+        groupe constitué. Nous vous le dirons franchement et, si vous le souhaitez, nous vous
+        accompagnerons à distance pour débuter — sans vous faire croire à une structure qui
+        n’existerait pas.
+      </p>
     </div>
+    <div class="callout">
+      <p class="callout-title">Vous êtes en Côte d’Ivoire ou ailleurs</p>
+      <p>
+        Le plus fiable est de passer par l’organisation SGI de votre pays. Pour la Côte d’Ivoire,
+        précisez-le dans votre message : nous vous orienterons vers les interlocuteurs compétents.
+        Pour les autres pays, le répertoire de la <a href="https://www.sokaglobal.org/" target="_blank" rel="noopener noreferrer">Soka Gakkai International</a>
+        recense les organisations locales, et la <a href="https://www.soka-bouddhisme.fr/contact" target="_blank" rel="noopener noreferrer">Soka Gakkai France</a>
+        pour la France.
+      </p>
+    </div>
+
+    <h2>Urgences</h2>
+    <EmergencyContacts />
+
     <div class="callout callout-warning">
-      <p class="callout-title">Important</p>
-      <p>Ce formulaire ne recueille aucune donnée sensible. En cas de détresse médicale ou psychologique, contactez un professionnel ou les services d'urgence : la pratique ne remplace pas les soins.</p>
+      <p class="callout-title">Ce que ce formulaire n’est pas</p>
+      <p>
+        Ce n’est ni un service d’urgence, ni un cabinet médical, psychologique ou juridique. Nous ne
+        recueillons aucune donnée sensible et nous ne demandons jamais d’argent, de coordonnées
+        bancaires ni de contribution financière. Si quelqu’un se présente comme notre représentant
+        et sollicite un paiement, ne donnez pas suite et prévenez-nous.
+      </p>
     </div>
   </div>
 </BaseLayout>
