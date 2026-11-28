@@ -1,0 +1,39 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import PrintButton from '../../components/PrintButton.astro';
+---
+<BaseLayout title="Fiche Gongyo" description="Fiche imprimable : structure du Gongyo, méthode d’apprentissage et prononciation. Sans reproduction de la liturgie protégée.">
+  <div class="container-narrow">
+    <Breadcrumbs items={[{ label: 'Ressources', href: '/ressources/' }, { label: 'Fiches', href: '/ressources/telechargements/' }, { label: 'Fiche Gongyo' }]} />
+    <div class="page-meta"><h1 style="margin:0;">Fiche Gongyo</h1><PrintButton /></div>
+    <div class="prose">
+      <p class="lead">Structure et méthode d'apprentissage. Le texte intégral est protégé : procurez-vous le livret officiel auprès de la SGI (ACEP).</p>
+      <h2>Les quatre temps</h2>
+      <ol>
+        <li><strong>Hoben-pon</strong> — extrait du chapitre 2 (« Moyens opportuns »).</li>
+        <li><strong>Juryo-hon</strong> — extrait du chapitre 16 (« Durée de la vie du Bouddha »).</li>
+        <li><strong>Daimoku</strong> — récitation de Nam-myoho-renge-kyo.</li>
+        <li><strong>Prières silencieuses</strong> — gratitude, détermination pour la paix, vœux pour soi et les autres, souvenir des défunts.</li>
+      </ol>
+      <h2>Méthode en cinq étapes</h2>
+      <ol>
+        <li>Écouter un pratiquant réciter.</li>
+        <li>Commencer par le daimoku seul.</li>
+        <li>Apprendre les extraits morceau par morceau, avec le livret.</li>
+        <li>Comprendre le sens des prières silencieuses.</li>
+        <li>Assembler et ajuster la durée à sa vie.</li>
+      </ol>
+      <h2>Prononciation du daimoku</h2>
+      <p><strong>nam-myo-ho-ren-gué-kyo</strong> — rythme régulier et confortable. La sincérité prime sur la phonétique parfaite.</p>
+      <h2>Repères</h2>
+      <ul>
+        <li>Commencer petit : 3 à 5 minutes.</li>
+        <li>Régularité douce, pas performance.</li>
+        <li>Reprendre sans culpabilité après une interruption.</li>
+        <li>La pratique ne remplace ni les soins ni l'action concrète.</li>
+      </ul>
+      <p class="notice">Foi, Pratique et Étude — ressource indépendante. Texte intégral : livret officiel SGI / ACEP.</p>
+    </div>
+  </div>
+</BaseLayout>

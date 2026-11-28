@@ -1,0 +1,23 @@
+---
+import { withBase } from '../lib/utils';
+interface Event { periode: string; evenement: string; contexte: string; enseignement: string; source: { titre: string; url?: string }; lien: { href: string; label: string } }
+interface Props { events: Event[] }
+const { events } = Astro.props;
+---
+<ol class="timeline">
+  {events.map((e) => (
+    <li class="timeline-item">
+      <span class="timeline-date">{e.periode}</span>
+      <h3>{e.evenement}</h3>
+      <p>{e.contexte}</p>
+      <details>
+        <summary>Enseignement, source et lecture</summary>
+        <div class="timeline-body">
+          <p><strong>Leçon :</strong> {e.enseignement}</p>
+          <p class="timeline-source"><strong>Source :</strong> {e.source.url ? <a href={e.source.url} target="_blank" rel="noopener noreferrer">{e.source.titre}</a> : e.source.titre}</p>
+          <p class="mb-0"><a href={withBase(e.lien.href)}>{e.lien.label} →</a></p>
+        </div>
+      </details>
+    </li>
+  ))}
+</ol>

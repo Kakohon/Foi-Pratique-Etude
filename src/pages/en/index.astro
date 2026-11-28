@@ -1,0 +1,32 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { withBase } from '../../lib/utils';
+---
+<BaseLayout title="Faith, Practice and Study" description="A gateway to faith, practice and study in Nichiren Buddhism (SGI). The full English version is in progress; the French version is complete." lang="en">
+  <div class="container-narrow">
+    <h1>Faith, Practice and Study</h1>
+    <p class="lead">A gateway to faith, practice and study in Nichiren Buddhism as practiced in the Soka Gakkai International (SGI).</p>
+    <div class="callout callout-note">
+      <p class="callout-title">English version in progress</p>
+      <p>This website is currently being translated. The <strong>French version is complete</strong> and fully sourced. The English version will follow the same editorial charter: warm, clear, respectful, non-proselytizing, and rigorously sourced.</p>
+      <p><a href={withBase('/')}>Switch to the French version →</a></p>
+    </div>
+    <h2>What you will find</h2>
+    <ul>
+      <li><strong>Faith</strong> — the meaning of faith, the Gohonzon, the ten worlds, karma, and Nichiren's message.</li>
+      <li><strong>Practice</strong> — Nam-myoho-renge-kyo, Gongyo step by step, daily routine, practice in difficult times.</li>
+      <li><strong>Study</strong> — the Lotus Sutra, Nichiren's writings, the founding presidents, study method and library.</li>
+      <li><strong>Leaders</strong> — ethical, practical guides for welcoming, listening and supporting without imposing.</li>
+    </ul>
+    <h2>Official sources</h2>
+    <ul>
+      <li><a href="https://www.sokaglobal.org/" target="_blank" rel="noopener noreferrer">Soka Gakkai International</a></li>
+      <li><a href="https://www.nichirenlibrary.org/en/" target="_blank" rel="noopener noreferrer">Nichiren Buddhism Library</a></li>
+      <li><a href="https://www.daisakuikeda.org/" target="_blank" rel="noopener noreferrer">Daisaku Ikeda (official website)</a></li>
+    </ul>
+    <div class="callout callout-warning">
+      <p class="callout-title">Disclaimer</p>
+      <p>This is an independent support resource — not an official SGI website nor a standalone doctrinal source. It does not replace human guidance, group study, local leaders, or official SGI publications. Practice never replaces medical, psychological, legal or financial care.</p>
+    </div>
+  </div>
+</BaseLayout>

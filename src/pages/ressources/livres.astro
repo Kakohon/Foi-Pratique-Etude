@@ -1,0 +1,32 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import livres from '../../data/livres.json';
+import { levelBadgeClass } from '../../lib/utils';
+const levels = ['débutant', 'intermédiaire', 'approfondissement'];
+---
+<BaseLayout title="Bibliothèque de lecture" description="Livres essentiels et ressources officielles du bouddhisme de Nichiren, classés par niveau : débutant, intermédiaire, approfondissement.">
+  <div class="container">
+    <Breadcrumbs items={[{ label: 'Ressources', href: '/ressources/' }, { label: 'Bibliothèque' }]} />
+    <h1>Bibliothèque de lecture</h1>
+    <p class="lead">Une sélection progressive, des premières lectures aux sources primaries. Les liens renvoient vers les éditions officielles ou les ressources en ligne autorisées.</p>
+    {levels.map((lvl) => (
+      <section class="section" style="padding:1.5rem 0;">
+        <h2><span class={`badge ${levelBadgeClass(lvl)}`}>{lvl}</span></h2>
+        <div class="card-grid">
+          {livres.filter((l) => l.niveau === lvl).map((l) => (
+            <div class="card" style="cursor:default;">
+              <span class="badge badge-intermediaire">{l.type === 'en-ligne' ? 'En ligne' : 'Livre'}</span>
+              <h3>{l.titre}</h3>
+              {l.titreOriginal && l.titreOriginal !== l.titre && <p class="notice">{l.titreOriginal}</p>}
+              <p>{l.description}</p>
+              <p class="notice">{l.auteur} · {l.editeur}</p>
+              {l.url && <a class="card-link" href={l.url} target="_blank" rel="noopener noreferrer">Consulter ↗</a>}
+            </div>
+          ))}
+        </div>
+      </section>
+    ))}
+    <div class="callout callout-warning"><p class="callout-title">Droits d'auteur</p><p>Ce site ne reproduit pas les ouvrages protégés. Il oriente vers les éditions officielles (ACEP, SGI) et les ressources en ligne autorisées. Les courtes citations sont attribuées.</p></div>
+  </div>
+</BaseLayout>

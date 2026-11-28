@@ -1,0 +1,29 @@
+[
+  {
+    "slug": "tsunesaburo-makiguchi",
+    "nom": "Tsunesaburo Makiguchi",
+    "dates": "1871 – 1944",
+    "role": "Premier président fondateur de la Soka Gakkai",
+    "resume": "Éducateur, géographe et philosophe japonais, fondateur de la pédagogie de la création de valeur (soka). Mort en prison pour avoir refusé de soutenir le militarisme.",
+    "idees": ["La création de valeur (soka)", "L'éducation au service du bonheur des enfants", "La liberté de conscience face à l'oppression"],
+    "lien": "/presidents/tsunesaburo-makiguchi/"
+  },
+  {
+    "slug": "josei-toda",
+    "nom": "Josei Toda",
+    "dates": "1900 – 1958",
+    "role": "Deuxième président de la Soka Gakkai",
+    "resume": "Éducateur et éditeur, il reconstruit la Soka Gakkai après-guerre et lance, le 8 septembre 1957, une déclaration historique pour l'abolition des armes nucléaires.",
+    "idees": ["La révolution humaine", "L'abolition des armes nucléaires", "La reconstruction par l'éducation et la jeunesse"],
+    "lien": "/presidents/josei-toda/"
+  },
+  {
+    "slug": "daisaku-ikeda",
+    "nom": "Daisaku Ikeda",
+    "dates": "1928 – 2023",
+    "role": "Troisième président de la Soka Gakkai, président fondateur de la SGI",
+    "resume": "Philosophe bouddhiste, auteur, poète et promoteur de la paix, il développe la SGI dans le monde et fonde des institutions pour l'éducation, la culture et le dialogue.",
+    "idees": ["La révolution humaine comme moteur de paix", "Le dialogue entre civilisations", "L'éducation et la culture au service de la dignité humaine"],
+    "lien": "/presidents/daisaku-ikeda/"
+  }
+]

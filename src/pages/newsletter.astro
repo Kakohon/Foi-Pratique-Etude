@@ -1,0 +1,14 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import NewsletterForm from '../components/NewsletterForm.astro';
+---
+<BaseLayout title="Newsletter" description="Recevoir les encouragements quotidiens ou un résumé hebdomadaire par e-mail, avec consentement explicite et désinscription libre.">
+  <div class="container-narrow">
+    <Breadcrumbs items={[{ label: 'Ressources', href: '/ressources/' }, { label: 'Newsletter' }]} />
+    <h1>Recevoir les encouragements</h1>
+    <p class="lead">Choisissez un encouragement quotidien ou un résumé hebdomadaire. L'inscription est libre, le consentement explicite, et la désinscription possible à tout moment.</p>
+    <NewsletterForm />
+    <div class="callout callout-note" style="margin-top:2rem;"><p class="callout-title">Sans engagement</p><p>Vous pouvez aussi consulter les <a href="/encouragements/">encouragements en ligne</a> à tout moment, sans inscription.</p></div>
+  </div>
+</BaseLayout>

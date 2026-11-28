@@ -1,0 +1,7 @@
+---
+import SectionIndex from '../../components/SectionIndex.astro';
+import { sortedEntries } from '../../lib/paths';
+const entries = await sortedEntries('etude');
+const section = { id: 'etude', title: 'Étude', href: '/etude/', description: 'Sutra du Lotus, écrits de Nichiren, présidents de la SGI, méthode d’étude et bibliothèque.' };
+---
+<SectionIndex section={section} entries={entries} />

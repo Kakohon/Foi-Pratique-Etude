@@ -1,0 +1,13 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import Checklist from '../../components/Checklist.astro';
+---
+<BaseLayout title="Checklist hebdomadaire du pratiquant" description="Une checklist douce, semaine par semaine : pratique, étude, gratitude, communauté, soin de soi, contribution. Progression locale.">
+  <div class="container-narrow">
+    <Breadcrumbs items={[{ label: 'Pratique', href: '/pratique/' }, { label: 'Checklist' }]} />
+    <h1>Checklist hebdomadaire</h1>
+    <p class="lead">Une checklist douce, pas une obligation. Elle se réinitialise chaque semaine et reste dans votre navigateur.</p>
+    <Checklist />
+  </div>
+</BaseLayout>

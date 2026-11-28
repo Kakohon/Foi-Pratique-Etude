@@ -1,0 +1,18 @@
+---
+import { withBase } from '../lib/utils';
+interface Crumb { label: string; href?: string }
+interface Props { items: Crumb[] }
+const { items } = Astro.props;
+---
+<nav class="breadcrumbs" aria-label="Fil d’Ariane">
+  <ol>
+    <li><a href={withBase('/')}>Accueil</a></li>
+    {items.map((c, i) => (
+      <li>
+        {c.href && i < items.length - 1
+          ? <a href={withBase(c.href)}>{c.label}</a>
+          : <span aria-current="page">{c.label}</span>}
+      </li>
+    ))}
+  </ol>
+</nav>

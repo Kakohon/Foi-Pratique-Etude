@@ -1,0 +1,29 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+---
+<BaseLayout title="Mes favoris" description="Pages enregistrées localement dans votre navigateur, sans compte.">
+  <div class="container-narrow">
+    <Breadcrumbs items={[{ label: 'Mes favoris' }]} />
+    <h1>Mes favoris</h1>
+    <p class="lead">Les pages que vous enregistrez avec l'étoile ★ apparaissent ici. Tout est stocké dans votre navigateur, sans compte ni envoi.</p>
+    <div id="fav-list"></div>
+    <button class="btn btn-secondary btn-sm" id="fav-clear" type="button" hidden>Tout effacer</button>
+  </div>
+</BaseLayout>
+<script>
+  const KEY = 'fpe-favorites';
+  const list = document.getElementById('fav-list');
+  const clear = document.getElementById('fav-clear');
+  function read() { try { return JSON.parse(localStorage.getItem(KEY) ?? '[]'); } catch { return []; } }
+  function render() {
+    const favs = read();
+    if (!favs.length) { list.innerHTML = '<p class="notice">Aucune page enregistrée. Ouvrez une page et cliquez sur l’étoile pour l’ajouter.</p>'; clear.hidden = true; return; }
+    clear.hidden = false;
+    list.innerHTML = favs.map((f, i) => `<div class="search-result" style="display:flex;justify-content:space-between;align-items:center;gap:1rem;"><a href="${f.url}" style="flex:1;text-decoration:none;color:inherit;"><span class="result-section">${f.section || ''}</span><h3 style="margin:0;">${f.title}</h3></a><button class="btn btn-secondary btn-sm" data-fav-del="${i}" type="button">Retirer</button></div>`).join('');
+    list.querySelectorAll('[data-fav-del]').forEach((b) => b.addEventListener('click', () => { const f = read(); f.splice(Number(b.dataset.favDel), 1); localStorage.setItem(KEY, JSON.stringify(f)); render(); }));
+  }
+  clear.addEventListener('click', () => { if (confirm('Effacer tous les favoris ?')) { localStorage.setItem(KEY, '[]'); render(); } });
+  document.addEventListener('fpe-favorites-changed', render);
+  render();
+</script>

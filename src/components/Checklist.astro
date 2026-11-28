@@ -1,0 +1,45 @@
+---
+const items = [
+  'Réciter le matin (même quelques minutes)',
+  'Réciter le soir (même quelques minutes)',
+  'Lire un passage d’étude (Gosho, Sutra, encouragement)',
+  'Noter une gratitude dans le journal',
+  'Poser une action concrète en lien avec ma pratique',
+  'Participer à une réunion ou échanger avec un pratiquant',
+  'Prendre soin de moi (repos, limites, joie)',
+  'Rendre un service ou encourager quelqu’un',
+];
+---
+<div data-checklist>
+  <p class="notice">Une checklist douce, pas une obligation. Votre progression est enregistrée uniquement dans votre navigateur, semaine par semaine.</p>
+  <p class="notice" data-checklist-week></p>
+  <ul class="steps" style="counter-reset:none;">
+    {items.map((it, i) => (
+      <li style="align-items:center;">
+        <label class="checkbox-field" style="flex:1;align-items:center;">
+          <input type="checkbox" data-check={i} />
+          <span>{it}</span>
+        </label>
+      </li>
+    ))}
+  </ul>
+  <button class="btn btn-secondary btn-sm" data-checklist-reset type="button">Réinitialiser la semaine</button>
+</div>
+<script>
+  const root = document.querySelector<HTMLElement>('[data-checklist]');
+  if (root) {
+    function weekKey() { const d = new Date(); const onejan = new Date(d.getFullYear(), 0, 1); const week = Math.ceil((((d.getTime() - onejan.getTime()) / 86400000) + onejan.getDay() + 1) / 7); return `${d.getFullYear()}-S${week}`; }
+    const wk = weekKey();
+    const KEY = 'fpe-checklist-' + wk;
+    const weekEl = root.querySelector('[data-checklist-week]');
+    if (weekEl) weekEl.textContent = `Semaine ${wk}`;
+    const read = (): Record<string, boolean> => { try { return JSON.parse(localStorage.getItem(KEY) ?? '{}'); } catch { return {}; } };
+    const write = (s: Record<string, boolean>) => { try { localStorage.setItem(KEY, JSON.stringify(s)); } catch {} };
+    const state = read();
+    root.querySelectorAll<HTMLInputElement>('[data-check]').forEach((c) => {
+      c.checked = !!state[c.dataset.check!];
+      c.addEventListener('change', () => { state[c.dataset.check!] = c.checked; write(state); });
+    });
+    root.querySelector('[data-checklist-reset]')?.addEventListener('click', () => { write({}); root.querySelectorAll<HTMLInputElement>('[data-check]').forEach((c) => { c.checked = false; }); });
+  }
+</script>

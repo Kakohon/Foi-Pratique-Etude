@@ -1,0 +1,25 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import Timeline from '../../components/Timeline.astro';
+import PrintButton from '../../components/PrintButton.astro';
+import events from '../../data/chronologie-nichiren.json';
+import { withBase } from '../../lib/utils';
+---
+<BaseLayout title="Chronologie de Nichiren Daishonin" description="La vie de Nichiren Daishonin (1222-1282) en 14 étapes : naissance, études, déclaration, persécutions, exils, écrits majeurs et héritage.">
+  <div class="container-narrow">
+    <Breadcrumbs items={[{ label: 'Étude', href: '/etude/' }, { label: 'Chronologie de Nichiren' }]} />
+    <h1>Chronologie de Nichiren Daishonin</h1>
+    <p class="lead">Une vie de conviction au service de la dignité de la vie. Chaque étape relie un événement, son contexte, une leçon et une source. Dépliez pour approfondir.</p>
+    <div class="page-meta"><span class="badge badge-intermediaire">Intermédiaire</span><PrintButton /></div>
+    <Timeline events={events} />
+    <div class="callout callout-note">
+      <p class="callout-title">Pour aller plus loin</p>
+      <p><a href={withBase('/foi/vie-nichiren-daishonin/')}>La vie de Nichiren et son message</a> · <a href={withBase('/etude/ecrits-de-nichiren/')}>Les écrits de Nichiren</a> · <a href="https://www.nichirenlibrary.org/en/wnd-1/Introduction/3" target="_blank" rel="noopener noreferrer">Notice biographique officielle (anglais)</a></p>
+    </div>
+    <div class="callout callout-warning">
+      <p class="callout-title">Note sur les sources</p>
+      <p>Cette chronologie s'appuie sur les notices historiques de <em>The Writings of Nichiren Daishonin</em> et les publications de la SGI. Les dates suivent le calendrier traditionnel ; certaines peuvent varier selon les sources. Se reporter aux éditions officielles pour la précision historique.</p>
+    </div>
+  </div>
+</BaseLayout>

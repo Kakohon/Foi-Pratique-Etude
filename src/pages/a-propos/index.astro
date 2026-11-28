@@ -1,0 +1,7 @@
+---
+import SectionIndex from '../../components/SectionIndex.astro';
+import { sortedEntries } from '../../lib/paths';
+const entries = await sortedEntries('a-propos');
+const section = { id: 'a-propos', title: 'À propos', href: '/a-propos/', description: 'Mission, ligne éditoriale, politique de sources, mentions légales et confidentialité.' };
+---
+<SectionIndex section={section} entries={entries} />

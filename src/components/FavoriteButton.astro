@@ -1,0 +1,36 @@
+---
+interface Props { url: string; title: string; section?: string }
+const { url, title, section = '' } = Astro.props;
+---
+<button class="icon-btn fav-btn no-print" type="button" data-fav data-url={url} data-title={title} data-section={section} aria-pressed="false" aria-label="Enregistrer cette page" title="Enregistrer cette page">
+  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.8-4.5 4.3 1.1 6-5.4-2.9-5.4 2.9 1.1-6L3.2 9.4l6.1-.8L12 3Z"/></svg>
+</button>
+<script>
+  const KEY = 'fpe-favorites';
+  type Fav = { url: string; title: string; section: string; date: string };
+  function read(): Fav[] { try { return JSON.parse(localStorage.getItem(KEY) ?? '[]'); } catch { return []; } }
+  function write(f: Fav[]) { try { localStorage.setItem(KEY, JSON.stringify(f)); } catch {} }
+  function refresh() {
+    const favs = read();
+    document.querySelectorAll<HTMLButtonElement>('[data-fav]').forEach((btn) => {
+      const saved = favs.some((f) => f.url === btn.dataset.url);
+      btn.setAttribute('aria-pressed', String(saved));
+      btn.setAttribute('aria-label', saved ? 'Retirer des favoris' : 'Enregistrer cette page');
+      btn.title = saved ? 'Retirer des favoris' : 'Enregistrer cette page';
+      btn.style.color = saved ? 'var(--gold)' : '';
+      const svg = btn.querySelector('svg');
+      if (svg) svg.setAttribute('fill', saved ? 'currentColor' : 'none');
+    });
+  }
+  document.querySelectorAll<HTMLButtonElement>('[data-fav]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const favs = read();
+      const i = favs.findIndex((f) => f.url === btn.dataset.url);
+      if (i >= 0) favs.splice(i, 1);
+      else favs.push({ url: btn.dataset.url!, title: btn.dataset.title!, section: btn.dataset.section ?? '', date: new Date().toISOString() });
+      write(favs); refresh();
+      document.dispatchEvent(new CustomEvent('fpe-favorites-changed'));
+    });
+  });
+  refresh();
+</script>

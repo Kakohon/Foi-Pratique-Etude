@@ -1,0 +1,27 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import PrintButton from '../../components/PrintButton.astro';
+---
+<BaseLayout title="Fiche d’étude" description="Trame imprimable d’étude : lire, questionner, discuter, appliquer, partager.">
+  <div class="container-narrow">
+    <Breadcrumbs items={[{ label: 'Ressources', href: '/ressources/' }, { label: 'Fiches', href: '/ressources/telechargements/' }, { label: 'Fiche d’étude' }]} />
+    <div class="page-meta"><h1 style="margin:0;">Fiche d'étude</h1><PrintButton /></div>
+    <div class="prose">
+      <p class="lead">Une trame pour relier l'étude à la vie. À remplir seul ou en groupe.</p>
+      <h2>1. Lire</h2>
+      <p>Passage choisi (ouvrage, page) : ______________________________</p>
+      <p>Phrase qui me touche : ______________________________</p>
+      <h2>2. Questionner</h2>
+      <p>Ce que je ne comprends pas / ce qui me résiste : ______________________________</p>
+      <h2>3. Discuter</h2>
+      <p>Autres lectures entendues : ______________________________</p>
+      <h2>4. Appliquer</h2>
+      <p>Décision concrète que cette étude inspire : ______________________________</p>
+      <p>Quand et comment : ______________________________</p>
+      <h2>5. Partager</h2>
+      <p>Ce que je vais partager, et avec qui : ______________________________</p>
+      <p class="notice">Foi, Pratique et Étude — ressource indépendante. Sourcer tout passage cité.</p>
+    </div>
+  </div>
+</BaseLayout>

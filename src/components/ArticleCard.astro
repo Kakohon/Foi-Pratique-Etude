@@ -1,0 +1,12 @@
+---
+import { withBase, levelBadgeClass } from '../lib/utils';
+interface Props { href: string; title: string; description: string; level?: string; meta?: string }
+const { href, title, description, level, meta } = Astro.props;
+---
+<a class="card" href={withBase(href)}>
+  {level && <span class={`badge ${levelBadgeClass(level)}`}>{level}</span>}
+  <h3>{title}</h3>
+  <p>{description}</p>
+  {meta && <span class="notice">{meta}</span>}
+  <span class="card-link">Lire la page →</span>
+</a>

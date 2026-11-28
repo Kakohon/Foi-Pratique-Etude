@@ -1,0 +1,59 @@
+---
+---
+<div data-journal>
+  <div class="callout callout-note">
+    <p class="callout-title">Votre journal, rien qu’à vous</p>
+    <p>Ce journal est enregistré uniquement dans votre navigateur (aucun compte, aucun envoi). Vous pouvez l’exporter ou l’effacer à tout moment.</p>
+  </div>
+  <form data-journal-form class="card" style="cursor:default;">
+    <div class="form-field"><label for="j-date">Date</label><input type="text" id="j-date" data-j-date readonly /></div>
+    <div class="form-field"><label for="j-gratitude">Gratitude</label><textarea id="j-gratitude" data-j-gratitude rows="2" placeholder="Ce qui me soutient aujourd’hui…"></textarea></div>
+    <div class="form-field"><label for="j-reflexion">Réflexion</label><textarea id="j-reflexion" data-j-reflexion rows="2" placeholder="Ce que je traverse, ce que j’apprends…"></textarea></div>
+    <div class="form-field"><label for="j-objectif">Objectif</label><input type="text" id="j-objectif" data-j-objectif placeholder="Un cap pour demain…" /></div>
+    <div class="form-field"><label for="j-apprentissage">Apprentissage</label><input type="text" id="j-apprentissage" data-j-apprentissage placeholder="Une idée étudiée…" /></div>
+    <div class="form-field"><label for="j-action">Action</label><input type="text" id="j-action" data-j-action placeholder="Un geste concret posé ou prévu…" /></div>
+    <button class="btn btn-primary" type="submit">Enregistrer l’entrée</button>
+  </form>
+  <div class="hero-actions" style="margin:1rem 0;">
+    <button class="btn btn-secondary btn-sm" data-journal-export type="button">Exporter (JSON)</button>
+    <button class="btn btn-secondary btn-sm" data-journal-clear type="button">Tout effacer</button>
+    <button class="btn btn-secondary btn-sm" data-print type="button">Imprimer</button>
+  </div>
+  <div data-journal-list></div>
+</div>
+<script>
+  const root = document.querySelector<HTMLElement>('[data-journal]');
+  if (root) {
+    const KEY = 'fpe-journal';
+    type Entry = { date: string; gratitude: string; reflexion: string; objectif: string; apprentissage: string; action: string };
+    const read = (): Entry[] => { try { return JSON.parse(localStorage.getItem(KEY) ?? '[]'); } catch { return []; } };
+    const write = (e: Entry[]) => { try { localStorage.setItem(KEY, JSON.stringify(e)); } catch {} };
+    const form = root.querySelector<HTMLFormElement>('[data-journal-form]')!;
+    const list = root.querySelector<HTMLElement>('[data-journal-list]')!;
+    const dateEl = root.querySelector<HTMLInputElement>('[data-j-date]')!;
+    const fields = ['gratitude', 'reflexion', 'objectif', 'apprentissage', 'action'] as const;
+    dateEl.value = new Date().toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
+    function esc(s: string) { return s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]!)); }
+    function render() {
+      const entries = read();
+      if (!entries.length) { list.innerHTML = '<p class="notice">Aucune entrée pour le moment. Écrivez votre première réflexion ci-dessus.</p>'; return; }
+      list.innerHTML = entries.map((e, idx) => `<details class="accordion"><summary>${esc(e.date)}</summary><div class="accordion-body">${e.gratitude ? `<p><strong>Gratitude :</strong> ${esc(e.gratitude)}</p>` : ''}${e.reflexion ? `<p><strong>Réflexion :</strong> ${esc(e.reflexion)}</p>` : ''}${e.objectif ? `<p><strong>Objectif :</strong> ${esc(e.objectif)}</p>` : ''}${e.apprentissage ? `<p><strong>Apprentissage :</strong> ${esc(e.apprentissage)}</p>` : ''}${e.action ? `<p><strong>Action :</strong> ${esc(e.action)}</p>` : ''}<button class="btn btn-secondary btn-sm" data-journal-del="${idx}" type="button">Supprimer</button></div></details>`).join('');
+      list.querySelectorAll<HTMLButtonElement>('[data-journal-del]').forEach((b) => b.addEventListener('click', () => { const e = read(); e.splice(Number(b.dataset.journalDel), 1); write(e); render(); }));
+    }
+    form.addEventListener('submit', (ev) => {
+      ev.preventDefault();
+      const entry: any = { date: new Date().toISOString() };
+      fields.forEach((f) => { entry[f] = (root.querySelector(`[data-j-${f}]`) as HTMLInputElement).value.trim(); });
+      if (!fields.some((f) => entry[f])) return;
+      const e = read(); e.unshift(entry); write(e);
+      form.reset(); dateEl.value = new Date().toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
+      render();
+    });
+    root.querySelector('[data-journal-export]')?.addEventListener('click', () => {
+      const blob = new Blob([JSON.stringify(read(), null, 2)], { type: 'application/json' });
+      const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'journal-foi-pratique-etude.json'; a.click(); URL.revokeObjectURL(a.href);
+    });
+    root.querySelector('[data-journal-clear]')?.addEventListener('click', () => { if (confirm('Effacer toutes les entrées du journal ?')) { write([]); render(); } });
+    render();
+  }
+</script>

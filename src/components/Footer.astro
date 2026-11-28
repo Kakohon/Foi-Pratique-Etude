@@ -1,0 +1,52 @@
+---
+import { withBase } from '../lib/utils';
+import { sections } from '../lib/sections';
+import { useTranslations, type Lang } from '../i18n/ui';
+interface Props { lang?: Lang }
+const { lang = 'fr' } = Astro.props;
+const t = useTranslations(lang);
+const year = new Date().getFullYear();
+---
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h2>Foi, Pratique et Étude</h2>
+        <p>{t('footer.notice')}</p>
+        <p>Ce site ne remplace ni l’accompagnement humain, ni l’étude en groupe, ni les responsables locaux, ni les publications officielles de la SGI.</p>
+      </div>
+      <nav aria-label="Rubriques">
+        <h3>Rubriques</h3>
+        <ul>
+          {sections.map((s) => <li><a href={withBase(s.href)}>{s.title}</a></li>)}
+        </ul>
+      </nav>
+      <nav aria-label="Ressources">
+        <h3>Ressources</h3>
+        <ul>
+          <li><a href={withBase('/ressources/glossaire/')}>Glossaire</a></li>
+          <li><a href={withBase('/ressources/faq/')}>FAQ</a></li>
+          <li><a href={withBase('/ressources/livres/')}>Bibliothèque</a></li>
+          <li><a href={withBase('/ressources/plans/')}>Plans 7·30·90 jours</a></li>
+          <li><a href={withBase('/encouragements/')}>Encouragements</a></li>
+          <li><a href={withBase('/favoris/')}>Mes favoris</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="À propos">
+        <h3>À propos</h3>
+        <ul>
+          <li><a href={withBase('/a-propos/mission/')}>Mission</a></li>
+          <li><a href={withBase('/a-propos/ligne-editoriale/')}>Ligne éditoriale</a></li>
+          <li><a href={withBase('/a-propos/politique-sources/')}>Politique de sources</a></li>
+          <li><a href={withBase('/a-propos/mentions-legales/')}>Mentions légales</a></li>
+          <li><a href={withBase('/a-propos/confidentialite/')}>Confidentialité</a></li>
+          <li><a href={withBase('/contact/')}>Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="footer-bottom">
+      <p>© {year} Foi, Pratique et Étude — projet communautaire indépendant. Contenus sous licence <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.fr" target="_blank" rel="noopener noreferrer">CC BY-NC-SA 4.0</a> ; les citations restent la propriété de leurs auteurs et éditeurs.</p>
+      <p>Chaque personne avance à son rythme. En cas de difficulté médicale, psychologique, juridique ou financière, consultez un professionnel compétent : la pratique ne remplace aucun accompagnement.</p>
+    </div>
+  </div>
+</footer>

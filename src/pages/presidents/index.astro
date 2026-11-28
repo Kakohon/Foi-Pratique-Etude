@@ -1,0 +1,7 @@
+---
+import SectionIndex from '../../components/SectionIndex.astro';
+import { sortedEntries } from '../../lib/paths';
+const entries = await sortedEntries('presidents');
+const section = { id: 'presidents', title: 'Présidents fondateurs', href: '/presidents/', description: 'Tsunesaburo Makiguchi, Josei Toda et Daisaku Ikeda : vies, combats, idées et héritage.' };
+---
+<SectionIndex section={section} entries={entries} />

@@ -1,0 +1,35 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import PrintButton from '../../components/PrintButton.astro';
+---
+<BaseLayout title="Fiche de réunion" description="Déroulé type imprimable pour une réunion de discussion : accueil, chant, étude, partage, conclusion.">
+  <div class="container-narrow">
+    <Breadcrumbs items={[{ label: 'Ressources', href: '/ressources/' }, { label: 'Fiches', href: '/ressources/telechargements/' }, { label: 'Fiche de réunion' }]} />
+    <div class="page-meta"><h1 style="margin:0;">Fiche de réunion</h1><PrintButton /></div>
+    <div class="prose">
+      <p class="lead">Déroulé souple (environ 1 h). La liberté et la bienveillance priment sur le déroulé.</p>
+      <h2>Préparation</h2>
+      <ul>
+        <li>Lieu accessible / lien en ligne : ____________</li>
+        <li>Qui accueille les nouveaux : ____________</li>
+        <li>Passage d'étude + 3 questions : ____________</li>
+      </ul>
+      <h2>Déroulé</h2>
+      <ol>
+        <li><strong>Accueil (5 min)</strong> — saluer, présenter le cadre, rappeler la liberté.</li>
+        <li><strong>Chant (5-10 min)</strong> — daimoku ou Gongyo, rythme confortable.</li>
+        <li><strong>Étude (20 min)</strong> — lire, questions ouvertes, silences.</li>
+        <li><strong>Partage (20 min)</strong> — inviter sans forcer, écouter sans juger.</li>
+        <li><strong>Conclusion (5 min)</strong> — remercier, prochaines étapes, encouragement.</li>
+      </ol>
+      <h2>Trame d'ouverture</h2>
+      <p>« Bienvenue. Ce temps est le vôtre : participer, écouter, ou simplement être présent. Chacun avance à son rythme. »</p>
+      <h2>Trame de conclusion</h2>
+      <p>« Merci. Ce qui est partagé reste entre nous. Je suis disponible si besoin. Prochaine rencontre : ____________. »</p>
+      <h2>Suivi</h2>
+      <p>Message simple de remerciement ; relance douce sans pression.</p>
+      <p class="notice">Foi, Pratique et Étude — ressource indépendante.</p>
+    </div>
+  </div>
+</BaseLayout>
