@@ -1,0 +1,13 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { withBase } from '../lib/utils';
+interface Props { page: {title:string; eyebrow:string; lead:string; sections: readonly {title:string; text:string}[]; links: readonly (readonly [string,string])[] } }
+const { page } = Astro.props;
+---
+<BaseLayout title={page.title} description={page.lead}>
+  <section class="community-hero"><div class="container"><p class="community-eyebrow">{page.eyebrow}</p><h1>{page.title}</h1><p class="lead">{page.lead}</p></div></section>
+  <div class="container community-layout section">
+    <div class="community-copy">{page.sections.map(section => <section><h2>{section.title}</h2><p>{section.text}</p></section>)}</div>
+    <aside class="community-aside"><h2>À découvrir</h2><ul>{page.links.map(([title, href]) => <li><a href={withBase(href)}>{title} →</a></li>)}</ul><p>Chaque personne avance à son rythme. Ce site est une ressource indépendante, non officielle.</p></aside>
+  </div>
+</BaseLayout>

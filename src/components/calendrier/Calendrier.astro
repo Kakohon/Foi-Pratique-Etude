@@ -1,0 +1,51 @@
+---
+import activites from '../../data/activites.json';
+import { withBase } from '../../lib/utils';
+// Seules des activités publiques vérifiées doivent être ajoutées au fichier.
+const events = activites as Array<{titre:string; date:string; ville:string; type:string; langue:string; niveau:string; mode:string; description:string; statut:string}>;
+---
+<div class="activity-filters" aria-label="Filtres des activités">
+  <label>Ville <input type="search" data-filter="ville" placeholder="Toutes les villes" /></label>
+  <label>Type <input type="search" data-filter="type" placeholder="Tous les types" /></label>
+  <label>Date à partir du <input type="date" data-filter="date" /></label>
+  <label>Langue <input type="search" data-filter="langue" placeholder="Toutes les langues" /></label>
+  <label>Niveau <select data-filter="niveau"><option value="">Tous les niveaux</option><option>Ouvert à tous</option><option>Débutants</option><option>Membres</option><option>Responsables</option></select></label>
+</div>
+<p role="status" aria-live="polite" data-count></p>
+<div class="card-grid" data-events>
+  {events.map((event) => <article class="card" data-event data-ville={event.ville} data-type={event.type} data-date={event.date} data-langue={event.langue} data-niveau={event.niveau}>
+    <span class="badge badge-debutant">{event.type}</span><h3>{event.titre}</h3>
+    <p><time datetime={event.date}>{event.date}</time> · {event.ville} · {event.mode}</p>
+    <p>{event.description}</p><p>{event.langue} · {event.niveau} · {event.statut}</p>
+    <a href={withBase('/contact/')}>Demander des informations →</a>
+  </article>)}
+</div>
+<p data-empty>Il n’y a pas encore d’activité publique annoncée. Les rencontres seront publiées ici après confirmation ; aucune présence locale n’est présumée.</p>
+<p><a class="btn btn-secondary" href={withBase('/contact/')}>Je souhaite être contacté</a></p>
+<script>
+  const filters = document.querySelectorAll<HTMLInputElement | HTMLSelectElement>('[data-filter]');
+  const cards = document.querySelectorAll<HTMLElement>('[data-event]');
+  const count = document.querySelector<HTMLElement>('[data-count]');
+  const empty = document.querySelector<HTMLElement>('[data-empty]');
+  const update = () => {
+    let visible = 0;
+    cards.forEach(card => {
+      const match = Array.from(filters).every(input => {
+        const key = input.dataset.filter!;
+        const value = input.value.trim().toLocaleLowerCase('fr');
+        const actual = (card.dataset[key] || '').toLocaleLowerCase('fr');
+        return !value || (key === 'date' ? actual.slice(0, 10) >= value : actual.includes(value));
+      });
+      card.hidden = !match; if (match) visible++;
+    });
+    if (count) count.textContent = cards.length ? `${visible} activité(s) trouvée(s).` : '';
+    if (empty) { empty.hidden = visible > 0; empty.textContent = cards.length ? 'Aucune activité ne correspond à ces filtres.' : 'Il n’y a pas encore d’activité publique annoncée. Les rencontres seront publiées ici après confirmation ; aucune présence locale n’est présumée.'; }
+  };
+  filters.forEach(input => input.addEventListener('input', update)); update();
+</script>
+<style>
+.activity-filters { display:grid; grid-template-columns:repeat(auto-fit,minmax(10rem,1fr)); gap:1rem; margin:2rem 0; }
+.activity-filters label { display:grid; gap:.35rem; font-weight:600; }
+.activity-filters input,.activity-filters select { width:100%; padding:.7rem; border:1px solid var(--border); border-radius:6px; background:var(--surface); color:var(--text); font:inherit; }
+[hidden] { display:none !important; }
+</style>

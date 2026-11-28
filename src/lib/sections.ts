@@ -6,6 +6,10 @@ export interface SectionDef {
 }
 
 export const sections: SectionDef[] = [
+  { id: 'communaute', title: 'Communauté au Maroc', href: '/communaute/', description: 'Bienvenue, diversité et entraide.' },
+  { id: 'activites', title: 'Activités et agenda', href: '/activites/', description: 'Rencontres et activités annoncées.' },
+  { id: 'ressources-pratiques', title: 'Vie au Maroc', href: '/ressources-pratiques/', description: 'Repères pratiques.' },
+  { id: 'entraide', title: 'Entraide', href: '/entraide/', description: 'Solidarité et limites.' },
   { id: 'foi', title: 'Foi', href: '/foi/', description: 'Comprendre le sens de la foi, le Gohonzon, le karma, l’espoir et le message de Nichiren : des repères clairs, sans promesse magique.' },
   { id: 'pratique', title: 'Pratique', href: '/pratique/', description: 'Pas à pas : Nam-myoho-renge-kyo, Gongyo, routine quotidienne, pratique en période difficile.' },
   { id: 'etude', title: 'Étude', href: '/etude/', description: 'Sutra du Lotus, écrits de Nichiren, présidents de la SGI, méthode d’étude et bibliothèque.' },
@@ -19,11 +23,13 @@ export const sections: SectionDef[] = [
 // Menu principal : 6 entrées, le parcours en premier (point d'entrée débutant).
 // « À propos » reste accessible via le pied de page ; « Foi » via les cartes d'accueil.
 export const mainNav = [
+  { title: 'Communauté', href: '/communaute/' },
+  { title: 'Agenda', href: '/activites/' },
+  { title: 'Vie au Maroc', href: '/ressources-pratiques/' },
   { title: 'Découvrir', href: '/parcours/' },
   { title: 'Pratiquer', href: '/pratique/' },
   { title: 'Étudier', href: '/etude/' },
-  { title: 'Comprendre', href: '/concepts/' },
-  { title: 'Responsables', href: '/responsables/' },
+  { title: 'Membre', href: '/espace-membre/' },
   { title: 'Ressources', href: '/ressources/' },
 ];
 

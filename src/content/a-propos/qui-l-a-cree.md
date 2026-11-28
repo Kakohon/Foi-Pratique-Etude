@@ -19,11 +19,11 @@ Le code source et les contenus sont versionnés publiquement sur GitHub : [Kakoh
 
 ## Relecture
 
-Les contenus sont **en cours de relecture** selon une checklist de validation doctrinale, éditoriale, juridique et technique. Chaque page affiche son statut de relecture (« en cours de relecture » ou « relu par … le … ») : aucune page n'est présentée comme relue tant qu'une personne compétente ne l'a pas effectivement relue. Le site invite les personnes compétentes et les responsables à signaler les erreurs via le [formulaire de contact](/contact/) ou une issue GitHub.
+Les contenus sont **en cours de relecture** selon une checklist de validation doctrinale, éditoriale, juridique et technique. Chaque page affiche son statut de relecture (« en cours de relecture » ou « relu par … le … ») : aucune page n'est présentée comme relue tant qu'une personne compétente ne l'a pas effectivement relue. Le site invite les personnes compétentes et les responsables à signaler les erreurs par une issue GitHub publique sans donnée personnelle.
 
 ## Contact
 
-Pour toute question, correction ou proposition, utilisez le [formulaire de contact](/contact/) ou ouvrez une issue sur GitHub.
+Pour toute question, correction ou proposition, ouvrez une issue publique sur GitHub sans donnée personnelle.
 
 ## Questions de réflexion
 

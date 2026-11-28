@@ -18,7 +18,7 @@ Accueil, chant, étude d'un passage court, partage libre, conclusion. Chacun par
 
 ## Y aller librement
 
-Vous pouvez venir une fois, observer, poser une question, et repartir. Aucun engagement n'est demandé. Trouvez un groupe via la SGI de votre pays ou le [formulaire de contact](/contact/).
+Vous pouvez venir une fois, observer, poser une question, et repartir. Aucun engagement n'est demandé. Trouvez un groupe via la SGI de votre pays de votre pays.
 
 ## Exemple concret
 

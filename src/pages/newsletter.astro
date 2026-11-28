@@ -4,11 +4,11 @@ import Breadcrumbs from '../components/Breadcrumbs.astro';
 import NewsletterForm from '../components/NewsletterForm.astro';
 import { withBase } from '../lib/utils';
 ---
-<BaseLayout title="Newsletter" description="Recevoir les encouragements quotidiens ou un résumé hebdomadaire par e-mail, avec consentement explicite et désinscription libre." noindex={true}>
+<BaseLayout title="Newsletter" description="La newsletter est en préparation. Consultez les encouragements en ligne ou par flux RSS sans inscription." noindex={true}>
   <div class="container-narrow">
     <Breadcrumbs items={[{ label: 'Ressources', href: '/ressources/' }, { label: 'Newsletter' }]} />
     <h1>Recevoir les encouragements</h1>
-    <p class="lead">Choisissez un encouragement quotidien ou un résumé hebdomadaire. L'inscription est libre, le consentement explicite, et la désinscription possible à tout moment.</p>
+    <p class="lead">La newsletter n’est pas encore disponible. Vous pouvez consulter les encouragements librement, sans inscription.</p>
     <NewsletterForm />
     <div class="callout callout-note" style="margin-top:2rem;"><p class="callout-title">Sans engagement</p><p>Vous pouvez aussi consulter les <a href={withBase('/encouragements/')}>encouragements en ligne</a> à tout moment, sans inscription, ou suivre le <a href={withBase('/rss.xml')}>flux RSS</a>.</p></div>
   </div>

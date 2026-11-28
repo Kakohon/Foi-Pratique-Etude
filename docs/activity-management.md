@@ -1,0 +1,5 @@
+# Gestion des activités — état et cible
+
+Aujourd'hui `src/data/activites.json` est vide ; l'agenda affiche seulement les données publiques ajoutées au build. Ne jamais y placer de liste de participants ou de lieu privé. Avant publication, confirmer titre, date avec fuseau, lieu ou ville, mode, type, public, niveau, langues, description, programme, contact autorisé, capacité, statut et accès ; vérifier le consentement aux coordonnées et aux photos. Les événements annulés ou reportés doivent rester clairement identifiés.
+
+Cible : espace authentifié par groupe, brouillon et validation avant publication, inscriptions et annulations volontaires, capacité et liste d'attente atomiques, confirmation et rappel avec consentement, présences minimales, export autorisé, duplication et journal d'audit. Tester les permissions et les conflits de capacité côté serveur. Aucun de ces outils ni notification n'est actuellement actif ; demander une information reste possible seulement quand un canal privé est configuré.

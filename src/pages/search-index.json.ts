@@ -23,6 +23,13 @@ export const GET: APIRoute = async () => {
       });
     }
   }
+  const community = await import('../data/parcours-communautaires');
+  const routes = { communaute: '/communaute/', diversite: '/communaute/diversite/', etudiants: '/etudiants/', jeunes: '/jeunes/', ressources: '/ressources-pratiques/', entraide: '/entraide/', membre: '/espace-membre/', admin: '/admin/' } as const;
+  for (const key of Object.keys(routes) as (keyof typeof routes)[]) {
+    const page = community.pages[key];
+    items.push({ title: page.title, url: withBase(routes[key]), description: page.lead, section: 'communauté', level: 'débutant', text: page.sections.map(s => `${s.title} ${s.text}`).join(' ') });
+  }
+  items.push({ title: 'Activités et agenda', url: withBase('/activites/'), description: 'Trouver une activité près de chez moi.', section: 'communauté', level: 'débutant', text: 'rencontre calendrier ville langue activité' });
   // Glossaire entrée par entrée : chaque terme est trouvable par son nom.
   for (const t of glossaire) {
     items.push({

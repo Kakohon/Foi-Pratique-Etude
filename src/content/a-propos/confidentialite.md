@@ -1,6 +1,6 @@
 ---
 title: "Politique de confidentialité"
-description: "Le site respecte la vie privée : pas de compte, pas de cookies de suivi, données locales dans le navigateur et un formulaire de contact sans stockage."
+description: "Données locales, contact privé indisponible et principes de confidentialité du site avant le lancement et toute collecte."
 level: débutant
 order: 6
 sources:
@@ -16,29 +16,21 @@ Le site est conçu pour respecter la vie privée. Il ne demande pas de compte, n
 
 Certaines fonctionnalités (favoris, journal de pratique, checklist, thème, taille de texte) utilisent le **stockage local du navigateur** (*localStorage*). Ces données restent sur votre appareil ; elles ne sont pas transmises à un serveur. Vous pouvez les effacer à tout moment en vidant les données du site dans votre navigateur.
 
-## Formulaires
+## Formulaires et contact
 
-Le **formulaire de contact** demande un consentement explicite avant l'envoi. Les champs marqués obligatoires sont le prénom, le nom, l'adresse e-mail (saisie deux fois pour éviter les fautes de frappe) et le message. Le téléphone, la ville, le code postal et la langue de réponse sont **facultatifs** : ils ne servent qu'à vous orienter vers un groupe local si vous le demandez.
-
-Aucun champ de santé, d'opinion ou de religion n'est demandé.
-
-**Sans service de formulaire configuré** (situation actuelle), le formulaire n'est pas affiché : aucune coordonnée n'est demandée ni collectée. GitHub Issues est un espace **public** ; il ne doit pas être utilisé pour transmettre un e-mail, un téléphone ou une ville.
-
-**Si un service de formulaire est configuré** (`PUBLIC_FORM_ENDPOINT`), les données sont transmises à ce prestataire selon sa propre politique de confidentialité ; l'éditeur doit alors le documenter ici.
-
-La **newsletter** est désactivée tant qu'aucun service d'envoi n'est branché : aucun formulaire d'inscription n'est affiché. Le flux RSS permet de suivre les publications sans donner la moindre adresse.
+Aucun formulaire de contact privé ni inscription à la newsletter n'est actif. Ne publiez jamais de coordonnées ni de données personnelles sur GitHub Issues, qui est public. Un éventuel service privé ne sera activé qu'après validation des politiques et mise à jour de cette notice précisant ses destinataires et ses conditions.
 
 ## Statistiques
 
-Par défaut, aucune statistique de suivi n'est activée. Si l'éditeur active un outil respectueux de la vie privée (Plausible, GoatCounter), il est sans cookies et sans collecte de données personnelles. **Ce choix doit être documenté par l'éditeur.**
+Par défaut, aucune statistique de suivi n'est activée. Si l'éditeur active un outil respectueux de la vie privée (Plausible, GoatCounter), ses caractéristiques et les données traitées dépendent du service et de sa configuration. **Ce choix doit être documenté par l'éditeur.**
 
 ## Données sensibles
 
-Le site ne recueille aucune donnée sensible (santé, religion, opinions) sans consentement clair. Les partages en réunion restent confidentiels et ne sont pas collectés par le site.
+Ne transmettez pas de données sensibles (santé, religion, opinions) dans les espaces publics. Les partages en réunion restent confidentiels et ne sont pas collectés par le site.
 
 ## Vos droits
 
-Vous pouvez accéder, rectifier et effacer vos données locales. Pour toute question relative aux données — accès, rectification, effacement — écrivez-nous via le [formulaire de contact](/contact/) : nous répondons personnellement.
+Vous pouvez accéder, rectifier et effacer vos données locales. Aucun canal privé de demande de droits n’est actuellement actif. Son identification et les modalités d’exercice des droits sont nécessaires avant toute collecte. Voir l’[état du site](/etat-du-site/).
 
 ## Questions de réflexion
 

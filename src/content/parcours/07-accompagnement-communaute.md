@@ -18,7 +18,7 @@ La pratique personnelle est précieuse, mais l'accompagnement humain et la commu
 
 ## Par où passer
 
-Le plus fiable est de passer par les organisations officielles : **Soka Gakkai France** (soka-bouddhisme.fr) ou la **SGI** de votre pays. Vous pouvez aussi utiliser le [formulaire de contact](/contact/) de ce site pour être orienté, sans engagement.
+Le plus fiable est de passer par les organisations officielles : **Soka Gakkai France** (soka-bouddhisme.fr) ou la **SGI** de votre pays. Le [contact privé](/contact/) de ce site n’est pas encore disponible.
 
 ## Choisir en confiance
 
@@ -35,7 +35,7 @@ Vous contactez la SGI de votre région, qui vous oriente vers un groupe local. V
 
 ## Une action simple
 
-Contactez la SGI de votre pays ou utilisez le [formulaire de contact](/contact/) pour être orienté.
+Contactez la SGI de votre pays pour chercher une orientation.
 
 ## Pour aller plus loin
 
