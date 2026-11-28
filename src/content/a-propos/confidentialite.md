@@ -1,6 +1,6 @@
 ---
 title: "Politique de confidentialité"
-description: "Le site respecte la vie privée : pas de compte obligatoire, pas de cookies de suivi par défaut, données locales dans le navigateur, formulaires avec."
+description: "Le site respecte la vie privée : pas de compte, pas de cookies de suivi, données locales dans le navigateur et un formulaire de contact sans stockage."
 level: débutant
 order: 6
 sources:
@@ -18,9 +18,15 @@ Certaines fonctionnalités (favoris, journal de pratique, checklist, thème, tai
 
 ## Formulaires
 
-- Le **formulaire de contact** et la **newsletter** demandent un consentement explicite.
-- Sans endpoint configuré, le formulaire propose un envoi via votre logiciel de messagerie (mailto) : aucune donnée n'est stockée par le site.
-- Si un endpoint est configuré (Formspree, Netlify Forms, backend dédié), les données sont transmises à ce service selon sa propre politique. **L'éditeur doit alors documenter ce traitement.**
+Le **formulaire de contact** demande un consentement explicite avant l'envoi. Les champs marqués obligatoires sont le prénom, le nom, l'adresse e-mail (saisie deux fois pour éviter les fautes de frappe) et le message. Le téléphone, la ville, le code postal et la langue de réponse sont **facultatifs** : ils ne servent qu'à vous orienter vers un groupe local si vous le demandez.
+
+Aucun champ de santé, d'opinion ou de religion n'est demandé.
+
+**Sans service de formulaire configuré** (situation actuelle), rien n'est transmis à notre serveur : le message est assemblé **sur votre appareil**, copié dans votre presse-papiers, et un onglet GitHub Issues s'ouvre pour que vous le colliez vous-même. Aucune donnée n'est stockée par le site, et le presse-papiers peut être vidé à tout moment.
+
+**Si un service de formulaire est configuré** (`PUBLIC_FORM_ENDPOINT`), les données sont transmises à ce prestataire selon sa propre politique de confidentialité ; l'éditeur doit alors le documenter ici.
+
+La **newsletter** est désactivée tant qu'aucun service d'envoi n'est branché : aucun formulaire d'inscription n'est affiché. Le flux RSS permet de suivre les publications sans donner la moindre adresse.
 
 ## Statistiques
 
@@ -32,7 +38,7 @@ Le site ne recueille aucune donnée sensible (santé, religion, opinions) sans c
 
 ## Vos droits
 
-Vous pouvez accéder, rectifier et effacer vos données locales. Pour toute question relative aux données, contactez l'éditeur via le [formulaire de contact](/contact/).
+Vous pouvez accéder, rectifier et effacer vos données locales. Pour toute question relative aux données — accès, rectification, effacement — écrivez-nous via le [formulaire de contact](/contact/) : nous répondons personnellement.
 
 ## Questions de réflexion
 

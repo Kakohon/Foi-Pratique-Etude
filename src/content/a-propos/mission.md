@@ -1,12 +1,14 @@
 ---
 title: "Mission du site"
-description: "Foi, Pratique et Étude est une ressource communautaire francophone d'accompagnement au bouddhisme de Nichiren (SGI). Sa mission : informer."
+description: "Ressource communautaire francophone portée par des pratiquants de la SGI de Côte d’Ivoire installés au Maroc : informer, accompagner, sans promesse."
 level: débutant
 order: 1
 sources:
   - titre: "Réflexion éditoriale de la rédaction"
     reference: "Foi, Pratique et Étude"
 ---
+
+Cette ressource est portée par une petite communauté francophone de pratiquants **issue de la Soka Gakkai International de Côte d’Ivoire**, installée aujourd’hui au **Maroc**. Ce double ancrage explique le ton du site : il s’adresse en priorité à des francophones qui découvrent ou reprennent la pratique loin d’un centre bouddhique, et qui ont besoin de repères clairs plus que d’un discours d’institution.
 
 ## Notre mission
 

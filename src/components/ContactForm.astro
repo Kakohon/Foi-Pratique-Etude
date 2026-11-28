@@ -1,51 +1,206 @@
 ---
+// Formulaire de contact — structure adaptée de celui de la Soka Gakkai France
+// (soka-bouddhisme.fr/contact) : prénom, nom, e-mail confirmé, téléphone et
+// code postal facultatifs pour une mise en relation avec un groupe local,
+// message, consentement explicite.
+// Aucune donnée n'est stockée par le site : sans endpoint, le message est
+// composé localement puis transmis via GitHub Issues.
 import { withBase } from '../lib/utils';
 const endpoint = (import.meta.env.PUBLIC_FORM_ENDPOINT as string | undefined) ?? '';
 const issuesUrl = 'https://github.com/Kakohon/Foi-Pratique-Etude/issues/new';
+const subjects = [
+  'Rejoindre le groupe — Maroc',
+  "Être mis en relation — Côte d'Ivoire / SGI",
+  'Question sur la pratique (Gongyo, daimoku)',
+  "Demander un accompagnement personnel",
+  'Proposer une correction ou une contribution',
+  'Signaler une erreur de source',
+  'Autre demande',
+];
 ---
-<form data-contact data-endpoint={endpoint} data-issues={issuesUrl} class="card" style="cursor:default;">
-  <div class="form-field"><label for="c-nom">Nom ou prénom</label><input type="text" id="c-nom" name="nom" required autocomplete="name" /></div>
-  <div class="form-field"><label for="c-email">Adresse e-mail</label><input type="email" id="c-email" name="email" required autocomplete="email" /><p class="form-hint">Utilisée uniquement pour vous répondre.</p></div>
-  <div class="form-field"><label for="c-sujet">Sujet</label>
+<form
+  data-contact
+  data-endpoint={endpoint}
+  data-issues={issuesUrl}
+  class="contact-form card"
+  style="cursor:default;"
+  novalidate
+>
+  <p class="form-legend">Les champs marqués d’un astérisque * sont obligatoires.</p>
+
+  <div class="form-row">
+    <div class="form-field">
+      <label for="c-prenom">Prénom *</label>
+      <input type="text" id="c-prenom" name="prenom" required autocomplete="given-name" />
+    </div>
+    <div class="form-field">
+      <label for="c-nom">Nom *</label>
+      <input type="text" id="c-nom" name="nom" required autocomplete="family-name" />
+    </div>
+  </div>
+
+  <div class="form-row">
+    <div class="form-field">
+      <label for="c-email">Adresse e-mail *</label>
+      <input type="email" id="c-email" name="email" required autocomplete="email" aria-describedby="c-email-hint" />
+      <p class="form-hint" id="c-email-hint">Utilisée uniquement pour vous répondre, jamais pour de la prospection commerciale.</p>
+    </div>
+    <div class="form-field">
+      <label for="c-email2">Confirmez votre adresse e-mail *</label>
+      <input type="email" id="c-email2" name="email2" required autocomplete="email" aria-describedby="c-email2-error" />
+      <p class="form-error" id="c-email2-error" data-email-error role="alert"></p>
+    </div>
+  </div>
+
+  <fieldset class="form-fieldset">
+    <legend>Être mis en relation avec un groupe local</legend>
+    <p class="form-hint">
+      Facultatif. Ces informations nous servent seulement à vous orienter vers le groupe le plus
+      proche — au Maroc, en Côte d’Ivoire ou ailleurs. Laissez vide si vous ne souhaitez pas être
+      recontacté par téléphone.
+    </p>
+    <div class="form-row">
+      <div class="form-field">
+        <label for="c-tel">Téléphone / WhatsApp</label>
+        <input type="tel" id="c-tel" name="telephone" autocomplete="tel" placeholder="+212 6… ou +225 …" />
+      </div>
+      <div class="form-field">
+        <label for="c-ville">Ville et pays</label>
+        <input type="text" id="c-ville" name="ville" autocomplete="address-level2" placeholder="Casablanca, Maroc" />
+      </div>
+    </div>
+    <div class="form-row">
+      <div class="form-field">
+        <label for="c-codepostal">Code postal</label>
+        <input type="text" id="c-codepostal" name="codepostal" autocomplete="postal-code" />
+      </div>
+      <div class="form-field">
+        <label for="c-langue">Langue de réponse souhaitée</label>
+        <select id="c-langue" name="langue">
+          <option>Français</option>
+          <option>Français et anglais</option>
+          <option>Français et arabe</option>
+        </select>
+      </div>
+    </div>
+  </fieldset>
+
+  <div class="form-field">
+    <label for="c-sujet">Sujet</label>
     <select id="c-sujet" name="sujet">
-      <option>Question sur le site</option>
-      <option>Demande d’accompagnement / orientation</option>
-      <option>Proposer une correction ou une contribution</option>
-      <option>Signaler un problème de source</option>
-      <option>Autre</option>
+      {subjects.map((s) => <option>{s}</option>)}
     </select>
   </div>
-  <div class="form-field"><label for="c-message">Message</label><textarea id="c-message" name="message" rows="6" required></textarea></div>
-  <div class="form-field checkbox-field"><input type="checkbox" id="c-consent" name="consent" required /><label for="c-consent">J’accepte que mes informations soient utilisées pour traiter ma demande, conformément à la <a href={withBase('/a-propos/confidentialite/')}>politique de confidentialité</a>. Aucune donnée sensible n’est demandée.</label></div>
+
+  <div class="form-field">
+    <label for="c-message">Votre message *</label>
+    <textarea id="c-message" name="message" rows="6" required aria-describedby="c-message-hint"></textarea>
+    <p class="form-hint" id="c-message-hint">
+      Dites-nous simplement où vous en êtes : découverte, reprise de pratique, recherche d’un
+      groupe, question d’étude. Ne partagez pas de données de santé ou d’informations sensibles.
+    </p>
+  </div>
+
+  <div class="form-field checkbox-field">
+    <input type="checkbox" id="c-consent" name="consent" required />
+    <label for="c-consent">
+      J’accepte que les informations saisies soient utilisées uniquement pour traiter ma demande et
+      me répondre, conformément à la <a href={withBase('/a-propos/confidentialite/')}>politique de
+      confidentialité</a>. Elles ne sont ni revendues ni transmises à un tiers. *
+    </label>
+  </div>
+
+  <input type="text" name="site" tabindex="-1" autocomplete="off" aria-hidden="true" class="form-honeypot" />
+
   <button class="btn btn-primary" type="submit">Envoyer</button>
-  <p class="form-hint" data-contact-note>{endpoint ? 'Votre message est transmis au service de formulaire configuré.' : 'Aucun service de formulaire n’est encore configuré : votre message sera transmis via GitHub Issues (aucune donnée n’est stockée par le site).'}</p>
+
+  <p class="form-hint" data-contact-note>
+    {endpoint
+      ? 'Votre message est transmis au service de formulaire configuré.'
+      : 'Aucun serveur de formulaire n’est configuré : votre message est préparé sur votre appareil, puis transmis via GitHub Issues — rien n’est stocké par le site.'}
+  </p>
   <div data-contact-status role="status" aria-live="polite"></div>
 </form>
+
 <script>
   const form = document.querySelector<HTMLFormElement>('[data-contact]');
   if (form) {
     const status = form.querySelector<HTMLElement>('[data-contact-status]')!;
+    const email = form.querySelector<HTMLInputElement>('[name="email"]')!;
+    const email2 = form.querySelector<HTMLInputElement>('[name="email2"]')!;
+    const emailError = form.querySelector<HTMLElement>('[data-email-error]')!;
+    const show = (msg: string, ok: boolean) => {
+      status.innerHTML = `<div class="form-status ${ok ? 'ok' : 'err'}">${msg}</div>`;
+    };
+
+    // Vérification immédiate des deux adresses : erreur de frappe = pas de réponse.
+    const checkEmails = () => {
+      if (!email2.value) { emailError.textContent = ''; email2.setCustomValidity(''); return true; }
+      if (email.value.trim().toLowerCase() !== email2.value.trim().toLowerCase()) {
+        emailError.textContent = 'Les deux adresses e-mail ne correspondent pas.';
+        email2.setCustomValidity('Les adresses ne correspondent pas.');
+        return false;
+      }
+      emailError.textContent = '';
+      email2.setCustomValidity('');
+      return true;
+    };
+    email2.addEventListener('input', checkEmails);
+    email.addEventListener('input', () => { if (email2.value) checkEmails(); });
+
     form.addEventListener('submit', async (ev) => {
       ev.preventDefault();
-      const data = Object.fromEntries(new FormData(form).entries());
+      if (!checkEmails() || !form.reportValidity()) { checkEmails(); return; }
+      const data = Object.fromEntries(new FormData(form).entries()) as Record<string, string>;
+      if (data.site) return; // piège à robots : rempli = spam, on ignore silencieusement
       const endpoint = form.dataset.endpoint;
       const issues = form.dataset.issues ?? 'https://github.com/Kakohon/Foi-Pratique-Etude/issues/new';
-      const show = (msg: string, ok: boolean) => { status.innerHTML = `<div class="form-status ${ok ? 'ok' : 'err'}">${msg}</div>`; };
+
       if (endpoint) {
         try {
-          const res = await fetch(endpoint, { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify(data) });
-          if (res.ok) { show('Merci, votre message a bien été envoyé. Nous vous répondrons dès que possible.', true); form.reset(); }
-          else show('L’envoi a échoué. Vous pouvez réessayer ou nous écrire via GitHub.', false);
-        } catch { show('L’envoi a échoué. Vérifiez votre connexion ou réessayez plus tard.', false); }
-      } else {
-        // Pas d'adresse factice : on ouvre GitHub Issues avec le sujet pré-rempli.
-        // Le message n'est pas envoyé automatiquement (données personnelles) :
-        // l'utilisateur le colle lui-même dans l'issue.
-        const title = encodeURIComponent(`[Contact] ${String(data.sujet ?? 'Question')}`);
-        window.open(`${issues}?title=${title}`, '_blank', 'noopener');
-        show('GitHub Issues va s’ouvrir : collez-y votre message (copié ci-dessous) pour nous le transmettre. Aucune donnée n’a été envoyée automatiquement.', true);
-        try { await navigator.clipboard.writeText(`Nom : ${data.nom}\nE-mail : ${data.email}\nSujet : ${data.sujet}\n\n${data.message}`); } catch {}
+          const res = await fetch(endpoint, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+            body: JSON.stringify(data),
+          });
+          if (res.ok) {
+            show('Merci, votre message a bien été envoyé. Nous vous répondrons dès que possible.', true);
+            form.reset();
+          } else {
+            show('L’envoi a échoué. Vous pouvez réessayer ou nous écrire via GitHub.', false);
+          }
+        } catch {
+          show('L’envoi a échoué. Vérifiez votre connexion ou réessayez plus tard.', false);
+        }
+        return;
       }
+
+      // Pas d'adresse factice : on ouvre GitHub Issues avec le sujet pré-rempli.
+      // Le message n'est pas envoyé automatiquement (données personnelles) :
+      // l'utilisateur le colle lui-même dans l'issue.
+      const title = encodeURIComponent(`[Contact] ${data.sujet ?? 'Question'} — ${data.prenom ?? ''} ${data.nom ?? ''}`.trim());
+      const recap = [
+        `Prénom : ${data.prenom ?? ''}`,
+        `Nom : ${data.nom ?? ''}`,
+        `E-mail : ${data.email ?? ''}`,
+        data.telephone ? `Téléphone : ${data.telephone}` : '',
+        data.ville ? `Ville : ${data.ville}` : '',
+        data.codepostal ? `Code postal : ${data.codepostal}` : '',
+        `Langue de réponse : ${data.langue ?? ''}`,
+        `Sujet : ${data.sujet ?? ''}`,
+        '',
+        data.message ?? '',
+      ].filter(Boolean).join('\n');
+
+      try {
+        await navigator.clipboard.writeText(recap);
+      } catch {}
+
+      window.open(`${issues}?title=${title}&body=${encodeURIComponent(`<!-- Collez ici le message préparé (il est dans votre presse-papiers). -->\n\n`)}`, '_blank', 'noopener');
+      show(
+        'Un onglet GitHub s’ouvre : votre message y est déjà dans le presse-papiers, collez-le (Ctrl+V / ⌘V) puis validez. Aucune donnée n’a été envoyée automatiquement par le site.',
+        true,
+      );
     });
   }
 </script>
