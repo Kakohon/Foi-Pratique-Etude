@@ -1,0 +1,3 @@
+# Conservation des données — proposition à valider
+
+Les durées suivantes sont des plafonds proposés, non une garantie juridique : demandes de contact closes 90 jours ; inscriptions et présences 90 jours après activité ; signalements clos 6 mois ; journaux de sécurité 6 mois ; compte jusqu'à suppression ou après 2 ans d'inactivité avec préavis ; sauvegardes chiffrées 30 jours. Preuves minimales de consentement et obligations légales : durée à déterminer avec conseil. Purger automatiquement, vérifier les sauvegardes et documenter les exceptions légales. Les données locales du navigateur restent sous le contrôle de l'utilisateur. Aucune de ces bases privées n'existe actuellement.

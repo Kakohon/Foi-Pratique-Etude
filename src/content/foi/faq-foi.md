@@ -39,7 +39,7 @@ Non, c'est l'inverse. La foi soutient le courage d'agir. Réciter puis poser des
 
 ## Une action simple
 
-Écrivez votre question la plus honnête et partagez-la avec une personne de confiance ou via le [formulaire de contact](/contact/).
+Écrivez votre question la plus honnête et partagez-la avec une personne de confiance si elle le souhaite.
 
 ## Pour aller plus loin
 

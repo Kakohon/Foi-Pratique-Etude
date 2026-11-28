@@ -367,3 +367,16 @@ a:hover { color: var(--accent); }
   h1, h2, h3 { color: #000; }
   .section { padding: 1rem 0; }
 }
+
+/* Parcours communautaires : couleurs et structure partagées avec le site. */
+.community-hero { padding: 4rem 0; background: var(--bg-alt); border-bottom: 1px solid var(--border); }
+.community-hero .lead { max-width: 48rem; }
+.community-eyebrow { color: var(--accent); font-weight: 700; letter-spacing: .12em; font-size: .78rem; }
+.community-layout { display:grid; grid-template-columns:minmax(0, 2fr) minmax(14rem, 1fr); gap:4rem; align-items:start; }
+.community-copy section { margin-bottom:2.5rem; max-width:48rem; }
+.community-aside { background:var(--surface); border:1px solid var(--border); border-radius:var(--radius); padding:1.5rem; }
+.community-aside h2 { font-size:1.3rem; }
+.community-aside ul { list-style:none; padding:0; }
+.community-aside li { border-bottom:1px solid var(--border); padding:.65rem 0; }
+.community-aside p { font-size:.9rem; }
+@media(max-width: 48rem) { .community-layout { grid-template-columns:1fr; gap:1rem; } .community-hero { padding:2.5rem 0; } }

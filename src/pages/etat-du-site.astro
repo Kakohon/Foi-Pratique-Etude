@@ -1,0 +1,19 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { withBase } from '../lib/utils';
+---
+<BaseLayout title="État du site et fonctionnalités à venir" description="Découvrez les ressources accessibles et les fonctionnalités communautaires encore en préparation avant le lancement du site.">
+  <div class="container-narrow section">
+    <p class="community-eyebrow">TRANSPARENCE · AVANT LANCEMENT</p>
+    <h1>État du site</h1>
+    <p class="lead">Les contenus de foi, pratique et étude restent accessibles librement. Les outils communautaires privés ne sont pas encore disponibles.</p>
+    <h2>Disponibles aujourd’hui</h2>
+    <ul><li>Ressources de <a href={withBase('/foi/')}>foi</a>, <a href={withBase('/pratique/')}>pratique</a> et <a href={withBase('/etude/')}>étude</a>, encouragements et guides pour responsables.</li><li>Pages communautaires et <a href={withBase('/activites/')}>agenda public</a>, actuellement sans activité confirmée.</li><li>Favoris et journal sur votre appareil, sans compte.</li></ul>
+    <h2>Bientôt disponibles</h2>
+    <p>Comptes et profils, récupération de mot de passe, inscriptions et présences, annuaire, espace de partage, notifications, newsletter et outils privés des responsables sont en préparation ; aucune date de disponibilité n’est annoncée.</p>
+    <h2>Contact et signalement</h2>
+    <p>Le canal privé pour les demandes personnelles et les signalements n’est pas encore disponible. Les <a href="https://github.com/Kakohon/Foi-Pratique-Etude/issues/new" target="_blank" rel="noopener noreferrer">issues GitHub</a> sont publiques : réservez-les aux corrections et questions générales sans données personnelles. En cas d’urgence, contactez directement les secours ; le site n’est pas surveillé en permanence.</p>
+    <h2>Confidentialité et lancement</h2>
+    <p>Les politiques et mentions légales nécessitent une validation avant toute collecte et avant lancement. Consultez la <a href={withBase('/a-propos/confidentialite/')}>notice de confidentialité actuelle</a>, les <a href={withBase('/a-propos/mentions-legales/')}>mentions légales</a> et les <a href={withBase('/politiques/')}>principes et politiques en préparation</a>.</p>
+  </div>
+</BaseLayout>

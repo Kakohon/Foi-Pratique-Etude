@@ -13,13 +13,13 @@ sources:
 Ce site est un projet communautaire indépendant, sans éditeur officiel identifié à ce jour. Il est présenté comme une ressource communautaire, non comme un site officiel de la SGI.
 
 - Dépôt du projet : [github.com/Kakohon/Foi-Pratique-Etude](https://github.com/Kakohon/Foi-Pratique-Etude)
-- Contact : via le [formulaire de contact](/contact/) ou les issues GitHub du dépôt.
+- Contact privé : non disponible actuellement. Les issues GitHub sont publiques et réservées aux questions générales sans données personnelles.
 
 L'identification complète de l'éditeur (nom, structure, adresse) sera publiée par la personne ou l'entité qui publie le site, après avis d'un juriste, avant toute diffusion publique.
 
 ## Hébergement
 
-Le site est un site statique hébergé sur GitHub Pages (voir le workflow de déploiement du dépôt). Aucune donnée personnelle n'est collectée par l'hébergement au-delà de ce qui est décrit dans la [politique de confidentialité](/a-propos/confidentialite/).
+Le site est statique et peut être hébergé sur différentes plateformes. L’éditeur devra identifier l’hébergeur réel et ses traitements avant publication.
 
 ## Propriété intellectuelle
 

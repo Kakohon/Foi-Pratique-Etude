@@ -1,0 +1,3 @@
+# Modération et signalements
+
+Avant ouverture d'un espace de partage : nommer des modérateurs formés, un canal privé de signalement et une personne de recours ; publier leurs modalités. Modération humaine préalable pour témoignages et photos. Retirer ou masquer rapidement les contenus haineux, violents, discriminatoires, intrusifs, les données sensibles, conseils non professionnels et pressions religieuses. Conserver seulement les éléments nécessaires au traitement, accès restreint ; documenter décision et recours sans exposer le signalant. Réévaluer les décisions et les accès périodiquement. En danger immédiat, orienter vers les secours, ne pas promettre une surveillance continue. Aucun espace de publication ni mécanisme de signalement privé n'est actuellement actif.

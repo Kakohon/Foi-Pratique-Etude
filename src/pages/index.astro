@@ -30,9 +30,12 @@ const steps = [
   <section class="hero">
     <div class="container hero-grid">
       <div>
-        <h1>Une porte d’entrée vers la foi, la pratique et l’étude</h1>
+        <p class="community-eyebrow">FOI · PRATIQUE · ÉTUDE · COMMUNAUTÉ</p>
+        <h1>Un lieu pour apprendre, partager et se retrouver</h1>
         <p class="lead">Une ressource chaleureuse et sourcée pour découvrir, pratiquer et étudier le bouddhisme de Nichiren tel que pratiqué dans la Soka Gakkai Internationale. Chacun avance à son rythme.</p>
         <div class="hero-actions">
+          <a class="btn btn-primary" href={withBase('/communaute/')}>Bienvenue au Maroc</a>
+          <a class="btn btn-secondary" href={withBase('/activites/')}>Voir les activités</a>
           <a class="btn btn-primary" href={withBase('/parcours/')}>Commencer le parcours en 9 étapes</a>
           <a class="btn btn-secondary" href={withBase('/pratique/apprendre-le-gongyo/')}>Apprendre le Gongyo</a>
           <a class="btn btn-secondary" href={withBase('/encouragements/')}>Encouragement du jour</a>
@@ -41,6 +44,15 @@ const steps = [
       <img class="hero-img" src={withBase('/images/hero.jpg')} alt="Illustration apaisée d’un lotus et d’une lumière douce au lever du jour" width="640" height="400" />
     </div>
   </section>
+
+  <section class="section section-alt"><div class="container">
+    <div class="section-title"><h2>Ensemble, au Maroc</h2><a class="section-link" href={withBase('/communaute/')}>Découvrir la communauté →</a></div>
+    <div class="card-grid">
+      <a class="card" href={withBase('/etudiants/')}><h3>Vous êtes étudiant ?</h3><p>Des repères pour votre arrivée, vos études et la vie quotidienne.</p><span class="card-link">Espace étudiants →</span></a>
+      <a class="card" href={withBase('/activites/')}><h3>Se rencontrer</h3><p>Découvrez les activités annoncées près de chez vous ou en ligne.</p><span class="card-link">Voir l’agenda →</span></a>
+      <a class="card" href={withBase('/entraide/')}><h3>S’entraider</h3><p>Créer du lien dans le respect, la confidentialité et la liberté de chacun.</p><span class="card-link">Découvrir l’entraide →</span></a>
+      <a class="card" href={withBase('/jeunes/')}><h3>Espace jeunes</h3><p>Étude, culture et projets : imaginer ensemble, sans obligation.</p><span class="card-link">En savoir plus →</span></a>
+    </div></div></section>
 
   <section class="section section-alt">
     <div class="container">
