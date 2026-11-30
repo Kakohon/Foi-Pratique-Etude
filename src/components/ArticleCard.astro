@@ -1,7 +1,7 @@
 ---
 import { withBase, levelBadgeClass } from '../lib/utils';
-interface Props { href: string; title: string; description: string; level?: string; meta?: string; duration?: string; audience?: string }
-const { href, title, description, level, meta, duration, audience } = Astro.props;
+interface Props { href: string; title: string; description: string; level?: string; meta?: string; duration?: string; audience?: string; objective?: string }
+const { href, title, description, level, meta, duration, audience, objective } = Astro.props;
 ---
 <a class="card article-card" href={withBase(href)}>
   <div class="article-card-topline">
@@ -11,13 +11,15 @@ const { href, title, description, level, meta, duration, audience } = Astro.prop
   <h3>{title}</h3>
   <p>{description}</p>
   {audience && <p class="card-audience">Pour : {audience}</p>}
+  {objective && <p class="card-objective">Objectif : {objective}</p>}
   {meta && <span class="notice">{meta}</span>}
-  <span class="card-link">Lire la page →</span>
+  <span class="card-link">Commencer la lecture →</span>
 </a>
 <style>
   .article-card { display: flex; flex-direction: column; }
   .article-card-topline { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; min-height: 1.5rem; }
-  .card-meta, .card-audience { color: var(--text-muted); font-size: .88rem; }
-  .card-audience { margin-top: -.35rem; }
+  .card-meta, .card-audience, .card-objective { color: var(--text-muted); font-size: .88rem; }
+  .card-audience, .card-objective { margin-top: -.35rem; }
+  .card-objective { color: var(--accent); font-weight: 600; }
   .article-card .card-link { margin-top: auto; padding-top: .75rem; }
 </style>
