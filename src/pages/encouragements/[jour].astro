@@ -3,26 +3,44 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import FavoriteButton from '../../components/FavoriteButton.astro';
 import PrintButton from '../../components/PrintButton.astro';
-import encouragements from '../../data/encouragements.json';
+import { tousLesEncouragements, labelTheme, typeLabel, voisinsDuTheme, moisLabels } from '../../lib/encouragements';
 import { withBase } from '../../lib/utils';
+
 export function getStaticPaths() {
-  return encouragements.map((e, i) => ({
-    params: { jour: String(e.id) },
-    props: { e, prev: encouragements[i - 1], next: encouragements[i + 1] },
+  return tousLesEncouragements.map((e, i) => ({
+    params: { jour: String(e.jour) },
+    props: { e, prev: tousLesEncouragements[i - 1], next: tousLesEncouragements[i + 1] },
   }));
 }
 const { e, prev, next } = Astro.props;
-const url = withBase(`/encouragements/${e.id}/`);
+const url = withBase(`/encouragements/${e.jour}/`);
+const voisins = voisinsDuTheme(e);
+const description = `${e.titre} — ${e.explication}`.slice(0, 158).replace(/\s+\S*$/, '') + '…';
+const jsonLd = [{
+  '@context': 'https://schema.org', '@type': 'Article',
+  headline: e.titre,
+  description: e.explication,
+  inLanguage: 'fr',
+  articleSection: labelTheme(e.theme),
+  author: { '@type': e.type === 'citation' ? 'Person' : 'Organization', name: e.auteur },
+  url: new URL(url, Astro.site ?? 'https://kakohon.github.io').href,
+}];
 ---
-<BaseLayout title={`Encouragement ${e.id} — ${e.type === 'citation' ? 'citation sourcée' : 'réflexion éditoriale'}`} description={e.explication} ogType="article">
-  <div class="container-narrow">
-    <Breadcrumbs items={[{ label: 'Encouragements', href: '/encouragements/' }, { label: `Jour ${e.id}` }]} />
+<BaseLayout title={`${e.titre} — encouragement du ${e.dateLabel}`} description={description} ogType="article" jsonLd={jsonLd}>
+  <div class="container-narrow section">
+    <Breadcrumbs items={[
+      { label: 'Encouragements', href: '/encouragements/' },
+      { label: moisLabels[e.mois - 1], href: `/encouragements/mois/${e.mois}/` },
+      { label: `Jour ${e.jour}` },
+    ]} />
     <article>
       <header>
-        <h1>Encouragement du jour {e.id}</h1>
+        <p class="eyebrow">{e.dateLabel} · JOUR {e.jour} / 365</p>
+        <h1>{e.titre}</h1>
         <div class="page-meta">
-          <span class="badge" style={e.type === 'citation' ? 'background:var(--gold-soft);color:var(--primary);' : 'background:var(--bg-alt);color:var(--text-muted);'}>{e.type === 'citation' ? 'Citation sourcée' : 'Réflexion éditoriale'}</span>
-          <FavoriteButton url={url} title={`Encouragement ${e.id}`} section="Encouragements" />
+          <span class={`badge ${e.type === 'citation' ? 'badge-approfondissement' : 'badge-review'}`}>{typeLabel(e.type)}</span>
+          <a class="badge badge-intermediaire" href={withBase(`/encouragements/theme/${e.theme}/`)}>{labelTheme(e.theme)}</a>
+          <FavoriteButton url={url} title={e.titre} section="Encouragements" />
           <PrintButton />
         </div>
       </header>
@@ -30,17 +48,26 @@ const url = withBase(`/encouragements/${e.id}/`);
         <p class="encouragement-quote">« {e.citation} »</p>
         <p class="encouragement-source">
           {e.auteur}{e.source ? ` — ${e.source.ouvrage}, ${e.source.reference}` : ''}
-          {e.source?.url && <> · <a href={e.source.url} target="_blank" rel="noopener noreferrer">Source officielle</a></>}
+          {e.source?.url && <> · <a href={e.source.url} target="_blank" rel="noopener noreferrer">Source de référence</a></>}
         </p>
         {e.note && <p class="notice">{e.note}</p>}
         <p>{e.explication}</p>
-        <div class="callout callout-note"><p class="callout-title">À méditer</p><p>{e.question}</p></div>
-        <p><strong>Aujourd'hui :</strong> {e.action}</p>
-        <p class="mb-0"><a href={withBase(e.lien.href)}>{e.lien.label} →</a></p>
+        <div class="callout callout-note"><p class="callout-title">À méditer</p><p class="mb-0">{e.question}</p></div>
+        <p class="mb-0"><strong>Aujourd’hui :</strong> {e.action}</p>
       </div>
+
+      <h2>Pour aller plus loin</h2>
+      <p><a href={withBase(e.lien.href)}>{e.lien.label} →</a></p>
+      <h3>Autres jours sur le thème « {labelTheme(e.theme)} »</h3>
+      <ul>
+        {voisins.map((v) => <li><a href={withBase(`/encouragements/${v.jour}/`)}>{v.dateLabel} — {v.titre}</a></li>)}
+        <li><a href={withBase(`/encouragements/theme/${e.theme}/`)}>Tous les jours de ce thème →</a></li>
+      </ul>
+      <p class="notice">Un encouragement ne remplace ni un accompagnement humain, ni un soin, ni les publications officielles de la SGI. Si vous traversez une situation grave, parlez-en à une personne compétente.</p>
+
       <nav class="prev-next" aria-label="Encouragements précédent et suivant">
-        {prev ? <a href={withBase(`/encouragements/${prev.id}/`)}><span class="pn-label">← Précédent</span><span class="pn-title">Jour {prev.id}</span></a> : <span />}
-        {next ? <a class="next" href={withBase(`/encouragements/${next.id}/`)}><span class="pn-label">Suivant →</span><span class="pn-title">Jour {next.id}</span></a> : <span />}
+        {prev ? <a href={withBase(`/encouragements/${prev.jour}/`)}><span class="pn-label">← {prev.dateLabel}</span><span class="pn-title">{prev.titre}</span></a> : <span />}
+        {next ? <a class="next" href={withBase(`/encouragements/${next.jour}/`)}><span class="pn-label">{next.dateLabel} →</span><span class="pn-title">{next.titre}</span></a> : <span />}
       </nav>
     </article>
   </div>

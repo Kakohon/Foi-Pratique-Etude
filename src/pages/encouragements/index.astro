@@ -2,34 +2,69 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import EncouragementDuJour from '../../components/EncouragementDuJour.astro';
-import encouragements from '../../data/encouragements.json';
+import { tousLesEncouragements, themesEncouragements, moisLabels, groupesThemes, encouragementsDuMois } from '../../lib/encouragements';
 import { withBase } from '../../lib/utils';
+
+const citations = tousLesEncouragements.filter((e) => e.type === 'citation').length;
+const jsonLd = [{
+  '@context': 'https://schema.org', '@type': 'CollectionPage',
+  name: 'Encouragements quotidiens — 365 jours',
+  description: 'Un encouragement par jour de l’année : titre, citation sourcée ou réflexion éditoriale, explication, question et action.',
+  inLanguage: 'fr',
+  url: new URL(withBase('/encouragements/'), Astro.site ?? 'https://kakohon.github.io').href,
+}];
 ---
-<BaseLayout title="Encouragements quotidiens" description="30 encouragements : 12 citations sourcées (avec source exacte) et 18 réflexions éditoriales originales. Une méditation, une question et une action par jour.">
-  <div class="container-narrow">
+<BaseLayout title="Encouragements quotidiens : 365 jours pour tenir et avancer" description="Un encouragement par jour : titre, citation sourcée ou réflexion originale, explication, question de réflexion et action concrète du jour." jsonLd={jsonLd}>
+  <div class="container-narrow section">
     <Breadcrumbs items={[{ label: 'Encouragements' }]} />
-    <h1>Encouragements quotidiens</h1>
-    <p class="lead">Trente encouragements pour nourrir la pratique : une citation ou une réflexion, une explication, une question et une action concrète. L'encouragement du jour change automatiquement chaque jour.</p>
+    <p class="eyebrow">365 JOURS · 42 THÈMES</p>
+    <h1>Un encouragement pour chaque jour de l’année</h1>
+    <p class="lead">Pas une bibliothèque de plus : un compagnon. Chaque jour, une phrase courte, une explication accessible, une question pour soi et une action réalisable — pensées pour la vie réelle des étudiants, des personnes installées loin de chez elles et de tous ceux qui avancent.</p>
     <EncouragementDuJour />
-    <div class="callout callout-note" style="margin-top:2rem;">
+
+    <h2>Comment cela fonctionne</h2>
+    <ul>
+      <li><strong>Un jour, un encouragement.</strong> Le jour affiché suit le calendrier : du 1er janvier au 31 décembre. Le 29 février, on relit l’encouragement de la veille.</li>
+      <li><strong>Trois façons d’entrer :</strong> par <a href="#mois">mois</a>, par <a href="#themes">thème</a> (ce dont vous avez besoin aujourd’hui), ou par la <a href={withBase('/recherche/')}>recherche</a>.</li>
+      <li><strong>Une action par jour.</strong> Elle tient en quelques minutes. Rien n’est obligatoire, personne ne compte.</li>
+    </ul>
+
+    <div class="callout callout-note">
       <p class="callout-title">Citations sourcées ou réflexions éditoriales ?</p>
-      <p>Les <strong>citations sourcées</strong> sont attribuées à un auteur, un ouvrage et une référence précis. Les <strong>réflexions éditoriales</strong> sont des méditations originales de la rédaction, clairement signalées — jamais présentées comme des paroles canoniques. <a href={withBase('/foi/encouragements-et-citations/')}>Notre politique de citation →</a></p>
+      <p>Sur les 365 entrées, <strong>{citations} sont des citations sourcées</strong> (auteur, ouvrage, référence précise) et <strong>{365 - citations} sont des réflexions originales de la rédaction</strong>, signalées comme telles. Aucune citation n’est inventée : quand une source ne peut pas être vérifiée, nous écrivons une réflexion et nous le disons. <a href={withBase('/foi/encouragements-et-citations/')}>Notre politique de citation →</a></p>
     </div>
-    <h2>Les 30 encouragements</h2>
-    {encouragements.map((e) => (
-      <details class="accordion">
-        <summary>
-          <span><span class="badge" style={e.type === 'citation' ? 'background:var(--gold-soft);color:var(--primary);' : 'background:var(--bg-alt);color:var(--text-muted);'}>{e.type === 'citation' ? 'Citation' : 'Réflexion'}</span> Jour {e.id}</span>
-        </summary>
-        <div class="accordion-body">
-          <p class="encouragement-quote">« {e.citation} »</p>
-          <p class="encouragement-source">{e.auteur}{e.source ? ` — ${e.source.ouvrage}, ${e.source.reference}` : ''}</p>
-          <p>{e.explication}</p>
-          <p><strong>À méditer :</strong> {e.question}</p>
-          <p><strong>Action :</strong> {e.action}</p>
-          <p class="mb-0"><a href={withBase(e.lien.href)}>{e.lien.label} →</a> · <a href={withBase(`/encouragements/${e.id}/`)}>Page dédiée →</a></p>
-        </div>
-      </details>
+
+    <h2 id="mois">Parcourir mois par mois</h2>
+    <div class="card-grid">
+      {moisLabels.map((m, i) => (
+        <a class="card" href={withBase(`/encouragements/mois/${i + 1}/`)}>
+          <h3>{m.charAt(0).toUpperCase() + m.slice(1)}</h3>
+          <p>{encouragementsDuMois(i + 1).length} encouragements, du {i === 0 ? '1er' : '1'} au {encouragementsDuMois(i + 1).at(-1)?.jourDuMois} {m}.</p>
+          <span class="card-link">Lire le mois →</span>
+        </a>
+      ))}
+    </div>
+
+    <h2 id="themes">Parcourir par thème</h2>
+    <p>Choisissez le thème qui correspond à ce que vous traversez. Chaque thème rassemble huit à dix jours répartis dans l’année.</p>
+    {groupesThemes.map((groupe) => (
+      <div>
+        <h3>{groupe}</h3>
+        <ul class="theme-chips">
+          {themesEncouragements.filter((t) => t.groupe === groupe).map((t) => (
+            <li><a href={withBase(`/encouragements/theme/${t.slug}/`)}>{t.label}</a></li>
+          ))}
+        </ul>
+      </div>
     ))}
+
+    <h2>Recevoir les encouragements</h2>
+    <p>Le <a href={withBase('/rss.xml')}>flux RSS</a> diffuse les encouragements sans collecte de données. La newsletter par e-mail n’est pas activée : elle exigera un consentement explicite et une désinscription simple. <a href={withBase('/newsletter/')}>Où en est la newsletter →</a></p>
+    <p class="notice">Ces encouragements accompagnent une vie ; ils ne remplacent ni un accompagnement humain, ni un soin, ni les publications officielles de la SGI.</p>
   </div>
 </BaseLayout>
+<style>
+  .theme-chips { display: flex; flex-wrap: wrap; gap: 0.5rem; list-style: none; padding: 0; margin: 0 0 1.5rem; }
+  .theme-chips a { display: inline-block; padding: 0.35rem 0.85rem; border: 1px solid var(--border); border-radius: 999px; background: var(--surface); text-decoration: none; font-size: 0.9rem; }
+  .theme-chips a:hover { border-color: var(--gold); color: var(--accent); }
+</style>

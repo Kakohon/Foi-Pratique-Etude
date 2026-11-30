@@ -1,0 +1,332 @@
+[
+  {
+    "id": "periode-difficile",
+    "question": "Je traverse une période difficile",
+    "groupe": "Soutien",
+    "pourQui": "Toute personne sous pression : deuil, échec, maladie, dettes, conflit, épuisement.",
+    "duree": "20 minutes aujourd’hui, puis à votre rythme",
+    "theme": "difficultes-epreuves",
+    "entree": { "href": "/pratique/traverser-une-epreuve/", "label": "Comment traverser une épreuve" },
+    "etapes": [
+      { "titre": "Nommer ce qui fait mal", "texte": "Écrire la difficulté en une phrase exacte, sans la comparer à celle d’un autre.", "href": "/pratique/journal/", "label": "Ouvrir le journal de pratique" },
+      { "titre": "Réciter, même fatigué", "texte": "Trois à dix minutes, avec l’état réel du moment. Aucune performance attendue.", "href": "/pratique/pratique-periodes-difficiles/", "label": "Pratiquer en période difficile" },
+      { "titre": "Choisir une seule action", "texte": "Un dossier, un appel, une démarche. Le reste attendra demain.", "href": "/foi/developper-le-courage/", "label": "Développer le courage" },
+      { "titre": "Ne pas rester seul", "texte": "Parler à une personne de confiance ou à un responsable. Si la situation relève d’un professionnel, la pratique ne le remplace pas.", "href": "/contact/", "label": "Trouver un interlocuteur" }
+    ],
+    "lectures": [
+      { "href": "/foi/foi-espoir-transformation/", "label": "Foi, espoir et transformation" },
+      { "href": "/foi/solitude-doute-espoir/", "label": "Solitude, doute et espoir" },
+      { "href": "/foi/causalite-karma-responsabilite/", "label": "Causalité, karma et responsabilité" }
+    ],
+    "actions": ["Écrire la difficulté en une phrase.", "Réciter trois minutes.", "Poser une seule action concrète aujourd’hui.", "Identifier une personne à qui parler."],
+    "encouragements": [11, 47, 89, 131, 173],
+    "attention": "En cas de danger immédiat ou de détresse grave, contactez les secours ou un professionnel de santé. Ce site n’est pas surveillé en permanence."
+  },
+  {
+    "id": "je-me-sens-seul",
+    "question": "Je me sens seul",
+    "groupe": "Soutien",
+    "pourQui": "Personnes arrivées récemment, étudiants loin de leur famille, membres isolés.",
+    "duree": "15 minutes, puis un rendez-vous par semaine",
+    "theme": "solitude-lien-social",
+    "entree": { "href": "/foi/solitude-doute-espoir/", "label": "Solitude, doute et espoir" },
+    "etapes": [
+      { "titre": "Distinguer solitude choisie et isolement subi", "texte": "La première ressource, le second abîme. Nommer lequel est là aujourd’hui.", "href": "/foi/solitude-doute-espoir/", "label": "Lire le repère" },
+      { "titre": "Reprendre un lien existant", "texte": "Un proche, un camarade, un voisin déjà croisé vaut mieux que dix nouvelles rencontres.", "href": "/pratique/pratiquer-seul-famille-groupe/", "label": "Pratiquer seul, en famille, en groupe" },
+      { "titre": "Créer un rendez-vous régulier", "texte": "Un créneau fixe chaque semaine : appel, marche, étude, repas.", "href": "/vivre-ensemble/", "label": "Vivre ensemble" },
+      { "titre": "Découvrir une rencontre", "texte": "Venir en observateur libre, repartir quand on veut.", "href": "/activites/", "label": "Activités et rencontres" }
+    ],
+    "lectures": [
+      { "href": "/communaute/", "label": "Bienvenue au Maroc" },
+      { "href": "/entraide/", "label": "S’entraider avec respect" },
+      { "href": "/foi/developper-la-compassion/", "label": "Développer la compassion" }
+    ],
+    "actions": ["Envoyer un message à une personne aujourd’hui.", "Fixer un appel hebdomadaire.", "Proposer un café à quelqu’un déjà croisé."],
+    "encouragements": [17, 36, 78, 120, 162]
+  },
+  {
+    "id": "je-doute",
+    "question": "Je doute",
+    "groupe": "Soutien",
+    "pourQui": "Nouveaux pratiquants et membres anciens qui se posent des questions honnêtes.",
+    "duree": "30 minutes, puis une question par semaine",
+    "theme": "doute-questionnement",
+    "entree": { "href": "/foi/faq-foi/", "label": "Questions fréquentes sur la foi" },
+    "etapes": [
+      { "titre": "Écrire la question", "texte": "Une phrase précise vaut mieux qu’un malaise diffus.", "href": "/pratique/journal/", "label": "Journal de pratique" },
+      { "titre": "Chercher une source fiable", "texte": "Publications officielles, écrits de Nichiren, personne compétente : pas une rumeur.", "href": "/a-propos/politique-sources/", "label": "Politique de sources" },
+      { "titre": "Poser la question à quelqu’un", "texte": "Une réunion de discussion existe pour cela. Aucune question n’y est ridicule.", "href": "/pratique/preparer-une-reunion-de-discussion/", "label": "Comment se passe une réunion" },
+      { "titre": "Laisser la question ouverte", "texte": "Certaines réponses se construisent en vivant, pas en lisant.", "href": "/etude/pourquoi-etudier/", "label": "Pourquoi étudier" }
+    ],
+    "lectures": [
+      { "href": "/foi/erreurs-frequentes/", "label": "Erreurs fréquentes" },
+      { "href": "/foi/qu-est-ce-que-la-foi/", "label": "Qu’est-ce que la foi ?" },
+      { "href": "/foi/encouragements-et-citations/", "label": "Citations et réflexions : notre règle" }
+    ],
+    "actions": ["Écrire sa question principale.", "Chercher une réponse sourcée.", "La poser à une personne de confiance."],
+    "encouragements": [14, 37, 79, 121, 163]
+  },
+  {
+    "id": "apprendre-le-gongyo",
+    "question": "Je veux apprendre le Gongyo",
+    "groupe": "Pratiquer",
+    "pourQui": "Débutants et personnes qui reprennent après une interruption.",
+    "duree": "10 minutes par jour pendant deux semaines",
+    "theme": "gongyo",
+    "entree": { "href": "/pratique/apprendre-le-gongyo/", "label": "Apprendre le Gongyo" },
+    "etapes": [
+      { "titre": "Comprendre la structure", "texte": "Savoir ce qu’on récite et pourquoi, sans apprendre par cœur d’un coup.", "href": "/pratique/gongyo-structure-rythme-prononciation/", "label": "Structure, rythme, prononciation" },
+      { "titre": "Commencer par Nam-myoho-renge-kyo", "texte": "Trois minutes par jour, à voix audible, à heure fixe.", "href": "/pratique/comment-reciter-nam-myoho-renge-kyo/", "label": "Comment réciter" },
+      { "titre": "Ajouter les parties une par une", "texte": "Avec le texte officiel sous les yeux et l’aide d’un pratiquant.", "href": "/pratique/textes-du-gongyo/", "label": "Les textes du Gongyo" },
+      { "titre": "Installer matin et soir", "texte": "Deux moments courts qui encadrent la journée.", "href": "/pratique/routine-durable/", "label": "Créer une routine durable" }
+    ],
+    "lectures": [
+      { "href": "/ressources/fiche-gongyo/", "label": "Fiche Gongyo à imprimer" },
+      { "href": "/pratique/premiers-pas/", "label": "Premiers pas" },
+      { "href": "/ressources/glossaire/", "label": "Glossaire" }
+    ],
+    "actions": ["Choisir une heure et un lieu.", "Réciter trois minutes aujourd’hui.", "Demander à un pratiquant de vérifier la prononciation."],
+    "encouragements": [29, 48, 90, 132, 174]
+  },
+  {
+    "id": "approfondir",
+    "question": "Je veux approfondir",
+    "groupe": "Étudier",
+    "pourQui": "Membres réguliers et responsables qui veulent une étude solide.",
+    "duree": "20 minutes par semaine, sur un trimestre",
+    "theme": "etude",
+    "entree": { "href": "/etude/methode-etude/", "label": "Méthode d’étude" },
+    "etapes": [
+      { "titre": "Choisir un texte de référence", "texte": "Un écrit de Nichiren ou un chapitre du Sutra du Lotus, pour l’année.", "href": "/etude/ecrits-de-nichiren/", "label": "Les écrits de Nichiren" },
+      { "titre": "Lire, reformuler, questionner", "texte": "Trois lignes de reformulation après chaque lecture.", "href": "/ressources/fiche-etude/", "label": "Fiche d’étude" },
+      { "titre": "Étudier avec d’autres", "texte": "Une question apportée à chaque réunion fait avancer tout le groupe.", "href": "/etude/questions-reflexion-reunions/", "label": "Questions de réflexion" },
+      { "titre": "Vérifier ses repères", "texte": "Quiz, glossaire et fiches de révision, sans esprit d’examen.", "href": "/etude/quiz/", "label": "Quiz d’étude" }
+    ],
+    "lectures": [
+      { "href": "/concepts/", "label": "Comprendre en profondeur" },
+      { "href": "/sutra-du-lotus/", "label": "Le Sutra du Lotus" },
+      { "href": "/presidents/", "label": "Les présidents de la SGI" }
+    ],
+    "actions": ["Choisir un texte.", "Fixer deux moments d’étude dans le mois.", "Préparer une question pour la prochaine réunion."],
+    "encouragements": [20, 56, 98, 140, 182]
+  },
+  {
+    "id": "etudiant-perdu",
+    "question": "Je suis étudiant et je me sens perdu",
+    "groupe": "Vivre ensemble",
+    "pourQui": "Étudiants ivoiriens et d’Afrique de l’Ouest et du Centre venus étudier au Maroc.",
+    "duree": "25 minutes, puis un point par semaine",
+    "theme": "etudiants",
+    "entree": { "href": "/vivre-ensemble/etudiant-au-maroc/", "label": "Étudiant au Maroc : trouver sa place" },
+    "etapes": [
+      { "titre": "Faire le point sans se juger", "texte": "Études, logement, budget, langue, solitude : identifier le point le plus urgent.", "href": "/ressources-pratiques/", "label": "Repères pratiques" },
+      { "titre": "Demander une aide ciblée", "texte": "Service de l’établissement, tutorat, enseignant : une question précise obtient une réponse précise.", "href": "/etudiants/", "label": "Espace étudiants" },
+      { "titre": "Retrouver un rythme", "texte": "Sommeil, révisions courtes, un moment de pratique : la base tient mieux que la motivation.", "href": "/pratique/routine-durable/", "label": "Routine durable" },
+      { "titre": "Créer du lien", "texte": "Un groupe de révision, une rencontre, un appel régulier à la famille.", "href": "/vivre-ensemble/", "label": "Vivre ensemble" }
+    ],
+    "lectures": [
+      { "href": "/foi/solitude-doute-espoir/", "label": "Solitude, doute et espoir" },
+      { "href": "/foi/developper-le-courage/", "label": "Développer le courage" },
+      { "href": "/pratique/traverser-une-epreuve/", "label": "Traverser une épreuve" }
+    ],
+    "actions": ["Écrire le point le plus urgent.", "Poser une question à un service de l’établissement.", "Fixer un créneau de révision de vingt minutes."],
+    "encouragements": [46, 88, 130, 172, 214]
+  },
+  {
+    "id": "arrivee-au-maroc",
+    "question": "Je viens d’arriver au Maroc",
+    "groupe": "Vivre ensemble",
+    "pourQui": "Nouveaux arrivants : étudiants, travailleurs, familles.",
+    "duree": "30 minutes, puis une étape par semaine",
+    "theme": "maroc",
+    "entree": { "href": "/vivre-ensemble/immigre-au-maroc/", "label": "Immigré au Maroc : s’installer et avancer" },
+    "etapes": [
+      { "titre": "Sécuriser l’essentiel", "texte": "Logement, séjour, santé, argent : vérifier chaque information auprès de la source officielle.", "href": "/ressources-pratiques/", "label": "Vie au Maroc : repères" },
+      { "titre": "Apprendre quelques mots", "texte": "Trois expressions de salutation changent l’accueil reçu.", "href": "/communaute/diversite/", "label": "Une communauté diverse" },
+      { "titre": "Repérer les urgences", "texte": "Numéros utiles et limites du site : à lire une fois, tranquillement.", "href": "/contact/", "label": "Urgences et contact" },
+      { "titre": "Trouver un visage", "texte": "Une personne de confiance, un groupe, une rencontre : l’installation se fait par liens.", "href": "/communaute/", "label": "Bienvenue au Maroc" }
+    ],
+    "lectures": [
+      { "href": "/vivre-ensemble/trouver-une-activite/", "label": "Trouver une activité près de chez soi" },
+      { "href": "/entraide/", "label": "Entraide et solidarité" },
+      { "href": "/foi/bienvenue-porte-bonheur-paix/", "label": "Bienvenue : une porte vers le bonheur et la paix" }
+    ],
+    "actions": ["Vérifier une démarche auprès d’une source officielle.", "Apprendre trois mots de salutation.", "Enregistrer les numéros d’urgence."],
+    "encouragements": [50, 92, 134, 176, 218],
+    "attention": "Ce site ne fournit aucun conseil juridique ou administratif. Vérifiez toujours les conditions auprès des administrations et de votre consulat."
+  },
+  {
+    "id": "rencontrer-des-membres",
+    "question": "Je veux rencontrer d’autres membres",
+    "groupe": "Vivre ensemble",
+    "pourQui": "Toute personne souhaitant sortir de l’isolement, à son rythme.",
+    "duree": "10 minutes pour se renseigner",
+    "theme": "relations-humaines",
+    "entree": { "href": "/communaute/", "label": "Bienvenue au Maroc" },
+    "etapes": [
+      { "titre": "Comprendre le format d’une rencontre", "texte": "Une réunion de discussion : lecture, échanges, questions. On peut venir observer.", "href": "/pratique/preparer-une-reunion-de-discussion/", "label": "Déroulé d’une réunion" },
+      { "titre": "Voir ce qui est annoncé", "texte": "L’agenda ne publie aucune activité pour l’instant : les rencontres se confirment par un canal privé.", "href": "/activites/", "label": "Activités et agenda" },
+      { "titre": "Demander un contact", "texte": "Sans données personnelles dans un espace public.", "href": "/contact/", "label": "Contact et accompagnement" },
+      { "titre": "Venir librement", "texte": "Aucune obligation de pratiquer, de parler ou de revenir.", "href": "/pratique/securite-respect-bienveillance/", "label": "Sécurité, respect, bienveillance" }
+    ],
+    "lectures": [
+      { "href": "/jeunes/", "label": "Espace jeunes" },
+      { "href": "/espace-membre/", "label": "Rejoindre la communauté" },
+      { "href": "/communaute/diversite/", "label": "Diversité et inclusion" }
+    ],
+    "actions": ["Lire le déroulé d’une réunion.", "Consulter l’agenda.", "Préparer une question simple à poser."],
+    "encouragements": [26, 29, 153, 320, 363],
+    "attention": "Aucune donnée personnelle n’est publiée sur ce site. Les issues GitHub sont publiques : réservez-les aux questions générales."
+  },
+  {
+    "id": "participer-activite",
+    "question": "Je veux participer à une activité",
+    "groupe": "Vivre ensemble",
+    "pourQui": "Membres et personnes curieuses qui veulent passer du lire au faire.",
+    "duree": "15 minutes",
+    "theme": "contribution-societe",
+    "entree": { "href": "/vivre-ensemble/trouver-une-activite/", "label": "Trouver une activité près de chez soi" },
+    "etapes": [
+      { "titre": "Choisir un type d’activité", "texte": "Étude, discussion, culture, entraide, jeunesse : chaque format a son public.", "href": "/activites/", "label": "Formats d’activités" },
+      { "titre": "Vérifier ce qui est confirmé", "texte": "Seules les activités confirmées par un canal privé peuvent être annoncées.", "href": "/etat-du-site/", "label": "État du site" },
+      { "titre": "Proposer plutôt qu’attendre", "texte": "Une initiative à trois personnes suffit pour commencer.", "href": "/jeunes/", "label": "Espace jeunes" },
+      { "titre": "Contribuer à sa mesure", "texte": "Une tâche, une limite, une durée : c’est ainsi qu’on tient.", "href": "/parcours/09-responsabilite-contribution/", "label": "Responsabilité et contribution" }
+    ],
+    "lectures": [
+      { "href": "/foi/participer-a-kosen-rufu/", "label": "Comment participer à kosen-rufu" },
+      { "href": "/entraide/", "label": "Entraide et solidarité" },
+      { "href": "/responsables/modeles-reunion/", "label": "Modèles de réunion" }
+    ],
+    "actions": ["Choisir un format qui nous correspond.", "Proposer une activité modeste à deux personnes.", "Définir sa limite de temps."],
+    "encouragements": [41, 83, 125, 234, 335]
+  },
+  {
+    "id": "responsable-accompagner",
+    "question": "Je suis responsable et je veux mieux accompagner",
+    "groupe": "Responsables",
+    "pourQui": "Responsables de district, de groupe, de région, et personnes qui accueillent.",
+    "duree": "45 minutes, puis un point par mois",
+    "theme": "dialogue",
+    "entree": { "href": "/responsables/", "label": "Espace responsables" },
+    "etapes": [
+      { "titre": "Poser l’état d’esprit", "texte": "Accueillir sans presser, écouter sans décider à la place.", "href": "/responsables/role-etat-esprit/", "label": "Rôle et état d’esprit" },
+      { "titre": "Repérer les besoins", "texte": "Écoute, questions ouvertes, situations sensibles : savoir orienter.", "href": "/responsables/reperer-les-besoins/", "label": "Repérer les besoins" },
+      { "titre": "Structurer l’accompagnement", "texte": "Suivi 30-60-90 jours, modèles de messages et de réunion.", "href": "/responsables/accompagnement-30-60-90-jours/", "label": "Accompagnement 30-60-90 jours" },
+      { "titre": "Se préserver", "texte": "Un responsable épuisé n’accompagne plus personne.", "href": "/responsables/equilibre-personnel/", "label": "Équilibre personnel" }
+    ],
+    "lectures": [
+      { "href": "/responsables/situations-sensibles/", "label": "Situations sensibles" },
+      { "href": "/responsables/rappel-ethique/", "label": "Rappel éthique" },
+      { "href": "/pratique/accompagner-un-nouveau-pratiquant/", "label": "Accompagner un nouveau pratiquant" }
+    ],
+    "actions": ["Relire la charte d’écoute.", "Préparer une réunion avec un modèle.", "Fixer sa propre limite de disponibilité."],
+    "encouragements": [15, 21, 26, 28, 189]
+  },
+  {
+    "id": "contribuer-paix",
+    "question": "Je veux contribuer à la paix",
+    "groupe": "Vivre ensemble",
+    "pourQui": "Toute personne qui veut relier sa pratique à la paix autour d’elle.",
+    "duree": "20 minutes, puis un geste par semaine",
+    "theme": "paix",
+    "entree": { "href": "/foi/contribuer-a-la-paix/", "label": "Comment contribuer à la paix" },
+    "etapes": [
+      { "titre": "Commencer par son propre état", "texte": "La paix se transmet par le ton, les mots, les réactions.", "href": "/foi/developper-la-compassion/", "label": "Développer la compassion" },
+      { "titre": "Choisir un lieu concret", "texte": "Chambre, classe, immeuble, groupe : la paix se travaille à hauteur de vie.", "href": "/foi/kosen-rufu-partager-espoir-paix/", "label": "Kosen-rufu : partager l’espoir et la paix" },
+      { "titre": "Refuser ce qui abîme", "texte": "Rumeur, moquerie, déshumanisation : ne pas relayer est déjà agir.", "href": "/pratique/securite-respect-bienveillance/", "label": "Sécurité, respect, bienveillance" },
+      { "titre": "Dialoguer avec quelqu’un de différent", "texte": "Une conversation réelle vaut mieux qu’un discours général.", "href": "/responsables/questions-ecoute/", "label": "Questions d’écoute" }
+    ],
+    "lectures": [
+      { "href": "/communaute/diversite/", "label": "Diversité et inclusion" },
+      { "href": "/presidents/daisaku-ikeda/", "label": "Daisaku Ikeda : dialogue et paix" },
+      { "href": "/parcours/09-responsabilite-contribution/", "label": "Responsabilité et contribution" }
+    ],
+    "actions": ["Choisir un lieu d’action.", "Ne pas relayer une rumeur.", "Engager un dialogue avec une personne différente."],
+    "encouragements": [42, 84, 126, 252, 336]
+  },
+  {
+    "id": "comprendre-dix-tels",
+    "question": "Je veux comprendre les Dix Tels",
+    "groupe": "Étudier",
+    "pourQui": "Personnes qui veulent une explication progressive, sans jargon.",
+    "duree": "25 minutes",
+    "theme": "ichinen-sanzen",
+    "entree": { "href": "/concepts/dix-tels/guide-complet/", "label": "Les Dix Tels : guide complet" },
+    "etapes": [
+      { "titre": "Partir d’un exemple concret", "texte": "Une situation ordinaire, observée avec les dix aspects.", "href": "/concepts/dix-tels/guide-complet/", "label": "Guide des Dix Tels" },
+      { "titre": "Relier aux Dix Mondes", "texte": "Les états de vie donnent le contexte des Dix Tels.", "href": "/concepts/dix-mondes/guide-complet/", "label": "Les Dix Mondes" },
+      { "titre": "Situer dans Ichinen Sanzen", "texte": "Les Dix Tels sont une pièce de l’ensemble.", "href": "/concepts/ichinen-sanzen/guide-debutants/", "label": "Ichinen Sanzen" },
+      { "titre": "Vérifier ses repères", "texte": "Glossaire et quiz, sans esprit d’examen.", "href": "/ressources/glossaire/", "label": "Glossaire" }
+    ],
+    "lectures": [
+      { "href": "/sutra-du-lotus/idees-centrales/", "label": "Idées centrales du Sutra du Lotus" },
+      { "href": "/etude/methode-etude/", "label": "Méthode d’étude" }
+    ],
+    "actions": ["Lire le guide une première fois.", "Appliquer les dix aspects à une situation vécue.", "Noter une question d’étude."],
+    "encouragements": [53, 95, 137, 179, 221]
+  },
+  {
+    "id": "comprendre-ichinen-sanzen",
+    "question": "Je veux comprendre Ichinen Sanzen",
+    "groupe": "Étudier",
+    "pourQui": "Étudiants de la doctrine et membres curieux.",
+    "duree": "30 minutes",
+    "theme": "ichinen-sanzen",
+    "entree": { "href": "/concepts/ichinen-sanzen/guide-debutants/", "label": "Ichinen Sanzen : guide pour débutants" },
+    "etapes": [
+      { "titre": "Comprendre le mot à mot", "texte": "Un instant de vie, trois mille mondes : ce que cela désigne et ne désigne pas.", "href": "/concepts/ichinen-sanzen/guide-debutants/", "label": "Guide pour débutants" },
+      { "titre": "Voir l’articulation", "texte": "Dix Mondes, inclusion mutuelle, Dix Tels, trois domaines.", "href": "/concepts/dix-tels/guide-complet/", "label": "Les Dix Tels" },
+      { "titre": "Relier à la pratique", "texte": "Pourquoi un instant de récitation engage toute une vie.", "href": "/concepts/nam-myoho-renge-kyo/guide-pratique/", "label": "Nam-myoho-renge-kyo : guide pratique" },
+      { "titre": "Approfondir avec le Sutra", "texte": "Le contexte scripturaire, avec les précautions de traduction.", "href": "/sutra-du-lotus/lien-avec-la-pratique-de-nichiren/", "label": "Lien avec la pratique de Nichiren" }
+    ],
+    "lectures": [
+      { "href": "/concepts/neuf-consciences/guide-debutants/", "label": "Les Neuf Consciences" },
+      { "href": "/ressources/fiche-etude/", "label": "Fiche d’étude" }
+    ],
+    "actions": ["Schématiser l’articulation avec ses mots.", "Choisir un instant de la journée à vivre autrement.", "Poser une question en réunion."],
+    "encouragements": [53, 95, 137, 179, 305]
+  },
+  {
+    "id": "comprendre-neuf-consciences",
+    "question": "Je veux comprendre les Neuf Consciences",
+    "groupe": "Étudier",
+    "pourQui": "Personnes qui veulent comprendre la profondeur de la conscience.",
+    "duree": "25 minutes",
+    "theme": "neuf-consciences",
+    "entree": { "href": "/concepts/neuf-consciences/guide-debutants/", "label": "Les Neuf Consciences : guide pour débutants" },
+    "etapes": [
+      { "titre": "Distinguer les couches", "texte": "Des perceptions ordinaires jusqu’à la conscience fondamentale.", "href": "/concepts/neuf-consciences/guide-debutants/", "label": "Guide pour débutants" },
+      { "titre": "Comprendre l’enjeu", "texte": "Pourquoi le fond d’une vie n’est pas abîmé par ses causes passées.", "href": "/foi/causalite-karma-responsabilite/", "label": "Causalité et karma" },
+      { "titre": "Relier à la récitation", "texte": "Ce que la pratique vise en profondeur.", "href": "/foi/recitation-nam-myoho-renge-kyo/", "label": "La récitation" },
+      { "titre": "Nuancer les traductions", "texte": "Les termes varient selon les écoles : signaler les sources.", "href": "/a-propos/politique-sources/", "label": "Politique de sources" }
+    ],
+    "lectures": [
+      { "href": "/concepts/dix-mondes/guide-complet/", "label": "Les Dix Mondes" },
+      { "href": "/etude/pourquoi-etudier/", "label": "Pourquoi étudier" }
+    ],
+    "actions": ["Repérer une réaction de surface dans sa journée.", "Écrire ce qui, en soi, reste stable.", "Lire le guide avec un dictionnaire de termes."],
+    "encouragements": [57, 99, 141, 183, 351]
+  },
+  {
+    "id": "comprendre-nam-myoho-renge-kyo",
+    "question": "Je veux comprendre Nam-myoho-renge-kyo",
+    "groupe": "Découvrir",
+    "pourQui": "Personnes qui découvrent et pratiquants qui veulent clarifier le sens.",
+    "duree": "20 minutes",
+    "theme": "nam-myoho-renge-kyo",
+    "entree": { "href": "/concepts/nam-myoho-renge-kyo/guide-pratique/", "label": "Nam-myoho-renge-kyo : guide pratique" },
+    "etapes": [
+      { "titre": "Comprendre les mots", "texte": "Nam, myoho, renge, kyo : ce que chaque terme désigne.", "href": "/concepts/nam-myoho-renge-kyo/guide-pratique/", "label": "Guide pratique" },
+      { "titre": "Essayer sans tout comprendre", "texte": "Trois minutes de récitation, calmement, sans attendre d’effet.", "href": "/pratique/comment-reciter-nam-myoho-renge-kyo/", "label": "Comment réciter" },
+      { "titre": "Situer dans l’enseignement", "texte": "Le lien avec le Sutra du Lotus et le Gohonzon.", "href": "/foi/gohonzon/", "label": "Le Gohonzon" },
+      { "titre": "Relier à sa vie", "texte": "Ce que cela change dans une décision ordinaire.", "href": "/foi/foi-sagesse-courage-action/", "label": "Foi, sagesse, courage et action" }
+    ],
+    "lectures": [
+      { "href": "/foi/recitation-nam-myoho-renge-kyo/", "label": "Comprendre la récitation" },
+      { "href": "/parcours/02-comprendre-nam-myoho-renge-kyo/", "label": "Étape 2 du parcours" },
+      { "href": "/ressources/glossaire/", "label": "Glossaire" }
+    ],
+    "actions": ["Lire le guide.", "Réciter trois minutes.", "Noter une question née de l’essai."],
+    "encouragements": [1, 44, 86, 128, 254]
+  }
+]

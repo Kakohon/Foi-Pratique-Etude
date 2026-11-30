@@ -1,0 +1,83 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import PrintButton from '../../components/PrintButton.astro';
+import besoins from '../../data/besoins.json';
+import { tousLesEncouragements, labelTheme } from '../../lib/encouragements';
+import { withBase } from '../../lib/utils';
+
+export function getStaticPaths() {
+  return besoins.map((b) => ({ params: { slug: b.id }, props: { b } }));
+}
+const { b } = Astro.props;
+const encs = b.encouragements.map((j) => tousLesEncouragements.find((e) => e.jour === j)).filter(Boolean);
+const autres = besoins.filter((x) => x.groupe === b.groupe && x.id !== b.id).slice(0, 4);
+const description = `${b.question} : un parcours guidé en ${b.etapes.length} étapes, avec lectures, actions et encouragements. ${b.duree}.`.slice(0, 158);
+---
+<BaseLayout title={`${b.question} — parcours guidé`} description={description}>
+  <div class="container-narrow section">
+    <Breadcrumbs items={[{ label: 'Parcours par besoin', href: '/besoins/' }, { label: b.question }]} />
+    <p class="eyebrow">{b.groupe.toUpperCase()} · {labelTheme(b.theme).toUpperCase()}</p>
+    <h1>« {b.question} »</h1>
+    <p class="lead">{b.pourQui}</p>
+    <div class="page-meta">
+      <span class="badge badge-debutant">{b.duree}</span>
+      <PrintButton />
+    </div>
+
+    <div class="callout">
+      <p class="callout-title">Par où commencer</p>
+      <p><a href={withBase(b.entree.href)}>{b.entree.label} →</a></p>
+    </div>
+
+    {b.attention && <div class="callout callout-warning"><p class="callout-title">À savoir</p><p class="mb-0">{b.attention}</p></div>}
+
+    <h2>Les étapes</h2>
+    <ol class="steps">
+      {b.etapes.map((e) => (
+        <li>
+          <div>
+            <h3>{e.titre}</h3>
+            <p>{e.texte}</p>
+            {e.href && <p class="mb-0"><a href={withBase(e.href)}>{e.label} →</a></p>}
+          </div>
+        </li>
+      ))}
+    </ol>
+
+    <h2>À lire</h2>
+    <ul>
+      {b.lectures.map((l) => <li><a href={withBase(l.href)}>{l.label}</a></li>)}
+    </ul>
+
+    <h2>Actions concrètes</h2>
+    <ul class="actions-list">
+      {b.actions.map((a) => <li>{a}</li>)}
+    </ul>
+
+    <h2>Encouragements adaptés</h2>
+    <div class="card-grid">
+      {encs.map((e) => (
+        <a class="card" href={withBase(`/encouragements/${e.jour}/`)}>
+          <span class="badge badge-review">{e.dateLabel}</span>
+          <h3>{e.titre}</h3>
+          <p>« {e.citation} »</p>
+          <span class="card-link">Lire l’encouragement →</span>
+        </a>
+      ))}
+    </div>
+    <p><a href={withBase(`/encouragements/theme/${b.theme}/`)}>Tous les encouragements du thème « {labelTheme(b.theme)} » →</a></p>
+
+    <h2>Autres parcours proches</h2>
+    <ul>
+      {autres.map((a) => <li><a href={withBase(`/besoins/${a.id}/`)}>« {a.question} »</a></li>)}
+      <li><a href={withBase('/besoins/')}>Tous les parcours par besoin →</a></li>
+    </ul>
+    <p class="notice">Chacun avance à son rythme. Rien ici n’est obligatoire, et aucune donnée personnelle ne vous est demandée.</p>
+  </div>
+</BaseLayout>
+<style>
+  .actions-list { list-style: none; padding: 0; }
+  .actions-list li { padding: 0.5rem 0 0.5rem 1.75rem; position: relative; border-bottom: 1px dashed var(--border); }
+  .actions-list li::before { content: "→"; position: absolute; left: 0; color: var(--gold-strong); font-weight: 700; }
+</style>

@@ -7,7 +7,7 @@ export const GET: APIRoute = ({ site }) => {
   const siteUrl = new URL(withBase('/'), base).href.replace(/\/$/, '');
   const items = encouragements.map((e) => {
     const link = new URL(withBase(`/encouragements/${e.id}/`), base).href;
-    const title = `Encouragement ${e.id} — ${e.type === 'citation' ? 'citation sourcée' : 'réflexion éditoriale'}`;
+    const title = `${e.titre}`;
     const desc = `${e.citation} — ${e.explication}`;
     return `    <item>
       <title>${escapeXml(title)}</title>
@@ -22,7 +22,7 @@ export const GET: APIRoute = ({ site }) => {
     <title>Encouragements — Foi, Pratique et Étude</title>
     <link>${escapeXml(siteUrl)}</link>
     <atom:link href="${escapeXml(new URL(withBase('/rss.xml'), base).href)}" rel="self" type="application/rss+xml" />
-    <description>30 encouragements : citations sourcées et réflexions éditoriales, avec explication, question et action.</description>
+    <description>365 encouragements quotidiens : citations sourcées et réflexions éditoriales, avec explication, question et action.</description>
     <language>fr</language>
 ${items}
   </channel>

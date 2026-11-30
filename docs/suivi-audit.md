@@ -28,7 +28,7 @@ Légende : ✅ fait et vérifié — 🟡 partiel — ⬜ à faire.
 | Accessibilité | 🟡 | `color-scheme`, `aria-live` sur le quiz avec indicateur texte, indicateurs or à ≥ 3:1 (`--gold-strong`), `autofocus` retiré, styles à 320 px. **Reste : pa11y ou axe en CI.** |
 | SEO technique | ✅ | `/en/`, favoris, recherche, newsletter et les URL redirigées sont exclus du sitemap ; `noindex` sur ces pages ; `hreflang` fr/en réciproque ; titre d'accueil « guide francophone indépendant ». |
 | Trou sur la transmission | ✅ | Rubrique `/transmission/` : Nikko Shonin, les écoles après Nichiren, la séparation de 1991. Chaque page porte `review.status: en-relecture` et des sources datées. **Relecture humaine obligatoire avant diffusion.** |
-| Citations en traduction de travail | ⬜ | Les 30 encouragements doivent être confrontés à l'édition française officielle (ACEP), ou cités plus court. Travail éditorial, non automatisable. |
+| Citations en traduction de travail | ⬜ | Les 12 citations sourcées parmi les 365 encouragements doivent être confrontées à l'édition française officielle (ACEP), ou citées plus court. Les 353 réflexions originales sont signalées comme réflexions éditoriales dans les données (`source: null` + `note`). Travail éditorial, non automatisable. |
 
 ## Priorité 3 — sous 90 jours
 

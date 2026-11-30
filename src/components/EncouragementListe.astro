@@ -1,0 +1,40 @@
+---
+import { labelTheme, typeLabel, type Encouragement } from '../lib/encouragements';
+import { withBase } from '../lib/utils';
+interface Props { items: Encouragement[]; afficherTheme?: boolean }
+const { items, afficherTheme = true } = Astro.props;
+---
+<div class="enc-liste">
+  {items.map((e) => (
+    <details class="accordion">
+      <summary>
+        <span class="enc-summary">
+          <span class="enc-jour">{e.dateLabel}</span>
+          <span class="enc-titre-court">{e.titre}</span>
+          <span class="enc-badges">
+            <span class={`badge ${e.type === 'citation' ? 'badge-approfondissement' : 'badge-review'}`}>{typeLabel(e.type)}</span>
+            {afficherTheme && <span class="badge badge-intermediaire">{labelTheme(e.theme)}</span>}
+          </span>
+        </span>
+      </summary>
+      <div class="accordion-body">
+        <p class="encouragement-quote">« {e.citation} »</p>
+        <p class="encouragement-source">{e.auteur}{e.source ? ` — ${e.source.ouvrage}, ${e.source.reference}` : ''}</p>
+        <p>{e.explication}</p>
+        <p><strong>À méditer :</strong> {e.question}</p>
+        <p><strong>Action :</strong> {e.action}</p>
+        <p class="mb-0">
+          <a href={withBase(e.lien.href)}>{e.lien.label} →</a>
+          <span class="meta-sep" aria-hidden="true">·</span>
+          <a href={withBase(`/encouragements/${e.jour}/`)}>Page du jour {e.jour} →</a>
+        </p>
+      </div>
+    </details>
+  ))}
+</div>
+<style>
+  .enc-summary { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.5rem 0.75rem; }
+  .enc-jour { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.04em; color: var(--text-muted); font-weight: 600; min-width: 5.5rem; }
+  .enc-titre-court { flex: 1 1 12rem; }
+  .enc-badges { display: flex; gap: 0.35rem; flex-wrap: wrap; }
+</style>

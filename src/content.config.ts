@@ -44,6 +44,7 @@ export const collections = {
   presidents: mdCollection('presidents'),
   'sutra-du-lotus': mdCollection('sutra-du-lotus'),
   concepts: mdCollection('concepts'),
+  'vivre-ensemble': mdCollection('vivre-ensemble'),
   parcours: mdCollection('parcours'),
   'a-propos': mdCollection('a-propos'),
 };

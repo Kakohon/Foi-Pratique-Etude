@@ -1,6 +1,6 @@
 import { getCollection } from 'astro:content';
 
-type CollName = 'foi' | 'pratique' | 'etude' | 'transmission' | 'responsables' | 'presidents' | 'sutra-du-lotus' | 'parcours' | 'a-propos' | 'concepts';
+type CollName = 'foi' | 'pratique' | 'etude' | 'transmission' | 'responsables' | 'presidents' | 'sutra-du-lotus' | 'parcours' | 'a-propos' | 'concepts' | 'vivre-ensemble';
 
 export async function makePaths(name: CollName, sectionHref: string) {
   const entries = (await getCollection(name))

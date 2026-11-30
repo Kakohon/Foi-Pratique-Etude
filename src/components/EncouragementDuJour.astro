@@ -1,41 +1,85 @@
 ---
-import encouragements from '../data/encouragements.json';
+import { encouragementDuJour, labelTheme, typeLabel } from '../lib/encouragements';
 import { withBase } from '../lib/utils';
-const data = encouragements.map((x) => ({ ...x, lien: { ...x.lien, href: withBase(x.lien.href) } }));
-const first = data[0];
+
+interface Props { compact?: boolean }
+const { compact = false } = Astro.props;
+// Rendu initial : encouragement du jour de construction. Le script client
+// l'aligne ensuite sur la date réelle du visiteur (jour 1 à 365).
+const e = encouragementDuJour();
+const dataUrl = withBase('/encouragements.json');
 ---
-<section class="encouragement-card" data-encouragement aria-live="polite">
-  <span class="encouragement-label" data-enc-label>{first.type === 'citation' ? 'Citation sourcée' : 'Réflexion éditoriale'}</span>
-  <p class="encouragement-quote" data-enc-quote>« {first.citation} »</p>
-  <p class="encouragement-source" data-enc-source>
-    {first.auteur}{first.source ? ` — ${first.source.ouvrage}, ${first.source.reference}` : ''}
+<section class="encouragement-card" data-encouragement data-url={dataUrl} aria-labelledby="enc-titre">
+  <p class="encouragement-label">
+    <span data-enc-type>{typeLabel(e.type)}</span>
+    <span class="meta-sep" aria-hidden="true">·</span>
+    <a data-enc-theme-link href={withBase(`/encouragements/theme/${e.theme}/`)}><span data-enc-theme>{labelTheme(e.theme)}</span></a>
   </p>
-  <p data-enc-explication>{first.explication}</p>
+  <h3 class="encouragement-titre" id="enc-titre" data-enc-titre>{e.titre}</h3>
+  <p class="encouragement-quote" data-enc-quote>« {e.citation} »</p>
+  <p class="encouragement-source" data-enc-source>
+    {e.auteur}{e.source ? ` — ${e.source.ouvrage}, ${e.source.reference}` : ''}
+  </p>
+  {!compact && e.note && <p class="notice" data-enc-note>{e.note}</p>}
+  <p data-enc-explication>{e.explication}</p>
   <div class="callout callout-note" style="margin:1rem 0;">
     <p class="callout-title">À méditer</p>
-    <p data-enc-question>{first.question}</p>
+    <p class="mb-0" data-enc-question>{e.question}</p>
   </div>
-  <p><strong>Aujourd’hui :</strong> <span data-enc-action>{first.action}</span></p>
-  <p class="mb-0"><a data-enc-link href={first.lien.href}>{first.lien.label} →</a> · <a href={withBase('/encouragements/')}>Tous les encouragements</a></p>
-  <script type="application/json" data-enc-data set:html={JSON.stringify(data)} />
+  <p><strong>Aujourd’hui :</strong> <span data-enc-action>{e.action}</span></p>
+  <p class="mb-0 encouragement-actions">
+    <a data-enc-link href={withBase(e.lien.href)}>{e.lien.label} →</a>
+    <span class="meta-sep" aria-hidden="true">·</span>
+    <a data-enc-page href={withBase(`/encouragements/${e.jour}/`)}>Page du jour {e.jour}</a>
+    <span class="meta-sep" aria-hidden="true">·</span>
+    <a href={withBase('/encouragements/')}>Les 365 jours</a>
+  </p>
 </section>
-<script>
-  const root = document.querySelector<HTMLElement>('[data-encouragement]');
+<script define:vars={{ dataUrl }}>
+  const root = document.querySelector('[data-encouragement]');
   if (root) {
-    const dataEl = root.querySelector<HTMLScriptElement>('[data-enc-data]');
-    const items = dataEl ? JSON.parse(dataEl.textContent ?? '[]') : [];
-    if (items.length) {
-      const day = Math.floor(Date.now() / 86400000);
-      const e = items[day % items.length];
-      const set = (sel: string, txt: string) => { const el = root.querySelector(sel); if (el) el.textContent = txt; };
-      set('[data-enc-label]', e.type === 'citation' ? 'Citation sourcée' : 'Réflexion éditoriale');
+    const jourCalendaire = (d) => {
+      const y = d.getFullYear();
+      const doy = Math.round((Date.UTC(y, d.getMonth(), d.getDate()) - Date.UTC(y, 0, 1)) / 86400000) + 1;
+      const bis = (y % 4 === 0 && y % 100 !== 0) || y % 400 === 0;
+      if (!bis) return doy;
+      if (doy === 60) return 59;
+      return doy >= 61 ? doy - 1 : doy;
+    };
+    const jour = jourCalendaire(new Date());
+    const set = (sel, txt) => { const el = root.querySelector(sel); if (el && typeof txt === 'string') el.textContent = txt; };
+    const appliquer = (e) => {
+      set('[data-enc-type]', e.type === 'citation' ? 'Citation sourcée' : 'Réflexion éditoriale');
+      set('[data-enc-theme]', e.themeLabel);
+      set('[data-enc-titre]', e.titre);
       set('[data-enc-quote]', `« ${e.citation} »`);
       set('[data-enc-source]', e.auteur + (e.source ? ` — ${e.source.ouvrage}, ${e.source.reference}` : ''));
+      set('[data-enc-note]', e.note);
       set('[data-enc-explication]', e.explication);
       set('[data-enc-question]', e.question);
       set('[data-enc-action]', e.action);
-      const link = root.querySelector<HTMLAnchorElement>('[data-enc-link]');
+      const link = root.querySelector('[data-enc-link]');
       if (link) { link.href = e.lien.href; link.textContent = `${e.lien.label} →`; }
-    }
+      const page = root.querySelector('[data-enc-page]');
+      if (page) { page.href = e.url; page.textContent = `Page du jour ${e.jour}`; }
+      const themeLink = root.querySelector('[data-enc-theme-link]');
+      if (themeLink) themeLink.href = e.themeUrl;
+    };
+    const charger = () => {
+      fetch(dataUrl).then((r) => (r.ok ? r.json() : null)).then((items) => {
+        if (!Array.isArray(items)) return;
+        const e = items.find((x) => x.jour === jour);
+        if (!e) return;
+        appliquer(e);
+      }).catch(() => {});
+    };
+    if ('requestIdleCallback' in window) window.requestIdleCallback(charger, { timeout: 2000 });
+    else setTimeout(charger, 200);
   }
 </script>
+<style>
+  .encouragement-titre { margin: 0 0 0.6rem; font-size: 1.35rem; }
+  .encouragement-actions { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: baseline; }
+  .encouragement-label a { color: var(--accent); text-decoration: none; }
+  .encouragement-label a:hover { text-decoration: underline; }
+</style>

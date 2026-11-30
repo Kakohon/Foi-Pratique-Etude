@@ -1,0 +1,30 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../../components/Breadcrumbs.astro';
+import EncouragementListe from '../../../components/EncouragementListe.astro';
+import { themesEncouragements, encouragementsDuTheme } from '../../../lib/encouragements';
+import { withBase } from '../../../lib/utils';
+
+export function getStaticPaths() {
+  return themesEncouragements.map((t) => ({ params: { theme: t.slug }, props: { t } }));
+}
+const { t } = Astro.props;
+const items = encouragementsDuTheme(t.slug);
+const autres = themesEncouragements.filter((x) => x.groupe === t.groupe && x.slug !== t.slug).slice(0, 6);
+const description = `${t.description} ${items.length} encouragements : explication, question de réflexion et action concrète pour chaque jour.`.slice(0, 158);
+---
+<BaseLayout title={`${t.label} : ${items.length} encouragements`} description={description}>
+  <div class="container-narrow section">
+    <Breadcrumbs items={[{ label: 'Encouragements', href: '/encouragements/' }, { label: t.label }]} />
+    <p class="eyebrow">{t.groupe.toUpperCase()}</p>
+    <h1>{t.label}</h1>
+    <p class="lead">{t.description} Ces {items.length} jours sont répartis dans l’année : vous pouvez les lire d’un trait quand le sujet vous concerne.</p>
+    <p><a class="btn btn-secondary btn-sm" href={withBase(t.lien.href)}>{t.lien.label} →</a></p>
+    <EncouragementListe items={items} afficherTheme={false} />
+    <h2>Thèmes proches</h2>
+    <ul>
+      {autres.map((a) => <li><a href={withBase(`/encouragements/theme/${a.slug}/`)}>{a.label}</a></li>)}
+    </ul>
+    <p><a href={withBase('/besoins/')}>Trouver un parcours selon ce que je traverse →</a></p>
+  </div>
+</BaseLayout>

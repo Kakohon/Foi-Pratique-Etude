@@ -380,3 +380,27 @@ a:hover { color: var(--accent); }
 .community-aside li { border-bottom:1px solid var(--border); padding:.65rem 0; }
 .community-aside p { font-size:.9rem; }
 @media(max-width: 48rem) { .community-layout { grid-template-columns:1fr; gap:1rem; } .community-hero { padding:2.5rem 0; } }
+
+/* ---------- Accueil chaleureux (2026-11) : bandeau d'accueil, dégradé doux ---------- */
+.hero-warm { background: linear-gradient(160deg, var(--gold-soft) 0%, var(--bg) 55%, var(--bg-alt) 100%); }
+[data-theme="dark"] .hero-warm { background: linear-gradient(160deg, #1d3348 0%, var(--bg) 60%, var(--bg-alt) 100%); }
+.hero-warm .community-eyebrow { color: var(--gold-strong); }
+.entry-card { border-top: 3px solid var(--gold); }
+.entry-card:hover { border-top-color: var(--accent); }
+
+/* ---------- Badges de type d'activité et de thème ---------- */
+.badge-activite { background: var(--gold-soft); color: var(--gold-strong); }
+[data-theme="dark"] .badge-activite { background: #3d3416; color: #e2c878; }
+
+/* ---------- Bandeau de bienvenue ---------- */
+.welcome-band {
+  background: var(--surface); border: 1px solid var(--border); border-left: 5px solid var(--accent);
+  border-radius: 0 var(--radius) var(--radius) 0; padding: 1.25rem 1.5rem; margin: 1.5rem 0;
+  box-shadow: var(--shadow);
+}
+.welcome-band p:last-child { margin-bottom: 0; }
+
+/* ---------- Grille de liens de thèmes / besoins ---------- */
+.chip-list { display: flex; flex-wrap: wrap; gap: 0.5rem; list-style: none; padding: 0; margin: 1rem 0 1.5rem; }
+.chip-list a { display: inline-block; padding: 0.35rem 0.9rem; border: 1px solid var(--border); border-radius: 999px; background: var(--surface); text-decoration: none; font-size: 0.9rem; }
+.chip-list a:hover { border-color: var(--gold); color: var(--accent); }

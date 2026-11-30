@@ -5,7 +5,7 @@ import glossaire from '../data/glossaire.json';
 import faq from '../data/faq.json';
 import encouragements from '../data/encouragements.json';
 
-const collections = ['foi', 'pratique', 'etude', 'responsables', 'presidents', 'sutra-du-lotus', 'parcours', 'a-propos', 'concepts', 'transmission'] as const;
+const collections = ['foi', 'pratique', 'etude', 'responsables', 'presidents', 'sutra-du-lotus', 'parcours', 'a-propos', 'concepts', 'transmission', 'vivre-ensemble'] as const;
 
 export const GET: APIRoute = async () => {
   const items: any[] = [];
@@ -55,7 +55,7 @@ export const GET: APIRoute = async () => {
   // Encouragements entrée par entrée.
   for (const e of encouragements) {
     items.push({
-      title: `Encouragement ${e.id} — ${e.type === 'citation' ? 'citation sourcée' : 'réflexion éditoriale'}`,
+      title: `${e.dateLabel} — ${e.titre}`,
       url: withBase(`/encouragements/${e.id}/`),
       description: e.explication,
       section: 'encouragements',
@@ -66,7 +66,10 @@ export const GET: APIRoute = async () => {
   const staticPages = [
     { title: 'Accueil', url: '/', description: 'Une porte d’entrée vers la foi, la pratique et l’étude dans le bouddhisme de Nichiren.', section: 'accueil', text: 'foi pratique étude gongyo encouragement responsables parcours' },
     { title: 'Chronologie de Nichiren Daishonin', url: '/nichiren/', description: 'La vie de Nichiren en 14 étapes : naissance, études, déclaration, persécutions, exils, héritage.', section: 'nichiren', text: 'nichiren chronologie 1222 1253 sado minobu perseculion exile' },
-    { title: 'Encouragements quotidiens', url: '/encouragements/', description: '30 encouragements : citations sourcées et réflexions éditoriales, avec source exacte.', section: 'encouragements', text: 'encouragement citation gosho reflexion quotidienne' },
+    { title: 'Encouragements quotidiens : 365 jours', url: '/encouragements/', description: 'Un encouragement par jour : citation sourcée ou réflexion éditoriale, explication, question et action.', section: 'encouragements', text: 'encouragement citation gosho reflexion quotidienne 365 calendrier themes' },
+    { title: 'Découvrir le bouddhisme de Nichiren', url: '/decouvrir/', description: 'Parcours d’accueil en sept étapes : découvrir, comprendre, pratiquer, rencontrer.', section: 'decouvrir', text: 'decouvrir debutant parcours accueil gomon ni sept etapes nam-myoho-renge-kyo' },
+    { title: 'Vivre ensemble au Maroc', url: '/vivre-ensemble/', description: 'Accueil, étudiants, Afrique de l’Ouest et du Centre, entraide, rencontres et accompagnement.', section: 'vivre-ensemble', text: 'communaute maroc etudiants immigres cote divoire afrique entraide rencontre accueil' },
+    { title: 'Parcours par besoin', url: '/besoins/', description: 'Quinze parcours guidés selon ce que vous vivez : difficulté, solitude, doute, arrivée au Maroc.', section: 'besoins', text: 'besoin difficulte solitude doute arrivee etudiant immigre gongyo approfondir paix parcours' },
     { title: 'Glossaire', url: '/ressources/glossaire/', description: '50 termes essentiels du bouddhisme de Nichiren.', section: 'ressources', text: 'glossaire lexique termes daimoku gongyo gohonzon karma' },
     { title: 'FAQ', url: '/ressources/faq/', description: 'Questions fréquentes sur la foi, la pratique et le site.', section: 'ressources', text: 'faq questions frequentes' },
     { title: 'Bibliothèque de lecture', url: '/ressources/livres/', description: 'Livres essentiels et ressources officielles, classés par niveau.', section: 'ressources', text: 'livres bibliotheque lecture gosho sutra ikeda' },

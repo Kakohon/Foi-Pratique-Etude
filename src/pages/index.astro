@@ -1,113 +1,120 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import EncouragementDuJour from '../components/EncouragementDuJour.astro';
+import ArticleCard from '../components/ArticleCard.astro';
 import { withBase } from '../lib/utils';
+import { quatreEntrees } from '../lib/sections';
+import { tousLesEncouragements } from '../lib/encouragements';
+import { sortedEntries } from '../lib/paths';
+import parcoursAccueil from '../data/parcours-accueil.json';
+import besoins from '../data/besoins.json';
 import faq from '../data/faq.json';
-import livres from '../data/livres.json';
 
-const aLire = livres.filter((l) => l.niveau === 'débutant').slice(0, 3);
 const faqHome = faq.slice(0, 4);
+const besoinsHome = besoins.filter((b) => ['periode-difficile', 'je-me-sens-seul', 'je-doute', 'etudiant-perdu', 'arrivee-au-maroc', 'apprendre-le-gongyo'].includes(b.id));
+const guides = (await sortedEntries('vivre-ensemble')).slice(0, 3);
+const etapes = parcoursAccueil.map((s) => ({ ...s, enc: tousLesEncouragements.find((e) => e.jour === s.encouragement) }));
 const jsonLd = [{
   '@context': 'https://schema.org', '@type': 'WebSite',
   name: 'Foi, Pratique et Étude',
-  description: 'Ressource francophone d’accompagnement au bouddhisme de Nichiren (SGI).',
+  description: 'Ressource francophone d’accompagnement au bouddhisme de Nichiren (SGI) : découvrir, pratiquer, étudier, vivre ensemble.',
   inLanguage: 'fr',
   url: new URL(withBase('/'), Astro.site ?? 'https://kakohon.github.io').href,
 }];
-const steps = [
-  { href: '/parcours/01-decouvrir/', title: 'Découvrir', text: 'Lire une présentation simple, sans rien décider.' },
-  { href: '/parcours/02-comprendre-nam-myoho-renge-kyo/', title: 'Comprendre Nam-myoho-renge-kyo', text: 'Explorer son sens sans attendre de résultat magique.' },
-  { href: '/parcours/03-apprendre-le-gongyo/', title: 'Apprendre le Gongyo', text: 'Découvrir la structure et les premiers pas.' },
-  { href: '/parcours/04-pratique-quotidienne/', title: 'Établir une pratique', text: 'Choisir une routine douce et durable.' },
-  { href: '/parcours/05-premiere-reunion/', title: 'Participer à une première réunion', text: 'Découvrir une réunion, librement et sans pression.' },
-  { href: '/parcours/06-etude-sutra-du-lotus/', title: 'Commencer l’étude', text: 'Explorer le Sutra du Lotus et les concepts essentiels.' },
-  { href: '/parcours/07-accompagnement-communaute/', title: 'Trouver un accompagnement', text: 'Identifier une personne de confiance et une communauté.' },
-  { href: '/parcours/08-vie-nichiren/', title: 'Approfondir la vie de Nichiren', text: 'Lire la chronologie et les écrits.' },
-  { href: '/parcours/09-responsabilite-contribution/', title: 'Contribuer à son rythme', text: 'Relier sa réflexion à des actions bienveillantes.' },
-];
 ---
-<BaseLayout title="Bouddhisme de Nichiren : guide francophone indépendant pour débuter" description="Une porte d’entrée vers la foi, la pratique et l’étude dans le bouddhisme de Nichiren. Ressource francophone indépendante, sourcée et bienveillante." jsonLd={jsonLd} alternates={[{ lang: 'fr', href: '/' }, { lang: 'en', href: '/en/' }]}>
-  <section class="hero">
+<BaseLayout title="Bouddhisme de Nichiren : découvrir, pratiquer, étudier, vivre ensemble" description="Une ressource francophone chaleureuse et sourcée : découvrir le bouddhisme de Nichiren, pratiquer au quotidien, étudier et trouver une communauté au Maroc." jsonLd={jsonLd} alternates={[{ lang: 'fr', href: '/' }, { lang: 'en', href: '/en/' }]}>
+  <section class="hero hero-warm">
     <div class="container hero-grid">
       <div>
-        <p class="community-eyebrow">FOI · PRATIQUE · ÉTUDE · COMMUNAUTÉ</p>
-        <h1>Un lieu pour apprendre, partager et se retrouver</h1>
-        <p class="lead">Une ressource chaleureuse et sourcée pour découvrir, pratiquer et étudier le bouddhisme de Nichiren tel que pratiqué dans la Soka Gakkai Internationale. Chacun avance à son rythme.</p>
+        <p class="community-eyebrow">FOI · PRATIQUE · ÉTUDE · VIVRE ENSEMBLE</p>
+        <h1>Un lieu pour souffler, comprendre et avancer</h1>
+        <p class="lead">Vous êtes étudiant loin de chez vous, installé au Maroc depuis peu ou depuis longtemps, en quête de sens ou simplement fatigué ? Vous êtes au bon endroit. Ici, on découvre le bouddhisme de Nichiren à son rythme, avec des sources, sans pression et sans promesse magique.</p>
         <div class="hero-actions">
-          <a class="btn btn-primary" href={withBase('/communaute/')}>Bienvenue au Maroc</a>
-          <a class="btn btn-secondary" href={withBase('/activites/')}>Voir les activités</a>
-          <a class="btn btn-primary" href={withBase('/parcours/')}>Commencer le parcours en 9 étapes</a>
-          <a class="btn btn-secondary" href={withBase('/pratique/apprendre-le-gongyo/')}>Apprendre le Gongyo</a>
-          <a class="btn btn-secondary" href={withBase('/encouragements/')}>Encouragement du jour</a>
+          <a class="btn btn-primary" href={withBase('/decouvrir/')}>Je découvre</a>
+          <a class="btn btn-secondary" href={withBase('/besoins/')}>De quoi j’ai besoin aujourd’hui</a>
+          <a class="btn btn-secondary" href={withBase('/encouragements/')}>L’encouragement du jour</a>
         </div>
+        <p class="hero-note">Ressource communautaire indépendante — ni site officiel de la SGI, ni remplacement d’un accompagnement humain.</p>
       </div>
-      <img class="hero-img" src={withBase('/images/hero.jpg')} alt="Illustration apaisée d’un lotus et d’une lumière douce au lever du jour" width="640" height="400" />
+      <img class="hero-img" src={withBase('/images/hero-communaute.jpg')} alt="Illustration chaleureuse : de jeunes adultes d’origines diverses échangent et étudient ensemble dans une cour lumineuse au Maroc" width="640" height="480" />
     </div>
   </section>
 
-  <section class="section section-alt"><div class="container">
-    <div class="section-title"><h2>Ensemble, au Maroc</h2><a class="section-link" href={withBase('/communaute/')}>Découvrir la communauté →</a></div>
-    <div class="card-grid">
-      <a class="card" href={withBase('/etudiants/')}><h3>Vous êtes étudiant ?</h3><p>Des repères pour votre arrivée, vos études et la vie quotidienne.</p><span class="card-link">Espace étudiants →</span></a>
-      <a class="card" href={withBase('/activites/')}><h3>Se rencontrer</h3><p>Découvrez les formats de rencontres envisagés. L’agenda sera privé.</p><span class="card-link">Voir l’agenda →</span></a>
-      <a class="card" href={withBase('/entraide/')}><h3>S’entraider</h3><p>Créer du lien dans le respect, la confidentialité et la liberté de chacun.</p><span class="card-link">Découvrir l’entraide →</span></a>
-      <a class="card" href={withBase('/jeunes/')}><h3>Espace jeunes</h3><p>Étude, culture et projets : imaginer ensemble, sans obligation.</p><span class="card-link">En savoir plus →</span></a>
-    </div></div></section>
-
   <section class="section section-alt">
     <div class="container">
-      <div class="card-grid">
-        <a class="card" href={withBase('/foi/')}>
-          <span class="card-icon" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 48 48" fill="currentColor"><path d="M24 10c2.6 3.4 3.9 6.8 3.9 10.2 0 3.4-1.3 6.2-3.9 8.4-2.6-2.2-3.9-5-3.9-8.4 0-3.4 1.3-6.8 3.9-10.2Z"/></svg></span>
-          <h3>Foi</h3>
-          <p>Comprendre le sens de la foi, le Gohonzon, les dix états de vie, le karma et le message de Nichiren.</p>
-          <span class="card-link">Explorer la foi →</span>
-        </a>
-        <a class="card" href={withBase('/pratique/')}>
-          <span class="card-icon" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v18M5 8c3 2 5 4 7 8 2-4 4-6 7-8"/></svg></span>
-          <h3>Pratique</h3>
-          <p>Pas à pas : Nam-myoho-renge-kyo, Gongyo, routine quotidienne, pratique en période difficile.</p>
-          <span class="card-link">Explorer la pratique →</span>
-        </a>
-        <a class="card" href={withBase('/etude/')}>
-          <span class="card-icon" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 5a2 2 0 0 1 2-2h6v18H6a2 2 0 0 1-2-2V5ZM20 5a2 2 0 0 0-2-2h-6v18h6a2 2 0 0 0 2-2V5Z"/></svg></span>
-          <h3>Étude</h3>
-          <p>Sutra du Lotus, écrits de Nichiren, présidents de la SGI, méthode d’étude et bibliothèque.</p>
-          <span class="card-link">Explorer l’étude →</span>
-        </a>
-        <a class="card" href={withBase('/transmission/')}>
-          <span class="card-icon" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12h16M12 4v16"/><circle cx="12" cy="12" r="8"/></svg></span>
-          <h3>Histoire et transmission</h3>
-          <p>Nikko Shonin, les écoles issues de Nichiren et la séparation de 1991 : des faits datés, sans polémique.</p>
-          <span class="card-link">Lire les repères historiques →</span>
-        </a>
+      <div class="section-title"><h2>Quatre portes, choisissez la vôtre</h2></div>
+      <div class="card-grid entry-grid">
+        {quatreEntrees.map((e) => (
+          <a class="card entry-card" href={withBase(e.href)}>
+            <span class="entry-pitch">{e.pitch}</span>
+            <h3>{e.title}</h3>
+            <p>{e.text}</p>
+            <span class="card-link">Entrer →</span>
+          </a>
+        ))}
       </div>
     </div>
   </section>
 
   <section class="section">
     <div class="container">
-      <div class="section-title"><h2>Par où commencer ? Neuf étapes</h2><a class="section-link" href={withBase('/parcours/')}>Le parcours complet →</a></div>
-      <ol class="steps">
-        {steps.map((s) => (
-          <li>
-            <div>
-              <h3><a href={withBase(s.href)}>{s.title}</a></h3>
-              <p>{s.text}</p>
-            </div>
-          </li>
+      <div class="section-title"><h2>De quoi avez-vous besoin aujourd’hui ?</h2><a class="section-link" href={withBase('/besoins/')}>Les 15 parcours →</a></div>
+      <p class="lead">On ne commence pas toujours par une rubrique. Parfois on commence par ce qui pèse, ou par une envie.</p>
+      <ul class="need-chips">
+        {besoinsHome.map((b) => (
+          <li><a href={withBase(`/besoins/${b.id}/`)}>« {b.question} »</a></li>
         ))}
-      </ol>
-      <p class="notice">Vous préférez un premier pas très simple ? Lisez <a href={withBase('/pratique/premiers-pas/')}>Premiers pas : commencer sa pratique</a> (10 minutes, sans engagement).</p>
+      </ul>
     </div>
   </section>
 
   <section class="section section-alt">
+    <div class="container-narrow">
+      <div class="section-title"><h2>L’encouragement du jour</h2><a class="section-link" href={withBase('/encouragements/')}>365 jours →</a></div>
+      <EncouragementDuJour />
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-title"><h2>Sept étapes pour commencer, sans rien signer</h2><a class="section-link" href={withBase('/decouvrir/')}>Le parcours d’accueil détaillé →</a></div>
+      <ol class="steps steps-home">
+        {etapes.map((s) => (
+          <li>
+            <div>
+              <h3><a href={withBase(s.page.href)}>{s.titre}</a></h3>
+              <p>{s.action}</p>
+              <p class="step-mini">{s.duree}{s.enc ? <> · <a href={withBase(`/encouragements/${s.enc.jour}/`)}>{s.enc.titre}</a></> : null}</p>
+            </div>
+          </li>
+        ))}
+      </ol>
+      <p class="notice">Un premier pas encore plus simple ? <a href={withBase('/pratique/premiers-pas/')}>Premiers pas : trois minutes, sans engagement</a>.</p>
+    </div>
+  </section>
+
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-title"><h2>Ensemble, au Maroc</h2><a class="section-link" href={withBase('/vivre-ensemble/')}>Vivre ensemble →</a></div>
+      <div class="card-grid">
+        {guides.map((a) => (
+          <ArticleCard href={`/vivre-ensemble/${a.id}/`} title={a.data.title} description={a.data.description} level={a.data.level} />
+        ))}
+      </div>
+      <div class="card-grid">
+        <a class="card" href={withBase('/etudiants/')}><span class="badge badge-intermediaire">Étudiants</span><h3>Vous étudiez ici ?</h3><p>Repères d’arrivée, études, budget, solitude : des pistes concrètes.</p><span class="card-link">Espace étudiants →</span></a>
+        <a class="card" href={withBase('/activites/')}><span class="badge badge-intermediaire">Rencontres</span><h3>Se rencontrer</h3><p>Les formats de rencontres expliqués. Aucune date publiée sans confirmation.</p><span class="card-link">Voir l’agenda →</span></a>
+        <a class="card" href={withBase('/entraide/')}><span class="badge badge-intermediaire">Entraide</span><h3>S’entraider</h3><p>Un coup de main réel, avec consentement et confidentialité.</p><span class="card-link">Découvrir l’entraide →</span></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
     <div class="container two-col">
       <div class="callout">
         <p class="callout-title">Nouveau pratiquant ?</p>
-        <p>Commencez petit : trois minutes de récitation, une lecture, une question. Aucune performance n’est attendue. Le parcours du débutant vous guide pas à pas.</p>
-        <a class="btn btn-primary btn-sm" href={withBase('/parcours/01-decouvrir/')}>Commencer le parcours</a>
+        <p>Commencez petit : trois minutes de récitation, une lecture, une question. Aucune performance n’est attendue, et personne ne compte.</p>
+        <a class="btn btn-primary btn-sm" href={withBase('/pratique/checklist/')}>Checklist du nouveau pratiquant</a>
       </div>
       <div class="callout callout-note">
         <p class="callout-title">Responsable ?</p>
@@ -117,54 +124,35 @@ const steps = [
     </div>
   </section>
 
-  <section class="section">
-    <div class="container">
-      <div class="callout"><p class="callout-title">Approfondir : Dix Tels, Ichinen Sanzen, Neuf Consciences</p><p>Des guides progressifs, avec exemples, questions d’étude et repères de prudence sur les traductions et les sources.</p><a class="btn btn-secondary btn-sm" href={withBase('/concepts/')}>Comprendre les concepts essentiels</a></div>
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="container-narrow">
-      <div class="section-title"><h2>Encouragement du jour</h2></div>
-      <EncouragementDuJour />
-    </div>
-  </section>
-
   <section class="section section-alt">
-    <div class="container">
-      <div class="section-title"><h2>À lire cette semaine</h2><a class="section-link" href={withBase('/ressources/livres/')}>Bibliothèque →</a></div>
-      <div class="card-grid">
-        {aLire.map((l) => (
-          <a class="card" href={l.url ?? withBase('/ressources/livres/')} target={l.url ? '_blank' : undefined} rel={l.url ? 'noopener noreferrer' : undefined}>
-            <span class="badge badge-debutant">{l.niveau}</span>
-            <h3>{l.titre}</h3>
-            <p>{l.description}</p>
-            <span class="card-link">{l.url ? 'Lire en ligne →' : 'Voir la bibliothèque →'}</span>
-          </a>
-        ))}
-      </div>
-    </div>
-  </section>
-
-  <section class="section">
     <div class="container-narrow">
       <div class="section-title"><h2>Questions fréquentes</h2><a class="section-link" href={withBase('/ressources/faq/')}>Toutes les questions →</a></div>
       {faqHome.map((f) => (
         <details class="accordion">
           <summary>{f.question}</summary>
-          <div class="accordion-body"><p>{f.reponse}</p>{f.lien && <p><a href={withBase(f.lien)}>En savoir plus →</a></p>}</div>
+          <div class="accordion-body"><p>{f.reponse}</p>{f.lien && <p class="mb-0"><a href={withBase(f.lien)}>En savoir plus →</a></p>}</div>
         </details>
       ))}
     </div>
   </section>
 
-  <section class="section section-alt">
+  <section class="section">
     <div class="container-narrow">
       <div class="callout callout-warning">
         <p class="callout-title">Sources et avertissement éditorial</p>
-        <p>Ce site est une ressource communautaire indépendante, <strong>ni site officiel de la SGI, ni source doctrinale autonome</strong>. Il ne remplace ni l’accompagnement humain, ni l’étude en groupe, ni les publications officielles. Les citations sont sourcées et les traductions de travail sont signalées ; les réflexions éditoriales sont signalées. La pratique ne remplace aucun soin ni accompagnement professionnel.</p>
-        <a href={withBase('/a-propos/avertissement/')}>Lire l’avertissement complet →</a> · <a href={withBase('/a-propos/politique-sources/')}>Politique de sources →</a>
+        <p>Ce site est une ressource communautaire indépendante, <strong>ni site officiel de la SGI, ni source doctrinale autonome</strong>. Il ne remplace ni l’accompagnement humain, ni l’étude en groupe, ni les publications officielles. Les citations sont sourcées, les traductions de travail signalées, les réflexions éditoriales identifiées. La pratique ne remplace aucun soin.</p>
+        <p class="mb-0"><a href={withBase('/a-propos/avertissement/')}>Avertissement complet →</a> · <a href={withBase('/a-propos/politique-sources/')}>Politique de sources →</a></p>
       </div>
     </div>
   </section>
 </BaseLayout>
+<style>
+  .hero-note { font-size: 0.85rem; color: var(--text-muted); margin: 1rem 0 0; }
+  .entry-grid { grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); }
+  .entry-pitch { font-size: 0.8rem; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; color: var(--accent); }
+  .need-chips { display: flex; flex-wrap: wrap; gap: 0.6rem; list-style: none; padding: 0; margin: 1.25rem 0 0; }
+  .need-chips a { display: inline-block; padding: 0.5rem 1rem; border: 1px solid var(--border); border-radius: 999px; background: var(--surface); text-decoration: none; font-weight: 500; box-shadow: var(--shadow); }
+  .need-chips a:hover { border-color: var(--gold); color: var(--accent); }
+  .steps-home p { margin: 0 0 0.3rem; }
+  .step-mini { font-size: 0.85rem !important; color: var(--text-muted); }
+</style>
