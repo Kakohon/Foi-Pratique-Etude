@@ -8,6 +8,7 @@ Ressource francophone communautaire d'accompagnement au **bouddhisme de Nichiren
 - Site **statique** (Astro), contenus en **Markdown**, données en **JSON**.
 - Accessibilité **WCAG 2.2 AA** visée : contrastes, clavier, thème sombre/clair, taille de texte ajustable.
 - Recherche globale, favoris locaux, journal, checklist, plans 7/30/90 jours, quiz.
+- **365 encouragements quotidiens** calendaires : 13 citations sourcées (Nichiren, Ikeda, Toda) + 352 réflexions inspirées de sources bouddhiques nommées (Nichiren, Sutra du Lotus, Makiguchi, Toda, Ikeda, Zhiyi, Xuanzang), jamais présentées comme des citations canoniques. Voir `docs/encouragements-sources.md`.
 - **365 encouragements quotidiens** (12 pages mois + 42 pages thème), parcours d'accueil en 7 étapes, **15 parcours par besoin** (`/besoins/`).
 - Quatre grandes entrées éditoriales : **Découvrir / Pratiquer / Étudier / Vivre ensemble** (`/decouvrir/`, `/pratique/`, `/etude/`, `/vivre-ensemble/`).
 - Aucune donnée personnelle collectée par défaut ; contact via GitHub Issues, newsletter désactivée tant qu'aucun service n'est configuré.

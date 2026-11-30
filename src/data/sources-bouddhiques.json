@@ -1,0 +1,325 @@
+{
+  "note": "Source principale d'inspiration par thème pour les encouragements non-verbatim. Citation exacte uniquement quand le texte est connu et vérifié ; sinon « paraphrase inspirée de ». Aucune référence de page inventée pour les réflexions. Les 12 citations verbatim sont portées par encouragements-base.json ; la 13e (Toda, jour 252) par le générateur.",
+  "auteurs": {
+    "nichiren": {
+      "nom": "Nichiren Daishonin",
+      "note": "Écrits en traduction de travail ; confrontation à l'édition française ACEP encore nécessaire."
+    },
+    "lotus": {
+      "nom": "Sutra du Lotus (Sūtra Saddharma-puṇḍarīka)",
+      "note": "Traduction de travail du site, à confronter aux éditions ACEP."
+    },
+    "zhiyi": {
+      "nom": "Zhiyi",
+      "note": "Maître de l'école Tiantai, lignée intellectuelle directe de Nichiren Daishonin."
+    },
+    "makiguchi": {
+      "nom": "Tsunesaburō Makiguchi",
+      "note": "Premier président de la Soka Gakkai (1930)."
+    },
+    "toda": {
+      "nom": "Josei Toda",
+      "note": "Deuxième président de la Soka Gakkai."
+    },
+    "ikeda": {
+      "nom": "Daisaku Ikeda",
+      "note": "Troisième président de la Soka Gakkai (1960–1991) et président fondateur de la SGI."
+    }
+  },
+  "themes": {
+    "espoir-courage": {
+      "auteur": "Nichiren Daishonin",
+      "ouvrage": "L'hiver se transforme toujours en printemps (Winter Always Turns to Spring)",
+      "reference": "Lettre à la nonne Myōichi, mai 1275, WND vol. 1, p. 535-537",
+      "url": "https://www.nichirenlibrary.org/en/wnd-1/Content/65",
+      "exact": false
+    },
+    "difficultes-epreuves": {
+      "auteur": "Nichiren Daishonin",
+      "ouvrage": "La lettre d'exil de Sado (Letter from Sado)",
+      "reference": "Lettre d'août 1272, WND vol. 1, p. 303-305",
+      "url": "https://www.nichirenlibrary.org/en/wnd-1/toc/",
+      "exact": false
+    },
+    "transformation-interieure": {
+      "auteur": "Daisaku Ikeda",
+      "ouvrage": "La révolution humaine (The Human Revolution)",
+      "reference": "Daisaku Ikeda, The Human Revolution (avant-propos)",
+      "url": "https://exhibits.sgi-usa.org/fncc/ikeda-hall/quotes",
+      "exact": false
+    },
+    "foi-action": {
+      "auteur": "Nichiren Daishonin",
+      "ouvrage": "Traité sur l'établissement de l'enseignement correct pour la pacification du pays (Risshō Ankoku Ron)",
+      "reference": "WND vol. 1, p. 24 et suiv.",
+      "url": "https://www.nichirenlibrary.org/en/wnd-1/Content/9",
+      "exact": false
+    },
+    "sagesse-discernement": {
+      "auteur": "Nichiren Daishonin",
+      "ouvrage": "Lettre à Gijo-bo (Letter to Gijo-bo)",
+      "reference": "WND vol. 1, p. 390",
+      "url": "https://www.nichirenlibrary.org/en/wnd-1/Content/41",
+      "exact": false
+    },
+    "compassion-bienveillance": {
+      "auteur": "Sutra du Lotus",
+      "ouvrage": "Sutra du Lotus, chapitre 5 (Pastimes parables / Parabole des plantes)",
+      "reference": "Parabole des plantes : même pluie pour des plantes différentes",
+      "url": "https://www.nichirenlibrary.org/en/wnd-1/toc/",
+      "exact": false
+    },
+    "responsabilite": {
+      "auteur": "Tsunesaburō Makiguchi",
+      "ouvrage": "La création de valeur (Sōzōteki shōgyō / Creation of Value), Kachiron, 1916",
+      "reference": "Makiguchi Tsunesaburō, Kachiron (essais sur la création de valeur)",
+      "url": "https://exhibits.sgi-usa.org/fncc/ikeda-hall/quotes",
+      "exact": false
+    },
+    "paix-interieure": {
+      "auteur": "Sutra du Lotus",
+      "ouvrage": "Sutra du Lotus, chapitre 16 (Durée de vie du Tathāgata)",
+      "reference": "Paraphrase inspirée des idées du chapitre 16 — pas une citation textuelle",
+      "url": "https://www.nichirenlibrary.org/en/wnd-1/toc/",
+      "exact": false
+    },
+    "relations-humaines": {
+      "auteur": "Tsunesaburō Makiguchi",
+      "ouvrage": "Une géographie de la vie humaine (A Geography of Human Life)",
+      "reference": "Makiguchi Tsunesaburō, œuvre pédagogique",
+      "url": "https://exhibits.sgi-usa.org/fncc/ikeda-hall/quotes",
+      "exact": false
+    },
+    "famille": {
+      "auteur": "Nichiren Daishonin",
+      "ouvrage": "L'hiver se transforme toujours en printemps (Winter Always Turns to Spring)",
+      "reference": "Lettre à la nonne Myōichi : courage maternel et foi",
+      "url": "https://www.nichirenlibrary.org/en/wnd-1/Content/65",
+      "exact": false
+    },
+    "etudes-reussite": {
+      "auteur": "Tsunesaburō Makiguchi",
+      "ouvrage": "La création de valeur (Kachiron, 1916)",
+      "reference": "Makiguchi Tsunesaburō, Kachiron",
+      "url": "https://exhibits.sgi-usa.org/fncc/ikeda-hall/quotes",
+      "exact": false
+    },
+    "travail-vocation": {
+      "auteur": "Tsunesaburō Makiguchi",
+      "ouvrage": "Une géographie de la vie humaine (A Geography of Human Life)",
+      "reference": "Makiguchi Tsunesaburō, œuvre pédagogique",
+      "url": "https://exhibits.sgi-usa.org/fncc/ikeda-hall/quotes",
+      "exact": false
+    },
+    "sante-bien-etre": {
+      "auteur": "Nichiren Daishonin",
+      "ouvrage": "Le don du riz (The Gift of Rice)",
+      "reference": "WND vol. 1, p. 1125",
+      "url": "https://www.nichirenlibrary.org/en/wnd-1/Content/170",
+      "exact": false
+    },
+    "solitude-lien-social": {
+      "auteur": "Nichiren Daishonin",
+      "ouvrage": "L'hiver se transforme toujours en printemps (Winter Always Turns to Spring)",
+      "reference": "WND vol. 1, p. 535-537",
+      "url": "https://www.nichirenlibrary.org/en/wnd-1/Content/65",
+      "exact": false
+    },
+    "doute-questionnement": {
+      "auteur": "Sutra du Lotus",
+      "ouvrage": "Sutra du Lotus, chapitre 2 (Moyens)",
+      "reference": "Chapitre 2 : la loi est difficile à comprendre",
+      "url": "https://www.nichirenlibrary.org/en/wnd-1/toc/",
+      "exact": false
+    },
+    "gratitude": {
+      "auteur": "Nichiren Daishonin",
+      "ouvrage": "Les trois sortes de trésors (The Three Kinds of Treasure)",
+      "reference": "WND vol. 1, p. 851",
+      "url": "https://www.nichirenlibrary.org/en/wnd-1/Content/106",
+      "exact": false
+    },
+    "joie": {
+      "auteur": "Sutra du Lotus",
+      "ouvrage": "Sutra du Lotus, chapitre 28 (Vie ordinaire des Bodhisattvas)",
+      "reference": "Chapitre 28 : joie des Bodhisattvas",
+      "url": "https://www.nichirenlibrary.org/en/wnd-1/toc/",
+      "exact": false
+    },
+    "perseverance": {
+      "auteur": "Nichiren Daishonin",
+      "ouvrage": "Réponse à Kyo'o (Reply to Kyo'o)",
+      "reference": "WND vol. 1, p. 412",
+      "url": "https://www.nichirenlibrary.org/en/wnd-1/Content/44",
+      "exact": false
+    },
+    "dignite-de-la-vie": {
+      "auteur": "Nichiren Daishonin",
+      "ouvrage": "Le don du riz (The Gift of Rice)",
+      "reference": "WND vol. 1, p. 1125",
+      "url": "https://www.nichirenlibrary.org/en/wnd-1/Content/170",
+      "exact": false
+    },
+    "respect-soi-autres": {
+      "auteur": "Tsunesaburō Makiguchi",
+      "ouvrage": "La création de valeur (Kachiron, 1916)",
+      "reference": "Makiguchi Tsunesaburō, Kachiron",
+      "url": "https://www.daisakuikeda.org/",
+      "exact": false
+    },
+    "dialogue": {
+      "auteur": "Daisaku Ikeda",
+      "ouvrage": "Propositions de paix annuelles (1983-), site sgi.org",
+      "reference": "Daisaku Ikeda, propositions de paix annuelles",
+      "url": "https://www.sgi.org/about-us/president-ikeda/ikeda-proposals/",
+      "exact": false
+    },
+    "paix": {
+      "auteur": "Daisaku Ikeda",
+      "ouvrage": "Propositions de paix annuelles (1983-), site sgi.org",
+      "reference": "Daisaku Ikeda, propositions de paix annuelles",
+      "url": "https://www.sgi.org/about-us/president-ikeda/ikeda-proposals/",
+      "exact": false
+    },
+    "contribution-societe": {
+      "auteur": "Tsunesaburō Makiguchi",
+      "ouvrage": "La création de valeur (Kachiron, 1916)",
+      "reference": "Makiguchi Tsunesaburō, Kachiron",
+      "url": "https://exhibits.sgi-usa.org/fncc/ikeda-hall/quotes",
+      "exact": false
+    },
+    "kosen-rufu": {
+      "auteur": "Nichiren Daishonin",
+      "ouvrage": "Traité sur l'établissement de l'enseignement correct pour la pacification du pays (Risshō Ankoku Ron)",
+      "reference": "WND vol. 1, p. 24 et suiv.",
+      "url": "https://www.nichirenlibrary.org/en/wnd-1/Content/9",
+      "exact": false
+    },
+    "nam-myoho-renge-kyo": {
+      "auteur": "Nichiren Daishonin",
+      "ouvrage": "Le Daimoku du Sutra du Lotus (The Daimoku of the Lotus Sutra)",
+      "reference": "WND vol. 1, p. 146",
+      "url": "https://www.nichirenlibrary.org/en/wnd-1/Content/22",
+      "exact": false
+    },
+    "gongyo": {
+      "auteur": "Sutra du Lotus",
+      "ouvrage": "Sutra du Lotus, chapitre 2 (Moyens) et chapitre 16 (Durée de vie du Tathāgata) — textes de la pratique du Gongyo",
+      "reference": "Paraphrase inspirée — pas une citation textuelle",
+      "url": "https://www.nichirenlibrary.org/en/wnd-1/toc/",
+      "exact": false
+    },
+    "etude": {
+      "auteur": "Tsunesaburō Makiguchi",
+      "ouvrage": "La création de valeur (Kachiron, 1916)",
+      "reference": "Makiguchi Tsunesaburō, Kachiron",
+      "url": "https://exhibits.sgi-usa.org/fncc/ikeda-hall/quotes",
+      "exact": false
+    },
+    "bouddheite": {
+      "auteur": "Nichiren Daishonin",
+      "ouvrage": "L'atteinte de la bouddhéité en cette existence (On Attaining Buddhahood in This Lifetime)",
+      "reference": "WND vol. 1, p. 3",
+      "url": "https://www.nichirenlibrary.org/en/wnd-1/Content/1",
+      "exact": false
+    },
+    "karma-causalite": {
+      "auteur": "Nichiren Daishonin",
+      "ouvrage": "L'ouverture des yeux (The Opening of the Eyes)",
+      "reference": "WND vol. 1, p. 280 et p. 541",
+      "url": "https://www.nichirenlibrary.org/en/wnd-1/Content/30",
+      "exact": false
+    },
+    "ichinen-sanzen": {
+      "auteur": "Zhiyi",
+      "ouvrage": "Mohe zhiguan (摩訶止観), Grand Cessation et Contemplation, école Tiantai",
+      "reference": "Zhiyi, Mohe zhiguan — source Tiantai de la doctrine des trois mille mondes en un instant",
+      "url": "https://www.nichirenlibrary.org/en/wp/Tiantai/",
+      "exact": false
+    },
+    "dix-mondes": {
+      "auteur": "Zhiyi",
+      "ouvrage": "Mohe zhiguan (摩訶止観), Grand Cessation et Contemplation, école Tiantai",
+      "reference": "Zhiyi, Mohe zhiguan",
+      "url": "https://www.nichirenlibrary.org/en/wp/Tiantai/",
+      "exact": false
+    },
+    "neuf-consciences": {
+      "auteur": "Xuanzang (école Yogacara)",
+      "ouvrage": "Cheng wei shi lun (成唯識論), Traité sur la formation des impressions de conscience",
+      "reference": "Xuanzang, Cheng wei shi lun — doctrine Yogacara des neuf consciences, connue de Nichiren",
+      "url": "https://www.nichirenlibrary.org/en/wp/Xuanzang/",
+      "exact": false
+    },
+    "vie-nichiren": {
+      "auteur": "Nichiren Daishonin",
+      "ouvrage": "The Writings of Nichiren Daishonin, vol. 1 (chronologie et lettres)",
+      "reference": "WND vol. 1 — notices chronologiques",
+      "url": "https://www.nichirenlibrary.org/en/wnd-1/toc/",
+      "exact": false
+    },
+    "vie-presidents": {
+      "auteur": "Daisaku Ikeda",
+      "ouvrage": "La révolution humaine (The Human Revolution), biographie de Josei Toda",
+      "reference": "Daisaku Ikeda, The Human Revolution",
+      "url": "https://exhibits.sgi-usa.org/fncc/ikeda-hall/quotes",
+      "exact": false
+    },
+    "soka-gakkai-sgi": {
+      "auteur": "Daisaku Ikeda",
+      "ouvrage": "La révolution humaine (The Human Revolution) et Soka Gakkai International",
+      "reference": "Daisaku Ikeda, The Human Revolution",
+      "url": "https://www.sgi.org",
+      "exact": false
+    },
+    "jeunesse": {
+      "auteur": "Daisaku Ikeda",
+      "ouvrage": "Un nouvel humanisme (A New Humanism : The University Addresses of Daisaku Ikeda)",
+      "reference": "Daisaku Ikeda, A New Humanism",
+      "url": "https://exhibits.sgi-usa.org/fncc/ikeda-hall/quotes",
+      "exact": false
+    },
+    "etudiants": {
+      "auteur": "Daisaku Ikeda",
+      "ouvrage": "Un nouvel humanisme (A New Humanism) et adresses universitaires de Daisaku Ikeda",
+      "reference": "Daisaku Ikeda, A New Humanism",
+      "url": "https://exhibits.sgi-usa.org/fncc/ikeda-hall/quotes",
+      "exact": false
+    },
+    "immigres": {
+      "auteur": "Tsunesaburō Makiguchi",
+      "ouvrage": "Une géographie de la vie humaine (A Geography of Human Life)",
+      "reference": "Makiguchi Tsunesaburō, œuvre pédagogique",
+      "url": "https://exhibits.sgi-usa.org/fncc/ikeda-hall/quotes",
+      "exact": false
+    },
+    "afrique-ouest-centre": {
+      "auteur": "Josei Toda",
+      "ouvrage": "Déclaration pour l'abolition des armes nucléaires, 8 septembre 1957",
+      "reference": "Toda, discours du 8 septembre 1957 au stade de Yokohama ; rapporté dans les publications SGI",
+      "url": "https://exhibits.sgi-usa.org/fncc/ikeda-hall/quotes",
+      "exact": false
+    },
+    "maroc": {
+      "auteur": "Tsunesaburō Makiguchi",
+      "ouvrage": "Une géographie de la vie humaine (A Geography of Human Life)",
+      "reference": "Makiguchi Tsunesaburō, œuvre pédagogique",
+      "url": "https://exhibits.sgi-usa.org/fncc/ikeda-hall/quotes",
+      "exact": false
+    },
+    "diversite-culturelle": {
+      "auteur": "Daisaku Ikeda",
+      "ouvrage": "Un nouvel humanisme (A New Humanism)",
+      "reference": "Daisaku Ikeda, A New Humanism",
+      "url": "https://exhibits.sgi-usa.org/fncc/ikeda-hall/quotes",
+      "exact": false
+    },
+    "paix-mondiale": {
+      "auteur": "Josei Toda",
+      "ouvrage": "Déclaration pour l'abolition des armes nucléaires, stade de Yokohama, 8 septembre 1957",
+      "reference": "Toda, discours du 8 septembre 1957 ; voir aussi Ikeda, propositions de paix annuelles, sgi.org — pas une citation textuelle",
+      "url": "https://sgi.org/initiatives/nuclear-abolition/",
+      "exact": false
+    }
+  }
+}
