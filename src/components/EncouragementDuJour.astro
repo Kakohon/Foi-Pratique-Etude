@@ -1,5 +1,5 @@
 ---
-import { encouragementDuJour, labelTheme, typeLabel } from '../lib/encouragements';
+import { encouragementDuJour, labelTheme, typeLabel, sourceLine, quoteText } from '../lib/encouragements';
 import { withBase } from '../lib/utils';
 
 interface Props { compact?: boolean }
@@ -16,10 +16,8 @@ const dataUrl = withBase('/encouragements.json');
     <a data-enc-theme-link href={withBase(`/encouragements/theme/${e.theme}/`)}><span data-enc-theme>{labelTheme(e.theme)}</span></a>
   </p>
   <h3 class="encouragement-titre" id="enc-titre" data-enc-titre>{e.titre}</h3>
-  <p class="encouragement-quote" data-enc-quote>« {e.citation} »</p>
-  <p class="encouragement-source" data-enc-source>
-    {e.auteur}{e.source ? ` — ${e.source.ouvrage}, ${e.source.reference}` : ''}
-  </p>
+  <p class="encouragement-quote" data-enc-quote>{quoteText(e.type, e.citation)}</p>
+  <p class="encouragement-source" data-enc-source>{sourceLine(e.origineAuteur ?? e.auteur, e.source.ouvrage, e.source.reference, e.source.exact)}</p>
   {!compact && e.note && <p class="notice" data-enc-note>{e.note}</p>}
   <p data-enc-explication>{e.explication}</p>
   <div class="callout callout-note" style="margin:1rem 0;">
@@ -49,11 +47,14 @@ const dataUrl = withBase('/encouragements.json');
     const jour = jourCalendaire(new Date());
     const set = (sel, txt) => { const el = root.querySelector(sel); if (el && typeof txt === 'string') el.textContent = txt; };
     const appliquer = (e) => {
-      set('[data-enc-type]', e.type === 'citation' ? 'Citation sourcée' : 'Réflexion éditoriale');
+      set('[data-enc-type]', e.type === 'citation' ? 'Citation sourcée' : 'Inspirée d’une source bouddhique');
       set('[data-enc-theme]', e.themeLabel);
       set('[data-enc-titre]', e.titre);
-      set('[data-enc-quote]', `« ${e.citation} »`);
-      set('[data-enc-source]', e.auteur + (e.source ? ` — ${e.source.ouvrage}, ${e.source.reference}` : ''));
+      set('[data-enc-quote]', e.type === 'citation' ? `« ${e.citation} »` : e.citation);
+      const ligneSource = e.source?.exact === false
+        ? `Inspirée de ${e.origineAuteur ?? e.auteur} — ${e.source.ouvrage}. Paraphrase éditoriale, pas une citation textuelle. ${e.source.reference}`
+        : `${e.origineAuteur ?? e.auteur} — ${e.source.ouvrage}. ${e.source.reference}`;
+      set('[data-enc-source]', ligneSource);
       set('[data-enc-note]', e.note);
       set('[data-enc-explication]', e.explication);
       set('[data-enc-question]', e.question);

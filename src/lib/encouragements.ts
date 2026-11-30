@@ -58,5 +58,18 @@ export function voisinsDuTheme(e: Encouragement, n = 3): Encouragement[] {
 }
 
 export function typeLabel(type: string): string {
-  return type === 'citation' ? 'Citation sourcée' : 'Réflexion éditoriale';
+  return type === 'citation' ? 'Citation sourcée' : 'Inspirée d’une source bouddhique';
+}
+
+/** Libellé de la ligne de source, selon que le passage est verbatim ou inspiré. */
+export function sourceLine(author: string, ouvrage: string, reference: string, exact?: boolean): string {
+  if (exact === false) {
+    return `Inspirée de ${author} — ${ouvrage}. Paraphrase éditoriale, pas une citation textuelle. ${reference}`;
+  }
+  return `${author} — ${ouvrage}. ${reference}`;
+}
+
+/** Texte à afficher en gros : guillemets seulement pour une citation verbatim. */
+export function quoteText(type: string, text: string): string {
+  return type === 'citation' ? `« ${text} »` : text;
 }

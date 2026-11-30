@@ -12,8 +12,9 @@ const themes = new Set(enc.map((e) => e.theme));
 if (themes.size !== 42) errors.push(`encouragements: 42 thèmes attendus, trouvé ${themes.size}`);
 enc.forEach((e) => {
   if (!e.citation || !e.explication || !e.question || !e.action || !e.lien?.href) errors.push(`encouragement ${e.id}: champ manquant`);
-  if (e.type === 'citation' && (!e.source?.ouvrage || !e.source?.reference)) errors.push(`encouragement ${e.id}: citation sans source précise`);
-  if (e.type === 'reflexion' && e.source) errors.push(`encouragement ${e.id}: réflexion ne doit pas avoir de source canonique`);
+  if (!e.source?.ouvrage || !e.source?.reference) errors.push(`encouragement ${e.id}: aucune source ; toute entrée doit porter une source bouddhique`);
+  if (e.type === 'citation' && e.source?.exact === false) errors.push(`encouragement ${e.id}: citation marquée paraphrase`);
+  if (e.type === 'reflexion' && !/inspirée|inspir/i.test(e.note ?? '')) errors.push(`encouragement ${e.id}: réflexion sans note d'inspiration`);
 });
 const gloss = read('glossaire.json');
 if (gloss.length !== 50) errors.push(`glossaire: attendu 50, trouvé ${gloss.length}`);

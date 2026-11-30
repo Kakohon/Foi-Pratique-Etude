@@ -2,6 +2,12 @@
 //   1. src/data/encouragements-base.json  → jours 1 à 30 (12 citations sourcées + 18 réflexions)
 //   2. src/data/encouragements-parts/*.psv → jours 31 à 365 (réflexions éditoriales originales)
 //
+// Toutes les entrées (base et jours 31 à 365) portent une source bouddhique :
+// citation verbatim si vérifiée, sinon réflexion inspirée d'un écrit précis
+// (Nichiren Daishonin, Sutra du Lotus, Makiguchi, Toda, Ikeda, Zhiyi, Xuanzang).
+// La mention « paraphrase inspirée, pas une citation textuelle » interdit de
+// présenter ces textes comme des citations canoniques.
+//
 // Format d'une ligne du fichier .psv (séparateur « | », 6 ou 7 champs) :
 //   jour|theme|titre|reflexion|explication|question|action[|lienHref]
 //
@@ -14,7 +20,13 @@
 import fs from 'fs';
 
 const AUTEUR = 'Rédaction Foi, Pratique et Étude';
-const NOTE = 'Réflexion éditoriale originale de la rédaction : ne constitue pas une citation canonique.';
+
+const sourcesBouddhiques = JSON.parse(fs.readFileSync('src/data/sources-bouddhiques.json', 'utf8'));
+const sourceParTheme = sourcesBouddhiques.themes;
+for (const slug of Object.keys(sourceParTheme)) {
+  const s = sourceParTheme[slug];
+  if (!s.auteur || !s.ouvrage || !s.reference) throw new Error(`source bouddhique incomplète pour le thème ${slug}`);
+}
 
 // Ordre de rotation des 42 thèmes : alterne vie quotidienne, pratique, étude, communauté.
 export const ROTATION = [
@@ -53,6 +65,27 @@ const themeMap = new Map(themes.map((t) => [t.slug, t]));
 if (themes.length !== 42) throw new Error(`42 thèmes attendus, trouvé ${themes.length}`);
 for (const slug of ROTATION) if (!themeMap.has(slug)) throw new Error(`thème inconnu dans la rotation : ${slug}`);
 
+const sourcesParEntree = new Map();
+function applySource(e) {
+  if (e.type === 'citation') {
+    if (!e.source?.ouvrage || !e.source?.reference) throw new Error(`jour ${e.jour} : citation sans source`);
+    return e;
+  }
+  const s = sourceParTheme[e.theme];
+  if (!s) throw new Error(`jour ${e.jour} (${e.theme}) : aucune source bouddhique définie`);
+  return {
+    ...e,
+    auteur: e.auteur ?? AUTEUR,
+    source: {
+      ouvrage: s.ouvrage,
+      reference: s.reference,
+      url: s.url,
+      exact: false,
+    },
+    note: `Réflexion éditoriale inspirée de ${s.auteur} — ${s.ouvrage}. Paraphrase inspirée, pas une citation textuelle.`,
+    origineAuteur: s.auteur,
+  };
+}
 const base = JSON.parse(fs.readFileSync('src/data/encouragements-base.json', 'utf8'));
 const dossier = 'src/data/encouragements-parts';
 const psv = fs.readdirSync(dossier).filter((f) => f.endsWith('.psv')).sort()
@@ -64,7 +97,8 @@ const entries = [];
 for (const e of base) {
   if (!e.titre || !e.theme) errors.push(`base ${e.id} : titre ou thème manquant`);
   if (!themeMap.has(e.theme)) errors.push(`base ${e.id} : thème inconnu ${e.theme}`);
-  entries.push({ ...e, ...dateDuJour(e.jour) });
+  const entriesSource = applySource(e);
+  entries.push({ ...entriesSource, ...dateDuJour(e.jour) });
 }
 
 const lignes = psv.split('\n').map((l) => l.trim()).filter((l) => l && !l.startsWith('#'));
@@ -78,11 +112,35 @@ for (const ligne of lignes) {
   if (theme !== attendu) { errors.push(`jour ${jour} : thème « ${theme} » alors que le calendrier attend « ${attendu} »`); continue; }
   const t = themeMap.get(theme);
   const lien = lienHref ? { href: lienHref, label: t.lien.label } : t.lien;
-  entries.push({
+  const baseEntry = {
     id: jour, jour, titre, theme, type: 'reflexion',
-    citation: reflexion, auteur: AUTEUR, source: null, note: NOTE,
+    citation: reflexion, auteur: AUTEUR, source: null, note: 'Réflexion éditoriale inspirée de la tradition bouddhique — la génération la remplace par la source précise.',
     explication, question, action, lien, ...dateDuJour(jour),
-  });
+  };
+  entries.push(applySource(baseEntry));
+}
+
+// Passage 252 « Refuser la déshumanisation » en citation exacte (Toda, 1957).
+// Citation vérifiée auprès de SGI-USA (Ikeda Hall — Quotes) : traduction de travail du site,
+// confrontation ACEP à faire avant publication publique. Texte choisi court, non repris de mémoire.
+{
+  const i = entries.findIndex((e) => e.jour === 252);
+  if (i === -1) throw new Error("jour 252 absent — impossible d appliquer la citation Toda");
+  const avant = entries[i];
+  entries[i] = {
+    ...avant,
+    type: 'citation',
+    citation: "Les citoyens du monde ont un droit inviolable à la vie.",
+    auteur: "Josei Toda",
+    source: {
+      ouvrage: "Déclaration pour l'abolition des armes nucléaires, stade de Yokohama, 8 septembre 1957",
+      reference: "Josei Toda, déclaration du 8 septembre 1957 ; passage rapporté par SGI-USA, Ikeda Hall — Quotes (exhibits.sgi-usa.org). Traduction de travail.",
+      url: "https://exhibits.sgi-usa.org/fncc/ikeda-hall/quotes",
+      exact: true,
+    },
+    note: "Traduction de travail du site d'après la version anglaise rapportée par SGI-USA. Confrontation à la source française officielle (ACEP / publications SGI) nécessaire avant publication.",
+    origineAuteur: "Josei Toda",
+  };
 }
 
 entries.sort((a, b) => a.jour - b.jour);
@@ -103,8 +161,12 @@ for (let j = 1; j <= 365; j++) {
   if (!/[?？]$/.test(e.question)) errors.push(`jour ${j} : la question ne se termine pas par un point d'interrogation`);
   if (e.action.length < 15) errors.push(`jour ${j} : action trop vague`);
   if (!e.lien?.href?.startsWith('/') || !e.lien.href.endsWith('/')) errors.push(`jour ${j} : lien interne invalide ${e.lien?.href}`);
-  if (e.type === 'citation' && (!e.source?.ouvrage || !e.source?.reference)) errors.push(`jour ${j} : citation sans source précise`);
-  if (e.type === 'reflexion' && e.source) errors.push(`jour ${j} : une réflexion ne doit pas porter de source canonique`);
+  if (!e.source?.ouvrage || !e.source?.reference) errors.push(`jour ${j} : aucune source ; toute entrée doit porter une source bouddhique`);
+  else {
+    if (/ACEP attribué|page inventée/i.test(e.source.reference ?? '')) errors.push(`jour ${j} : référence suspecte`);
+  }
+  if (e.type === 'citation' && e.source?.exact === false) errors.push(`jour ${j} : citation marquée paraphrase`);
+  if (e.type === 'reflexion' && !/inspirée|inspir/i.test(e.note ?? '')) errors.push(`jour ${j} : réflexion sans note d'inspiration`);
   for (const interdit of ['à vérifier', 'à compléter', 'à valider', 'TODO', 'Lorem']) {
     if (JSON.stringify(e).includes(interdit)) errors.push(`jour ${j} : mention interdite « ${interdit} »`);
   }
@@ -126,5 +188,5 @@ if (errors.length) {
 
 fs.writeFileSync('src/data/encouragements.json', JSON.stringify(entries, null, 2) + '\n');
 const citations = entries.filter((e) => e.type === 'citation').length;
-console.log(`✅ 365 encouragements générés : ${citations} citations sourcées, ${365 - citations} réflexions éditoriales, 42 thèmes.`);
+console.log(`✅ 365 encouragements générés : ${citations} citations sourcées, ${365 - citations} réflexions inspirées de sources bouddhiques (non verbatim), 42 thèmes.`);
 console.log('Répartition : ' + themes.map((t) => `${t.slug}=${comptes[t.slug]}`).join(', '));

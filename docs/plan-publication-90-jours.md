@@ -3,7 +3,7 @@
 ## Phase 1 — Fondations (jours 1-30)
 - **J1-7** : finaliser le socle technique (build, accessibilité, SEO), relire la charte et la checklist. Compléter les mentions légales (éditeur, hébergeur).
 - **J8-14** : relecture doctrinale des 10 articles fondateurs par des personnes compétentes. Vérifier chaque citation dans les éditions officielles.
-- **J15-21** : relecture des 365 encouragements (12 citations sourcées à confronter à l’édition française ACEP de SGI ; 353 réflexions éditoriales signalées comme telles), des 3 fiches présidents et de la chronologie de Nichiren.
+- **J15-21** : relecture des 365 encouragements (13 citations sourcées à confronter à l’édition française ACEP de SGI ; 352 réflexions inspirées de sources bouddhiques, signalées comme paraphrases), des 3 fiches présidents et de la chronologie de Nichiren.
 - **J22-30** : tests utilisateurs (nouveau pratiquant + responsable), corrections, mise en ligne d'une **version bêta** sur Netlify/Vercel. Recueillir les retours.
 
 ## Phase 2 — Consolidation (jours 31-60)

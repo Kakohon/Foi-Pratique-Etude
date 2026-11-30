@@ -3,7 +3,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import FavoriteButton from '../../components/FavoriteButton.astro';
 import PrintButton from '../../components/PrintButton.astro';
-import { tousLesEncouragements, labelTheme, typeLabel, voisinsDuTheme, moisLabels } from '../../lib/encouragements';
+import { tousLesEncouragements, labelTheme, typeLabel, sourceLine, quoteText, voisinsDuTheme, moisLabels } from '../../lib/encouragements';
 import { withBase } from '../../lib/utils';
 
 export function getStaticPaths() {
@@ -45,9 +45,9 @@ const jsonLd = [{
         </div>
       </header>
       <div class="encouragement-card">
-        <p class="encouragement-quote">« {e.citation} »</p>
+        <p class="encouragement-quote">{quoteText(e.type, e.citation)}</p>
         <p class="encouragement-source">
-          {e.auteur}{e.source ? ` — ${e.source.ouvrage}, ${e.source.reference}` : ''}
+          {sourceLine(e.origineAuteur ?? e.auteur, e.source.ouvrage, e.source.reference, e.source.exact)}
           {e.source?.url && <> · <a href={e.source.url} target="_blank" rel="noopener noreferrer">Source de référence</a></>}
         </p>
         {e.note && <p class="notice">{e.note}</p>}

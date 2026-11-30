@@ -1,5 +1,5 @@
 ---
-import { labelTheme, typeLabel, type Encouragement } from '../lib/encouragements';
+import { labelTheme, typeLabel, sourceLine, quoteText, type Encouragement } from '../lib/encouragements';
 import { withBase } from '../lib/utils';
 interface Props { items: Encouragement[]; afficherTheme?: boolean }
 const { items, afficherTheme = true } = Astro.props;
@@ -18,8 +18,8 @@ const { items, afficherTheme = true } = Astro.props;
         </span>
       </summary>
       <div class="accordion-body">
-        <p class="encouragement-quote">« {e.citation} »</p>
-        <p class="encouragement-source">{e.auteur}{e.source ? ` — ${e.source.ouvrage}, ${e.source.reference}` : ''}</p>
+        <p class="encouragement-quote">{quoteText(e.type, e.citation)}</p>
+        <p class="encouragement-source">{sourceLine(e.origineAuteur ?? e.auteur, e.source.ouvrage, e.source.reference, e.source.exact)}</p>
         <p>{e.explication}</p>
         <p><strong>À méditer :</strong> {e.question}</p>
         <p><strong>Action :</strong> {e.action}</p>

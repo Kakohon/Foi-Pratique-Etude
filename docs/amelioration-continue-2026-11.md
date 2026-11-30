@@ -99,9 +99,10 @@ Quatre grandes entrées, une seule promesse d’accueil. Tout le reste devient r
 ## 3. Plan des 365 encouragements quotidiens
 
 ### Structure et méthode
-- **Contrat de données** (`scripts/build-encouragements.mjs`) : chaque jour 31–365 suit `ROTATION[(jour-1) % 42]` ; ordre fixe et reproductible ; **jours 1–30 = base éditoriale d’origine** (12 citations sourcées, 18 réflexions signalées).
+- **Contrat de données** (`scripts/build-encouragements.mjs`) : chaque jour 31–365 suit `ROTATION[(jour-1) % 42]` ; ordre fixe et reproductible ; **jours 1–30 = base éditoriale d’origine** (13 citations sourcées, 17 réflexions inspirées + 1 citation Toda (jour 252)).
 - Chaque entrée : titre (≤ 60 car.), texte (citation sourcée ou réflexion), explication (60–520 car.), question de réflexion (fin `?`), action concrète (≥ 15 car.), lien interne `href` commençant et finissant par `/`.
-- **Aucun inventé** : 12 citations seulement, toutes déjà sourcées (référence France/ACEP à confronter avant publication, voir checklist) ; les 353 autres sont des **réflexions éditoriales clairement signalées** (`source: null`, `note` explicite).
+- **Aucun inventé** : 13 citations verbatim, toutes sourcées (référence Franc
+/ACEP à confronter avant publication) ; les 352 autres sont des **réflexions éditoriales inspirées de sources bouddhiques nommées**, signalées comme paraphrases non canoniques (voir `docs/encouragements-sources.md`). Toute entrée porte une source : le générateur bloque la publication sinon.
 - **Calendrier réel** : le jour affiché = jour de l’année (jourCalendaire, 29 février → encouragement de la veille, 1er mars réaligne) ; `dateDuJour` dans le générateur ajoute `mois / moisLabel / dateLabel`.
 - **Navigation** : `/encouragements/` (hub + composant client synchronisé au fuseau du visiteur), `/encouragements/mois/1..12/`, `/encouragements/theme/[slug]/` (42 thèmes répartis en 4 groupes : Vie quotidienne 17, Foi et pratique 4, Étude 10, Vivre ensemble 11), `/encouragements/[jour]/` (JSON-LD Article, partage, impressions).
 
@@ -347,7 +348,7 @@ Les parcours pointent systématiquement vers les encouragements par thème (`/en
 ## 13. Plan d’action sur 90 jours (livrable 14)
 
 **Phase A (jours 1–15) — stabilisation et validation éditoriale**
-- J1–3 : relecture humaine des 365 encouragements — confronter les 12 citations à l’édition française officielle (ACEP) ou les raccourcir ; signaler chaque traduction de travail.
+- J1–3 : relecture humaine des 365 encouragements — confronter les 13 citations verbatim à l’édition française officielle (ACEP) ou les reformuler ; signaler chaque traduction de travail.
 - J3–5 : relecture de la charte, des mentions légales et de l’avertissement par une personne qualifiée (responsabilité éditoriale, juridique).
 - J5–7 : contrôle WCAG 2.2 AA complet (contrastes, clavier, focus, lecteurs d’écran) sur 10 pages critiques + corrections.
 - J7–10 : `npm run preflight` → `npm test` → `npm run check:output` sur environnement CI ; activer Dependabot + revue Lighthouse/pa11y.
@@ -369,7 +370,7 @@ Les parcours pointent systématiquement vers les encouragements par thème (`/en
 - J80–85 : publication, annonce communautaire soft (WhatsApp/telegram privé, jamais public), suivi données (trafic GitHub Insights / Plausible sans cookie si configuré).
 - J85–90 : rétrospective 30 j — erreurs, temps, étapes oubliées ; planifier cycle 2 (audio encouragement, FAQ responsable, PDF dialogue difficile).
 
-Métrique de succès (à 90 j) : 80 % des visiteurs cibles trouvent un parcours pertinent en moins de 2 clics ; 100 % des 12 citations vérifiées ACEP ; 100 % des nouvelles pages (decouvrir, vivre-ensemble, besoins, encouragements) surtout ≥ axe WCAG AA ; zéro donnée personnelle publiée.
+Métrique de succès (à 90 j) : 80 % des visiteurs cibles trouvent un parcours pertinent en moins de 2 clics ; 100 % des 13 citations vérifiées ACEP ; 100 % des nouvelles pages (decouvrir, vivre-ensemble, besoins, encouragements) surtout ≥ axe WCAG AA ; zéro donnée personnelle publiée.
 
 ---
 
@@ -380,7 +381,7 @@ Métrique de succès (à 90 j) : 80 % des visiteurs cibles trouvent un parcours 
 - [ ] Aucune URL interne ne renvoie 404 (liées ou à vérifier par crawl).
 - [ ] Sitemap soumis aux moteurs (Search Console / Bing) ; robots.txt autorise les pages souhaitées.
 - [ ] Canonical correct sur chaque page ; pas de double `/base`.
-- [ ] 12 citations confrontées à **l’édition française officielle ACEP** ou reformulées en réflexions signalées ; chaque « traduction de travail » marquée comme telle.
+- [ ] 13 citations confrontées à **l’édition française officielle ACEP** ou reformulées en réflexions signalées ; chaque « traduction de travail » marquée comme telle.
 - [ ] Aucun témoignage, prénom, photo sans consentement de la personne (ou illustrations).
 - [ ] Newsletter désactivée OU double opt-in fonctionnel avec désinscription.
 - [ ] `activites/`, `villes/`, `groupes/`, `temoignages.json` restent vides tant que rien n’est confirmé.
@@ -408,7 +409,7 @@ Métrique de succès (à 90 j) : 80 % des visiteurs cibles trouvent un parcours 
 4. **15 parcours par besoin** — commencez là où vous êtes, pas là où devrait être.
 5. Un **parcours d’accueil en 7 étapes** avec durée et résultat attendu à chaque pas.
 6. Étudiants et immigrés deviennent **publics cibles explicites** avec parcours et guides.
-7. Aucune citation inventée ; les 353 entrées sans source sont signalées comme réflexions éditoriales.
+7. Aucune citation inventée ; les 352 entrées non verbatim sont inspirées de sources bouddhiques nommées et signalées comme paraphrases.
 8. Design chaleureux : image d’illustration inclusive, chips de besoins, cartes sobre.
 9. SEO, accessibilité, performance : 573 pages vérifiées, WCAG 2.2 AA visé.
 10. Rien n’est publié sans consentement ; la pratique ne remplace **jamais** un accompagnement professionnel.
