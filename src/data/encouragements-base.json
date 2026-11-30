@@ -1,0 +1,590 @@
+[
+  {
+    "id": 1,
+    "jour": 1,
+    "titre": "Ce que je cherche est déjà en moi",
+    "theme": "bouddheite",
+    "type": "citation",
+    "citation": "Vous devez percevoir la vérité mystique originellement inhérente à tous les êtres vivants. Cette vérité est Myoho-renge-kyo.",
+    "auteur": "Nichiren Daishonin",
+    "source": {
+      "ouvrage": "L'atteinte de la bouddhéité en cette existence (On Attaining Buddhahood in This Lifetime)",
+      "reference": "The Writings of Nichiren Daishonin, vol. 1, p. 3",
+      "url": "https://www.nichirenlibrary.org/en/wnd-1/Content/1"
+    },
+    "note": "Traduction de travail du site à partir de l'édition anglaise de référence (WND). La traduction française officielle figure dans Les Écrits de Nichiren Daishonin (ACEP).",
+    "explication": "Ce passage fondateur affirme que la bouddhéité n'est pas un idéal lointain réservé à des êtres exceptionnels : elle est inhérente à la vie de chacun, ici et maintenant. La pratique consiste à la révéler, non à l'acquérir de l'extérieur.",
+    "question": "Qu'est-ce que cela change, dans ma façon de me regarder aujourd'hui, de considérer que la sagesse et le courage sont déjà en moi ?",
+    "action": "Réciter Nam-myoho-renge-kyo quelques minutes en gardant cette idée : ce que je cherche est déjà dans ma vie.",
+    "lien": {
+      "href": "/foi/recitation-nam-myoho-renge-kyo/",
+      "label": "Comprendre la récitation"
+    }
+  },
+  {
+    "id": 2,
+    "jour": 2,
+    "titre": "L’hiver ne dure pas toujours",
+    "theme": "espoir-courage",
+    "type": "citation",
+    "citation": "Ceux qui croient au Sutra du Lotus sont comme en hiver ; mais l'hiver se transforme toujours en printemps.",
+    "auteur": "Nichiren Daishonin",
+    "source": {
+      "ouvrage": "L'hiver se transforme toujours en printemps (Winter Always Turns to Spring), lettre à la nonne Myoichi, mai 1275",
+      "reference": "The Writings of Nichiren Daishonin, vol. 1, p. 536",
+      "url": "https://www.nichirenlibrary.org/en/wnd-1/Content/65"
+    },
+    "note": "Traduction de travail du site à partir de l'édition anglaise de référence (WND).",
+    "explication": "Écrite à une femme qui traversait de grandes difficultés, cette lettre ne nie pas la réalité de l'hiver : elle affirme qu'aucun hiver ne dure éternellement. L'espoir bouddhique n'est pas un optimisme naïf, c'est une confiance fondée sur la transformation continue de la vie.",
+    "question": "Quel est mon 'hiver' actuel, et quel petit signe de 'printemps' puis-je déjà remarquer ?",
+    "action": "Noter une difficulté et, à côté, un premier pas possible vers son dépassement.",
+    "lien": {
+      "href": "/foi/foi-espoir-transformation/",
+      "label": "Foi, espoir et transformation intérieure"
+    }
+  },
+  {
+    "id": 3,
+    "jour": 3,
+    "titre": "Le Gohonzon n’est pas ailleurs",
+    "theme": "dignite-de-la-vie",
+    "type": "citation",
+    "citation": "Ne cherchez jamais ce Gohonzon en dehors de vous-même. Le Gohonzon n'existe que dans la chair mortelle de nous, personnes ordinaires qui embrassons le Sutra du Lotus et récitons Nam-myoho-renge-kyo.",
+    "auteur": "Nichiren Daishonin",
+    "source": {
+      "ouvrage": "La véritable nature du Gohonzon (The Real Aspect of the Gohonzon)",
+      "reference": "The Writings of Nichiren Daishonin, vol. 1, p. 832",
+      "url": "https://www.nichirenlibrary.org/en/wnd-1/Content/101"
+    },
+    "note": "Traduction de travail du site à partir de l'édition anglaise de référence (WND).",
+    "explication": "Le Gohonzon n'est pas une puissance extérieure qui distribuerait des faveurs : il est le miroir de notre propre bouddhéité. Le respect qu'on lui témoigne est inséparable du respect que l'on se porte à soi-même et aux autres.",
+    "question": "Est-ce que je cherche parfois la solution uniquement à l'extérieur de moi, au lieu de faire émerger ma propre sagesse ?",
+    "action": "Avant de réciter aujourd'hui, prendre un instant pour saluer ma propre vie et celle des autres.",
+    "lien": {
+      "href": "/foi/gohonzon/",
+      "label": "Le Gohonzon : signification et respect"
+    }
+  },
+  {
+    "id": 4,
+    "jour": 4,
+    "titre": "Les trésors du cœur",
+    "theme": "compassion-bienveillance",
+    "type": "citation",
+    "citation": "Plus précieux que les trésors d'un entrepôt sont les trésors du corps, et les trésors du cœur sont les plus précieux de tous.",
+    "auteur": "Nichiren Daishonin",
+    "source": {
+      "ouvrage": "Les trois sortes de trésors (The Three Kinds of Treasure)",
+      "reference": "The Writings of Nichiren Daishonin, vol. 1, p. 851",
+      "url": "https://www.nichirenlibrary.org/en/wnd-1/Content/106"
+    },
+    "note": "Traduction de travail du site à partir de l'édition anglaise de référence (WND).",
+    "explication": "Nichiren invite à ne pas confondre la richesse matérielle avec la vraie richesse : la santé, la vitalité, et surtout la qualité du cœur — courage, compassion, sincérité. Ce sont des trésors que personne ne peut nous voler.",
+    "question": "Quel 'trésor du cœur' ai-je nourri cette semaine, et lequel ai-je négligé ?",
+    "action": "Poser aujourd'hui un acte gratuit qui nourrit le cœur : écoute, encouragement, pardon ou gratitude.",
+    "lien": {
+      "href": "/foi/foi-sagesse-courage-action/",
+      "label": "Foi, sagesse, courage et action"
+    }
+  },
+  {
+    "id": 5,
+    "jour": 5,
+    "titre": "Un bonheur qui inclut les autres",
+    "theme": "paix-mondiale",
+    "type": "citation",
+    "citation": "Il n'y a pas de bonheur véritable pour les êtres humains en dehors de la récitation de Nam-myoho-renge-kyo.",
+    "auteur": "Nichiren Daishonin",
+    "source": {
+      "ouvrage": "Le bonheur en ce monde (Happiness in This World)",
+      "reference": "The Writings of Nichiren Daishonin, vol. 1, p. 681",
+      "url": "https://www.nichirenlibrary.org/en/wnd-1/Content/86"
+    },
+    "note": "Traduction de travail du site à partir de l'édition anglaise de référence (WND).",
+    "explication": "Cette phrase ne signifie pas que les non-pratiquants sont malheureux : elle exprime que la récitation ouvre un bonheur qui ne dépend pas des circonstances, un état de vie solide et libre, capable de traverser les hauts et les bas.",
+    "question": "Mon bonheur dépend-il surtout des circonstances, ou ai-je déjà goûté une joie qui ne dépend de rien d'extérieur ?",
+    "action": "Réciter en visant non pas un résultat précis, mais un état de vie plus vaste et plus libre.",
+    "lien": {
+      "href": "/foi/qu-est-ce-que-la-foi/",
+      "label": "Qu'est-ce que la foi ?"
+    }
+  },
+  {
+    "id": 6,
+    "jour": 6,
+    "titre": "La vie avant tout",
+    "theme": "dignite-de-la-vie",
+    "type": "citation",
+    "citation": "La vie est le premier de tous les trésors. Même les trésors qui remplissent l'univers ne peuvent remplacer la vie.",
+    "auteur": "Nichiren Daishonin",
+    "source": {
+      "ouvrage": "Le don du riz (The Gift of Rice)",
+      "reference": "The Writings of Nichiren Daishonin, vol. 1, p. 1125",
+      "url": "https://www.nichirenlibrary.org/en/wnd-1/Content/170"
+    },
+    "note": "Traduction de travail du site à partir de l'édition anglaise de référence (WND).",
+    "explication": "Au cœur de l'humanisme de Nichiren : la dignité absolue de la vie. Ni l'argent, ni le statut, ni les possessions ne valent une seule vie humaine. Cette conviction fonde le respect de soi, des autres et de tout ce qui vit.",
+    "question": "Est-ce que je traite ma propre vie — et celle des autres — comme le trésor le plus précieux ?",
+    "action": "Prendre soin concrètement de ma vie aujourd'hui : repos, alimentation, parole bienveillante envers moi-même.",
+    "lien": {
+      "href": "/foi/foi-espoir-transformation/",
+      "label": "Foi, espoir et transformation intérieure"
+    }
+  },
+  {
+    "id": 7,
+    "jour": 7,
+    "titre": "Une détermination tranquille",
+    "theme": "vie-nichiren",
+    "type": "citation",
+    "citation": "Je serai le pilier du Japon. Je serai l'œil du Japon. Je serai le grand navire du Japon. Tel est mon vœu, et je ne l'abandonnerai jamais.",
+    "auteur": "Nichiren Daishonin",
+    "source": {
+      "ouvrage": "L'ouverture des yeux (The Opening of the Eyes)",
+      "reference": "The Writings of Nichiren Daishonin, vol. 1, p. 280",
+      "url": "https://www.nichirenlibrary.org/en/wnd-1/Content/30"
+    },
+    "note": "Traduction de travail du site à partir de l'édition anglaise de référence (WND). Écrit pendant l'exil de Sado.",
+    "explication": "Au moment le plus sombre de sa vie, Nichiren ne se replie pas : il formule un vœu immense pour son pays et ses contemporains. Le courage bouddhique transforme l'épreuve en engagement pour les autres.",
+    "question": "Quel est mon 'vœu' personnel — la contribution que je veux apporter, même modestement, autour de moi ?",
+    "action": "Écrire en une phrase ma contribution souhaitée, puis faire un premier geste en ce sens.",
+    "lien": {
+      "href": "/foi/vie-nichiren-daishonin/",
+      "label": "La vie de Nichiren Daishonin"
+    }
+  },
+  {
+    "id": 8,
+    "jour": 8,
+    "titre": "Maître de son esprit",
+    "theme": "dix-mondes",
+    "type": "citation",
+    "citation": "Il faut devenir le maître de son esprit plutôt que laisser son esprit nous maîtriser.",
+    "auteur": "Nichiren Daishonin",
+    "source": {
+      "ouvrage": "Lettre à Gijo-bo (Letter to Gijo-bo)",
+      "reference": "The Writings of Nichiren Daishonin, vol. 1, p. 390",
+      "url": "https://www.nichirenlibrary.org/en/wnd-1/Content/41"
+    },
+    "note": "Traduction de travail du site à partir de l'édition anglaise de référence (WND), citée par SGI-UK.",
+    "explication": "Nos pensées, nos peurs et nos habitudes peuvent nous gouverner. La pratique nous apprend à ne pas être esclaves de notre état d'esprit du moment : nous pouvons choisir l'état de vie depuis lequel nous agissons.",
+    "question": "Quelle pensée ou émotion me 'maîtrise' en ce moment, et comment puis-je reprendre la main ?",
+    "action": "Quand une pensée négative surgit aujourd'hui, la nommer, puis réciter quelques minutes avant d'agir.",
+    "lien": {
+      "href": "/concepts/dix-mondes/guide-complet/",
+      "label": "Les dix états de vie"
+    }
+  },
+  {
+    "id": 9,
+    "jour": 9,
+    "titre": "Transformer le poison en remède",
+    "theme": "karma-causalite",
+    "type": "citation",
+    "citation": "Le Sutra du Lotus est comme un grand médecin qui transforme le poison en remède.",
+    "auteur": "Nichiren Daishonin, citant le bodhisattva Nagarjuna",
+    "source": {
+      "ouvrage": "Le Daimoku du Sutra du Lotus (The Daimoku of the Lotus Sutra)",
+      "reference": "The Writings of Nichiren Daishonin, vol. 1, p. 146",
+      "url": "https://www.nichirenlibrary.org/en/wnd-1/Content/14"
+    },
+    "note": "Traduction de travail du site à partir de l'édition anglaise de référence (WND). Principe de hendoku iyaku.",
+    "explication": "Le principe de 'transformer le poison en remède' ne dit pas que la souffrance est bonne : il affirme qu'une difficulté, traversée avec courage et sagesse, peut devenir la source d'une croissance et d'une compassion plus profondes.",
+    "question": "Quelle épreuve passée est devenue, avec le temps, une force ou une compréhension que je n'avais pas avant ?",
+    "action": "Repérer une difficulté actuelle et imaginer quelle force elle pourrait faire grandir en moi.",
+    "lien": {
+      "href": "/foi/causalite-karma-responsabilite/",
+      "label": "Causalité, karma et responsabilité"
+    }
+  },
+  {
+    "id": 10,
+    "jour": 10,
+    "titre": "Le courage de prier pour autrui",
+    "theme": "foi-action",
+    "type": "citation",
+    "citation": "Si vous vous souciez tant soit peu de votre sécurité personnelle, vous devriez d'abord prier pour l'ordre et la tranquillité dans les quatre directions du pays.",
+    "auteur": "Nichiren Daishonin",
+    "source": {
+      "ouvrage": "Traité sur l'établissement de l'enseignement correct pour la pacification du pays (Rissho Ankoku Ron)",
+      "reference": "The Writings of Nichiren Daishonin, vol. 1, p. 24",
+      "url": "https://www.nichirenlibrary.org/en/wnd-1/Content/2"
+    },
+    "note": "Traduction de travail du site à partir de l'édition anglaise de référence (WND).",
+    "explication": "Dès 1260, Nichiren relie le bonheur individuel à la paix de la société. La pratique n'est pas une fuite hors du monde : elle est une manière d'y contribuer, à commencer par son entourage immédiat.",
+    "question": "Comment ma pratique d'aujourd'hui peut-elle contribuer, même modestement, à la paix autour de moi ?",
+    "action": "Faire un geste concret pour la paix dans mon entourage : désamorcer un conflit, remercier, proposer un dialogue.",
+    "lien": {
+      "href": "/foi/foi-sagesse-courage-action/",
+      "label": "Foi, sagesse, courage et action"
+    }
+  },
+  {
+    "id": 11,
+    "jour": 11,
+    "titre": "Le rugissement du lion",
+    "theme": "difficultes-epreuves",
+    "type": "citation",
+    "citation": "Nam-myoho-renge-kyo est comme le rugissement d'un lion. Quelle maladie peut donc être un obstacle ?",
+    "auteur": "Nichiren Daishonin",
+    "source": {
+      "ouvrage": "Réponse à Kyo'o (Reply to Kyo'o)",
+      "reference": "The Writings of Nichiren Daishonin, vol. 1, p. 412",
+      "url": "https://www.nichirenlibrary.org/en/wnd-1/Content/45"
+    },
+    "note": "Traduction de travail du site à partir de l'édition anglaise de référence (WND). Ce passage exprime la force intérieure face à l'épreuve ; il ne constitue pas une promesse de guérison et ne remplace jamais un avis ou un traitement médical.",
+    "explication": "Écrite pour la petite fille malade d'un disciple, cette lettre parle du courage que la foi peut faire jaillir face à l'épreuve. Elle invite à ne pas se laisser abattre intérieurement, tout en posant les actes concrets nécessaires — y compris médicaux.",
+    "question": "Face à une difficulté, est-ce que je me laisse abattre, ou est-ce que je fais jaillir mon courage tout en agissant concrètement ?",
+    "action": "Affronter aujourd'hui une tâche redoutée avec détermination, et poser l'acte concret approprié (rendez-vous, démarche, demande d'aide).",
+    "lien": {
+      "href": "/pratique/pratique-periodes-difficiles/",
+      "label": "Pratiquer en période difficile"
+    }
+  },
+  {
+    "id": 12,
+    "jour": 12,
+    "titre": "Une vie change le monde",
+    "theme": "contribution-societe",
+    "type": "citation",
+    "citation": "Une grande révolution humaine chez un seul individu contribuera à changer la destinée d'une nation et, plus loin, pourra même permettre un changement de la destinée de toute l'humanité.",
+    "auteur": "Daisaku Ikeda",
+    "source": {
+      "ouvrage": "La Révolution humaine (The Human Revolution), avant-propos",
+      "reference": "The Human Revolution, foreword ; voir daisakuikeda.org",
+      "url": "https://www.daisakuikeda.org/sub/books/author/the-author.html"
+    },
+    "note": "Traduction de travail du site à partir de l'édition anglaise de référence.",
+    "explication": "C'est le cœur de la philosophie Soka : le changement profond d'une seule personne n'est jamais petit. Il rayonne sur la famille, le quartier, la société. Personne n'est trop modeste pour compter.",
+    "question": "Est-ce que je sous-estime l'impact de ma propre transformation sur mon entourage ?",
+    "action": "Choisir un domaine de ma vie où je veux grandir, et y consacrer dix minutes aujourd'hui.",
+    "lien": {
+      "href": "/presidents/daisaku-ikeda/",
+      "label": "Daisaku Ikeda : vie et héritage"
+    }
+  },
+  {
+    "id": 13,
+    "jour": 13,
+    "titre": "Cinq minutes sincères",
+    "theme": "perseverance",
+    "type": "reflexion",
+    "citation": "Avancez à votre rythme. Une pratique sincère de cinq minutes vaut mieux qu'une pratique parfaite que l'on abandonne.",
+    "auteur": "Rédaction Foi, Pratique et Étude",
+    "source": null,
+    "note": "Réflexion éditoriale originale — ne constitue pas une citation canonique.",
+    "explication": "La constance douce construit plus que l'intensité brutale. Commencer petit, régulièrement, permet à la pratique de s'enraciner dans la vie réelle plutôt que de devenir une performance.",
+    "question": "Quelle est la plus petite pratique que je peux tenir durablement, même les jours difficiles ?",
+    "action": "Définir ma 'pratique minimale' (par exemple trois minutes matin et soir) et m'y tenir aujourd'hui.",
+    "lien": {
+      "href": "/pratique/routine-durable/",
+      "label": "Créer une routine durable"
+    }
+  },
+  {
+    "id": 14,
+    "jour": 14,
+    "titre": "Le doute est un chemin",
+    "theme": "doute-questionnement",
+    "type": "reflexion",
+    "citation": "Le doute n'est pas l'ennemi de la foi : c'est souvent le lieu où la foi devient la vôtre.",
+    "auteur": "Rédaction Foi, Pratique et Étude",
+    "source": null,
+    "note": "Réflexion éditoriale originale — ne constitue pas une citation canonique.",
+    "explication": "Une foi qui n'a jamais été questionnée reste fragile. Accueillir ses questions, les étudier, en parler avec des personnes de confiance permet à la conviction de mûrir au lieu de se fissurer en silence.",
+    "question": "Quelle question n'ai-je pas encore osé poser, et à qui pourrais-je la confier ?",
+    "action": "Écrire une question honnête et la partager avec un responsable ou un ami de confiance.",
+    "lien": {
+      "href": "/foi/erreurs-frequentes/",
+      "label": "Erreurs fréquentes à éviter"
+    }
+  },
+  {
+    "id": 15,
+    "jour": 15,
+    "titre": "Écouter sans préparer sa réponse",
+    "theme": "dialogue",
+    "type": "reflexion",
+    "citation": "Écouter quelqu'un sans préparer sa réponse est déjà une forme de compassion.",
+    "auteur": "Rédaction Foi, Pratique et Étude",
+    "source": null,
+    "note": "Réflexion éditoriale originale — ne constitue pas une citation canonique.",
+    "explication": "Dans l'accompagnement comme dans la vie quotidienne, la qualité de présence compte souvent plus que la justesse des conseils. Être pleinement là donne à l'autre l'espace de trouver sa propre force.",
+    "question": "Quand ai-je vraiment écouté quelqu'un pour la dernière fois, sans chercher à répondre ?",
+    "action": "Offrir aujourd'hui dix minutes d'écoute totale à une personne, sans téléphone ni conseil.",
+    "lien": {
+      "href": "/responsables/questions-ecoute/",
+      "label": "Poser de bonnes questions d'écoute"
+    }
+  },
+  {
+    "id": 16,
+    "jour": 16,
+    "titre": "La gratitude élargit le regard",
+    "theme": "gratitude",
+    "type": "reflexion",
+    "citation": "La gratitude n'efface pas les difficultés ; elle élargit le regard qui les traverse.",
+    "auteur": "Rédaction Foi, Pratique et Étude",
+    "source": null,
+    "note": "Réflexion éditoriale originale — ne constitue pas une citation canonique.",
+    "explication": "Remercier ne nie pas ce qui pèse. Cela entraîne l'esprit à voir aussi ce qui soutient, ce qui est donné, ce qui reste possible — et cette largeur de regard change la manière d'agir.",
+    "question": "Quelles sont les trois choses qui me soutiennent aujourd'hui, même discrètement ?",
+    "action": "Noter trois gratitudes précises et en exprimer une à la personne concernée.",
+    "lien": {
+      "href": "/pratique/journal/",
+      "label": "Journal de pratique personnel"
+    }
+  },
+  {
+    "id": 17,
+    "jour": 17,
+    "titre": "Jamais tout à fait seul",
+    "theme": "solitude-lien-social",
+    "type": "reflexion",
+    "citation": "On ne pratique pas seul, même quand on récite seul : des milliers de personnes récitent au même moment.",
+    "auteur": "Rédaction Foi, Pratique et Étude",
+    "source": null,
+    "note": "Réflexion éditoriale originale — ne constitue pas une citation canonique.",
+    "explication": "La solitude de la récitation peut devenir un lieu de reliance. Se rappeler que d'autres, partout, font le même effort intérieur transforme l'isolement en solidarité silencieuse.",
+    "question": "Est-ce que je me sens seul dans ma pratique, et comment pourrais-je me relier aux autres ?",
+    "action": "Réciter en pensant à une personne qui traverse une difficulté, puis lui envoyer un message simple.",
+    "lien": {
+      "href": "/pratique/pratiquer-seul-famille-groupe/",
+      "label": "Pratiquer seul, en famille ou en groupe"
+    }
+  },
+  {
+    "id": 18,
+    "jour": 18,
+    "titre": "Ne pas comparer sa pratique",
+    "theme": "respect-soi-autres",
+    "type": "reflexion",
+    "citation": "Comparer sa pratique à celle des autres est le moyen le plus sûr de décourager la sienne.",
+    "auteur": "Rédaction Foi, Pratique et Étude",
+    "source": null,
+    "note": "Réflexion éditoriale originale — ne constitue pas une citation canonique.",
+    "explication": "Chaque vie a son histoire, son karma, son rythme. La seule comparaison utile est avec soi-même d'hier : ai-je fait un pas, même minuscule, vers plus de courage et de bienveillance ?",
+    "question": "Quelle comparaison me pèse, et que gagnerais-je à la déposer ?",
+    "action": "Remplacer aujourd'hui une comparaison par une question : 'Quel est mon prochain petit pas ?'",
+    "lien": {
+      "href": "/foi/erreurs-frequentes/",
+      "label": "Erreurs fréquentes à éviter"
+    }
+  },
+  {
+    "id": 19,
+    "jour": 19,
+    "titre": "Les jours de fatigue",
+    "theme": "sante-bien-etre",
+    "type": "reflexion",
+    "citation": "Les jours de fatigue, la pratique peut être un repos plutôt qu'un effort.",
+    "auteur": "Rédaction Foi, Pratique et Étude",
+    "source": null,
+    "note": "Réflexion éditoriale originale — ne constitue pas une citation canonique.",
+    "explication": "Il n'est pas nécessaire d'être en forme pour réciter. Certains jours, s'asseoir calmement et laisser la récitation nous porter est plus juste que de lutter. La douceur fait aussi partie de la voie.",
+    "question": "Est-ce que je m'autorise une pratique douce quand je suis épuisé, au lieu de culpabiliser ?",
+    "action": "Faire aujourd'hui une récitation courte et tranquille, sans objectif de performance.",
+    "lien": {
+      "href": "/pratique/pratique-periodes-difficiles/",
+      "label": "Pratiquer en période difficile"
+    }
+  },
+  {
+    "id": 20,
+    "jour": 20,
+    "titre": "Étudier pour être transformé",
+    "theme": "etude",
+    "type": "reflexion",
+    "citation": "Étudier, ce n'est pas accumuler des savoirs : c'est laisser un texte transformer une décision.",
+    "auteur": "Rédaction Foi, Pratique et Étude",
+    "source": null,
+    "note": "Réflexion éditoriale originale — ne constitue pas une citation canonique.",
+    "explication": "L'étude bouddhique vise la vie réelle. Une page lue qui change une parole, un choix ou un regard vaut plus que dix pages mémorisées sans effet. Lire, questionner, discuter, appliquer, partager.",
+    "question": "Quelle idée étudiée récemment pourrait changer une décision concrète cette semaine ?",
+    "action": "Relire un passage court et écrire une action précise qu'il inspire.",
+    "lien": {
+      "href": "/etude/methode-etude/",
+      "label": "Méthode d'étude"
+    }
+  },
+  {
+    "id": 21,
+    "jour": 21,
+    "titre": "Laisser l’autre avoir raison",
+    "theme": "dialogue",
+    "type": "reflexion",
+    "citation": "Le dialogue commence quand on accepte que l'autre puisse avoir raison sur quelque chose.",
+    "auteur": "Rédaction Foi, Pratique et Étude",
+    "source": null,
+    "note": "Réflexion éditoriale originale — ne constitue pas une citation canonique.",
+    "explication": "Le vrai dialogue n'est pas un débat à gagner. Il suppose l'humilité de chercher ce qui est vrai chez l'autre. C'est ainsi que la confiance se construit, dans le couple, la famille, le travail et la société.",
+    "question": "Avec qui suis-je en désaccord, et quelle part de vérité puis-je reconnaître chez cette personne ?",
+    "action": "Dans une conversation aujourd'hui, reformuler honnêtement le point de vue de l'autre avant de répondre.",
+    "lien": {
+      "href": "/responsables/accompagner-avec-ecoute/",
+      "label": "Accompagner avec écoute"
+    }
+  },
+  {
+    "id": 22,
+    "jour": 22,
+    "titre": "La bienveillance envers soi",
+    "theme": "respect-soi-autres",
+    "type": "reflexion",
+    "citation": "Être bienveillant envers soi-même n'est pas de l'égoïsme : c'est la condition d'une bienveillance durable envers les autres.",
+    "auteur": "Rédaction Foi, Pratique et Étude",
+    "source": null,
+    "note": "Réflexion éditoriale originale — ne constitue pas une citation canonique.",
+    "explication": "Un responsable ou un pratiquant qui s'épuise finit par ne plus pouvoir soutenir personne. Prendre soin de son sommeil, de ses limites et de sa joie est un acte de responsabilité, pas un luxe.",
+    "question": "Qu'est-ce que je néglige chez moi en ce moment, et que puis-je rétablir cette semaine ?",
+    "action": "Poser une limite saine aujourd'hui (dire non, se reposer, demander de l'aide).",
+    "lien": {
+      "href": "/responsables/equilibre-personnel/",
+      "label": "Préserver l'équilibre du responsable"
+    }
+  },
+  {
+    "id": 23,
+    "jour": 23,
+    "titre": "Une action imparfaite enseigne",
+    "theme": "foi-action",
+    "type": "reflexion",
+    "citation": "Une action concrète, même imparfaite, enseigne plus qu'une intention parfaite jamais réalisée.",
+    "auteur": "Rédaction Foi, Pratique et Étude",
+    "source": null,
+    "note": "Réflexion éditoriale originale — ne constitue pas une citation canonique.",
+    "explication": "La foi se vérifie dans les actes. Attendre d'être prêt, sûr ou inspiré peut devenir une forme d'évitement. Faire un petit pas imparfait ouvre souvent la porte que l'on croyait fermée.",
+    "question": "Quelle intention tourne en boucle dans ma tête sans jamais devenir action ?",
+    "action": "Transformer une intention en un geste de moins de dix minutes, aujourd'hui.",
+    "lien": {
+      "href": "/foi/foi-sagesse-courage-action/",
+      "label": "Foi, sagesse, courage et action"
+    }
+  },
+  {
+    "id": 24,
+    "jour": 24,
+    "titre": "La constance est un courage",
+    "theme": "perseverance",
+    "type": "reflexion",
+    "citation": "La constance est une forme de courage que l'on sous-estime souvent.",
+    "auteur": "Rédaction Foi, Pratique et Étude",
+    "source": null,
+    "note": "Réflexion éditoriale originale — ne constitue pas une citation canonique.",
+    "explication": "Les grands élans sont visibles ; la fidélité quotidienne ne l'est pas. Pourtant, c'est elle qui creuse le lit de la transformation. Continuer, même sans sensation spectaculaire, est un acte profond.",
+    "question": "Qu'est-ce que je tiens depuis longtemps sans le reconnaître comme une victoire ?",
+    "action": "Reconnaître ma constance dans un domaine, puis renouveler mon engagement pour une semaine.",
+    "lien": {
+      "href": "/pratique/routine-durable/",
+      "label": "Créer une routine durable"
+    }
+  },
+  {
+    "id": 25,
+    "jour": 25,
+    "titre": "Contribuer sans se sacrifier",
+    "theme": "contribution-societe",
+    "type": "reflexion",
+    "citation": "Contribuer, ce n'est pas se sacrifier : c'est laisser sa vie servir à quelque chose de plus grand qu'elle.",
+    "auteur": "Rédaction Foi, Pratique et Étude",
+    "source": null,
+    "note": "Réflexion éditoriale originale — ne constitue pas une citation canonique.",
+    "explication": "La contribution bouddhique n'exige pas l'héroïsme ni l'épuisement. Elle commence par des gestes justes, à sa mesure, qui relient notre bonheur à celui des autres. Chacun contribue depuis sa vie réelle.",
+    "question": "Quelle contribution, à ma mesure, donnerait du sens à ma semaine ?",
+    "action": "Rendre un service concret à quelqu'un aujourd'hui, sans rien attendre en retour.",
+    "lien": {
+      "href": "/parcours/09-responsabilite-contribution/",
+      "label": "Développer sa contribution"
+    }
+  },
+  {
+    "id": 26,
+    "jour": 26,
+    "titre": "Accueillir avant d’expliquer",
+    "theme": "kosen-rufu",
+    "type": "reflexion",
+    "citation": "Accueillir une personne qui découvre, c'est d'abord lui offrir un espace où elle n'a rien à prouver.",
+    "auteur": "Rédaction Foi, Pratique et Étude",
+    "source": null,
+    "note": "Réflexion éditoriale originale — ne constitue pas une citation canonique.",
+    "explication": "La première rencontre ne cherche ni à convaincre ni à enrôler. Elle offre une écoute, un respect et une liberté. C'est la qualité de l'accueil, plus que les arguments, qui donne envie d'explorer.",
+    "question": "Quand quelqu'un découvre, est-ce que je cherche à convaincre ou à accueillir ?",
+    "action": "Si je rencontre une personne curieuse aujourd'hui, poser une question ouverte et écouter sans argumenter.",
+    "lien": {
+      "href": "/responsables/accueillir-une-personne-qui-decouvre/",
+      "label": "Accueillir une personne qui découvre"
+    }
+  },
+  {
+    "id": 27,
+    "jour": 27,
+    "titre": "Un mentor ne pense pas à votre place",
+    "theme": "vie-presidents",
+    "type": "reflexion",
+    "citation": "Un mentor n'est pas quelqu'un qui pense à votre place : c'est quelqu'un qui vous aide à penser par vous-même.",
+    "auteur": "Rédaction Foi, Pratique et Étude",
+    "source": null,
+    "note": "Réflexion éditoriale originale — ne constitue pas une citation canonique.",
+    "explication": "La relation mentor-disciple dans la Soka Gakkai n'est ni une soumission ni une dépendance. Le mentor montre un chemin par son exemple ; le disciple garde sa responsabilité, son jugement et sa liberté.",
+    "question": "Est-ce que je cherche des réponses toutes faites, ou est-ce que j'apprends à discerner par moi-même ?",
+    "action": "Lire un passage d'un président fondateur et noter ce qu'il m'invite à décider par moi-même.",
+    "lien": {
+      "href": "/presidents/",
+      "label": "Les présidents fondateurs"
+    }
+  },
+  {
+    "id": 28,
+    "jour": 28,
+    "titre": "Le silence n’est pas un refus",
+    "theme": "relations-humaines",
+    "type": "reflexion",
+    "citation": "Le silence d'une personne n'est pas un refus : c'est parfois le temps dont sa confiance a besoin.",
+    "auteur": "Rédaction Foi, Pratique et Étude",
+    "source": null,
+    "note": "Réflexion éditoriale originale — ne constitue pas une citation canonique.",
+    "explication": "Dans l'accompagnement, la relance bienveillante respecte le rythme de l'autre. Insister ferme les portes ; une présence régulière et légère les laisse ouvertes. La confiance ne se commande pas.",
+    "question": "Est-ce que je respecte le silence de quelqu'un, ou est-ce que je le presse ?",
+    "action": "Envoyer un message simple et sans attente à une personne que je n'ai pas vue depuis longtemps.",
+    "lien": {
+      "href": "/responsables/soutenir-sans-imposer/",
+      "label": "Soutenir sans imposer"
+    }
+  },
+  {
+    "id": 29,
+    "jour": 29,
+    "titre": "Une réunion, un rappel",
+    "theme": "gongyo",
+    "type": "reflexion",
+    "citation": "Chaque réunion de discussion est une occasion de se souvenir que personne ne porte sa vie seul.",
+    "auteur": "Rédaction Foi, Pratique et Étude",
+    "source": null,
+    "note": "Réflexion éditoriale originale — ne constitue pas une citation canonique.",
+    "explication": "Au-delà de l'étude, la réunion est un lieu de reliance : on y partage des doutes, des victoires et des questions. C'est souvent l'expérience d'être écouté qui redonne le courage de continuer.",
+    "question": "Qu'est-ce que je pourrais partager honnêtement lors de la prochaine réunion ?",
+    "action": "Préparer un partage sincère de deux minutes pour la prochaine réunion.",
+    "lien": {
+      "href": "/pratique/preparer-une-reunion-de-discussion/",
+      "label": "Préparer une réunion de discussion"
+    }
+  },
+  {
+    "id": 30,
+    "jour": 30,
+    "titre": "Le printemps se prépare",
+    "theme": "espoir-courage",
+    "type": "reflexion",
+    "citation": "Le printemps n'arrive pas d'un coup : il se prépare dans chaque petit geste de l'hiver.",
+    "auteur": "Rédaction Foi, Pratique et Étude",
+    "source": null,
+    "note": "Réflexion éditoriale originale — ne constitue pas une citation canonique.",
+    "explication": "La transformation n'est pas un événement magique mais un processus. Chaque récitation, chaque étude, chaque acte de courage prépare le terrain. Faire confiance au processus, c'est déjà avancer.",
+    "question": "Quel petit geste d'aujourd'hui prépare un 'printemps' que je ne vois pas encore ?",
+    "action": "Choisir un geste discret mais réel pour ma croissance, et le faire aujourd'hui.",
+    "lien": {
+      "href": "/ressources/plans/",
+      "label": "Plans de pratique 7, 30 et 90 jours"
+    }
+  }
+]

@@ -4,7 +4,12 @@ import path from 'path';
 const read = (f) => JSON.parse(fs.readFileSync(`src/data/${f}`, 'utf8'));
 let errors = [];
 const enc = read('encouragements.json');
-if (enc.length !== 30) errors.push(`encouragements: attendu 30, trouvé ${enc.length}`);
+if (enc.length !== 365) errors.push(`encouragements: attendu 365, trouvé ${enc.length}`);
+const jours = new Set(enc.map((e) => e.jour));
+for (let i = 1; i <= 365; i++) if (!jours.has(i)) errors.push(`encouragement jour ${i}: manquant`);
+if (new Set(enc.map((e) => e.titre.toLowerCase())).size !== enc.length) errors.push('encouragements: titres dupliqués (casse ignorée)');
+const themes = new Set(enc.map((e) => e.theme));
+if (themes.size !== 42) errors.push(`encouragements: 42 thèmes attendus, trouvé ${themes.size}`);
 enc.forEach((e) => {
   if (!e.citation || !e.explication || !e.question || !e.action || !e.lien?.href) errors.push(`encouragement ${e.id}: champ manquant`);
   if (e.type === 'citation' && (!e.source?.ouvrage || !e.source?.reference)) errors.push(`encouragement ${e.id}: citation sans source précise`);

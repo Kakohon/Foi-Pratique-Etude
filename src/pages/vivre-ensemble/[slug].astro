@@ -1,0 +1,8 @@
+---
+import ArticleLayout from '../../layouts/ArticleLayout.astro';
+import { makePaths } from '../../lib/paths';
+export async function getStaticPaths() { return makePaths('vivre-ensemble', '/vivre-ensemble/'); }
+const { entry, prev, next } = Astro.props;
+const section = { id: 'vivre-ensemble', title: 'Vivre ensemble', href: '/vivre-ensemble/' };
+---
+<ArticleLayout entry={entry} section={section} prev={prev} next={next} />

@@ -14,7 +14,7 @@ Foi · Pratique · Étude · Responsables · Ressources · À propos (+ Recherch
 /sutra-du-lotus/               Section Sutra (8 pages)
 /parcours/                     Parcours débutant (9 étapes)
 /nichiren/                     Chronologie interactive de Nichiren
-/encouragements/               30 encouragements (+ 30 pages dédiées)
+/encouragements/               365 encouragements, 12 pages mois, 42 pages thème, /encouragements.json allégé
 /ressources/                   Hub ressources
   /glossaire/                  50 termes filtrables
   /faq/                        16 questions filtrables

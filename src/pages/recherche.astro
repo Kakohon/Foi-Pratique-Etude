@@ -23,7 +23,7 @@ const indexUrl = withBase('/search-index.json');
   const results = document.getElementById('search-results');
   const count = document.getElementById('search-count');
   let index = [];
-  const sectionNames = { foi: 'Foi', pratique: 'Pratique', etude: 'Étude', responsables: 'Responsables', presidents: 'Présidents', 'sutra-du-lotus': 'Sutra du Lotus', parcours: 'Parcours', 'a-propos': 'À propos', concepts: 'Comprendre', nichiren: 'Nichiren', encouragements: 'Encouragements', ressources: 'Ressources' };
+  const sectionNames = { foi: 'Foi', pratique: 'Pratiquer', etude: 'Étudier', responsables: 'Responsables', presidents: 'Présidents', 'sutra-du-lotus': 'Sutra du Lotus', parcours: 'Parcours', 'a-propos': 'À propos', concepts: 'Comprendre en profondeur', nichiren: 'Nichiren', encouragements: 'Encouragements', ressources: 'Ressources', 'vivre-ensemble': 'Vivre ensemble', 'decouvrir': 'Découvrir', besoins: 'Parcours par besoin', accueil: 'Accueil', communauté: 'Vivre ensemble', favoris: 'Favoris', newsletter: 'Newsletter', recherche: 'Recherche', contact: 'Contact', transmission: 'Histoire et transmission' };
   fetch(indexUrl).then((r) => r.json()).then((d) => { index = d; search(); }).catch(() => { count.textContent = 'Index de recherche indisponible.'; });
   function esc(s) { return s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c])); }
   function highlight(text, terms) {

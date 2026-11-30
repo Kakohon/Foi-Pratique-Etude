@@ -1,0 +1,36 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import besoins from '../../data/besoins.json';
+import { labelTheme } from '../../lib/encouragements';
+import { withBase } from '../../lib/utils';
+
+const groupes = [...new Set(besoins.map((b) => b.groupe))];
+---
+<BaseLayout title="De quoi avez-vous besoin aujourd’hui ? Parcours par besoin" description="Quinze parcours guidés selon votre situation : période difficile, solitude, doute, arrivée au Maroc, études, envie d’approfondir ou de contribuer.">
+  <div class="container section">
+    <Breadcrumbs items={[{ label: 'Parcours par besoin' }]} />
+    <p class="eyebrow">COMMENCER PAR CE QUE L’ON VIT</p>
+    <h1>De quoi avez-vous besoin aujourd’hui ?</h1>
+    <p class="lead">On ne commence pas toujours par une rubrique. Parfois on commence par une difficulté, une question, une envie. Choisissez la phrase qui vous ressemble : chaque parcours indique la page d’entrée, les étapes, les lectures, une action et des encouragements adaptés.</p>
+    {groupes.map((g) => (
+      <section>
+        <h2>{g}</h2>
+        <div class="card-grid">
+          {besoins.filter((b) => b.groupe === g).map((b) => (
+            <a class="card" href={withBase(`/besoins/${b.id}/`)}>
+              <span class="badge badge-intermediaire">{labelTheme(b.theme)}</span>
+              <h3>« {b.question} »</h3>
+              <p>{b.pourQui}</p>
+              <span class="card-link">{b.duree} →</span>
+            </a>
+          ))}
+        </div>
+      </section>
+    ))}
+    <div class="callout callout-warning">
+      <p class="callout-title">Ces parcours ne remplacent personne</p>
+      <p>Ils accompagnent une réflexion et une pratique. Ils ne remplacent ni un médecin, ni un psychologue, ni un juriste, ni un responsable local, ni les publications officielles de la SGI. En cas d’urgence, contactez directement les secours. <a href={withBase('/contact/')}>Repères d’urgence et contact →</a></p>
+    </div>
+  </div>
+</BaseLayout>

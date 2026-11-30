@@ -1,0 +1,72 @@
+[
+  {
+    "numero": 1,
+    "titre": "Je découvre",
+    "page": { "href": "/foi/bienvenue-porte-bonheur-paix/", "label": "Bienvenue : une porte vers le bonheur et la paix" },
+    "action": "Lire une présentation simple, sans rien décider ni signer.",
+    "duree": "8 minutes",
+    "resultat": "Vous savez de quoi parle ce site, ce qu’il ne fait pas, et vous restez libre.",
+    "encouragement": 43,
+    "question": "Qu’est-ce qui m’attire ici, et qu’est-ce qui me retient ?"
+  },
+  {
+    "numero": 2,
+    "titre": "Je comprends Nam-myoho-renge-kyo",
+    "page": { "href": "/concepts/nam-myoho-renge-kyo/guide-pratique/", "label": "Nam-myoho-renge-kyo : guide pratique" },
+    "action": "Lire le sens des mots, puis réciter trois minutes calmement.",
+    "duree": "12 minutes",
+    "resultat": "Vous avez une première expérience réelle, pas une adhésion.",
+    "encouragement": 44,
+    "question": "Qu’est-ce que j’ai ressenti, même très légèrement ?"
+  },
+  {
+    "numero": 3,
+    "titre": "J’apprends le Gongyo",
+    "page": { "href": "/pratique/apprendre-le-gongyo/", "label": "Apprendre le Gongyo" },
+    "action": "Découvrir la structure et apprendre un seul extrait, avec le texte officiel.",
+    "duree": "15 minutes",
+    "resultat": "Vous savez comment se déroule la pratique matin et soir, sans pression de perfection.",
+    "encouragement": 48,
+    "question": "Quel extrait puis-je apprendre cette semaine ?"
+  },
+  {
+    "numero": 4,
+    "titre": "Je crée ma routine",
+    "page": { "href": "/pratique/routine-durable/", "label": "Créer une routine de pratique durable" },
+    "action": "Choisir une heure, un lieu et une durée minimale tenable.",
+    "duree": "10 minutes pour décider, 3 minutes par jour ensuite",
+    "resultat": "Un rythme modeste qui survit aux semaines chargées.",
+    "encouragement": 60,
+    "question": "Quelle durée puis-je tenir même un jour de fatigue ?"
+  },
+  {
+    "numero": 5,
+    "titre": "Je participe à une rencontre",
+    "page": { "href": "/pratique/preparer-une-reunion-de-discussion/", "label": "Comment se passe une réunion de discussion" },
+    "action": "Lire le déroulé, puis venir en observateur libre si une rencontre est confirmée.",
+    "duree": "10 minutes de lecture, 1 heure sur place",
+    "resultat": "Vous avez vu des visages et posé une question, sans engagement.",
+    "encouragement": 26,
+    "question": "De quoi ai-je besoin pour me sentir libre et respecté ?"
+  },
+  {
+    "numero": 6,
+    "titre": "Je commence l’étude",
+    "page": { "href": "/etude/methode-etude/", "label": "Méthode d’étude" },
+    "action": "Lire un court passage, le reformuler en trois lignes, noter une question.",
+    "duree": "20 minutes",
+    "resultat": "L’étude devient une habitude possible, pas une montagne.",
+    "encouragement": 56,
+    "question": "Qu’est-ce que ce texte change dans ma façon de voir ma journée ?"
+  },
+  {
+    "numero": 7,
+    "titre": "Je trouve ma place dans la communauté",
+    "page": { "href": "/vivre-ensemble/", "label": "Vivre ensemble au Maroc" },
+    "action": "Choisir une contribution à sa mesure : une tâche, une limite, une durée.",
+    "duree": "15 minutes",
+    "resultat": "Vous n’êtes plus seul, et vous contribuez sans vous épuiser.",
+    "encouragement": 153,
+    "question": "Quelle place me rendrait heureux sans me surcharger ?"
+  }
+]

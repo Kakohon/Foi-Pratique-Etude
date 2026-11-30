@@ -1,0 +1,105 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import EncouragementDuJour from '../../components/EncouragementDuJour.astro';
+import parcoursAccueil from '../../data/parcours-accueil.json';
+import besoins from '../../data/besoins.json';
+import faq from '../../data/faq.json';
+import { tousLesEncouragements } from '../../lib/encouragements';
+import { withBase } from '../../lib/utils';
+
+const essentiels = [
+  { href: '/foi/bienvenue-porte-bonheur-paix/', title: 'Bienvenue : une porte vers le bonheur et la paix', text: 'Ce que ce site propose, à qui, et ce qu’il ne fera jamais.' },
+  { href: '/foi/qu-est-ce-que-la-foi/', title: 'Qu’est-ce que le bouddhisme de Nichiren ?', text: 'Une philosophie de la dignité de la vie, praticable au quotidien.' },
+  { href: '/foi/vie-nichiren-daishonin/', title: 'Qui était Nichiren Daishonin ?', text: 'Une vie datée, des écrits, un message : sans légende ni raccourci.' },
+  { href: '/concepts/nam-myoho-renge-kyo/guide-pratique/', title: 'Qu’est-ce que Nam-myoho-renge-kyo ?', text: 'Le sens des mots, et ce que la récitation engage.' },
+  { href: '/pratique/apprendre-le-gongyo/', title: 'Qu’est-ce que le Gongyo ?', text: 'La pratique matin et soir, expliquée simplement.' },
+  { href: '/foi/gohonzon/', title: 'Qu’est-ce que le Gohonzon ?', text: 'Un support de pratique, jamais un objet magique.' },
+  { href: '/etude/histoire-soka-gakkai-sgi/', title: 'Qu’est-ce que la Soka Gakkai ?', text: 'Une communauté de pratiquants laïcs, son histoire et son esprit.' },
+  { href: '/foi/kosen-rufu-partager-espoir-paix/', title: 'Qu’est-ce que kosen-rufu ?', text: 'Partager l’espoir et la paix, sans jamais contraindre.' },
+];
+const temoignagesLien = '/communaute/';
+const etapes = parcoursAccueil.map((s) => ({ ...s, enc: tousLesEncouragements.find((e) => e.jour === s.encouragement) }));
+const premiersBesoins = besoins.filter((b) => ['periode-difficile', 'je-me-sens-seul', 'je-doute', 'arrivee-au-maroc'].includes(b.id));
+const jsonLd = [{
+  '@context': 'https://schema.org', '@type': 'HowTo',
+  name: 'Découvrir le bouddhisme de Nichiren en sept étapes',
+  description: 'Un parcours d’accueil progressif : découvrir, comprendre, pratiquer, créer une routine, rencontrer, étudier, trouver sa place.',
+  inLanguage: 'fr',
+  step: etapes.map((s) => ({ '@type': 'HowToStep', position: s.numero, name: s.titre, text: `${s.action} Durée estimée : ${s.duree}.` })),
+}];
+---
+<BaseLayout title="Découvrir le bouddhisme de Nichiren : par où commencer" description="Une porte d’entrée simple : sept étapes, les questions essentielles, des réponses sourcées et un parcours selon ce que vous traversez aujourd’hui." jsonLd={jsonLd}>
+  <div class="container section">
+    <Breadcrumbs items={[{ label: 'Découvrir' }]} />
+    <p class="eyebrow">DÉCOUVRIR · SANS ENGAGEMENT</p>
+    <h1>Vous êtes les bienvenus, exactement comme vous êtes</h1>
+    <p class="lead">Vous n’avez rien à croire pour lire ces pages. Vous n’avez rien à signer, rien à payer, rien à promettre. Cette ressource indépendante présente le bouddhisme de Nichiren tel que pratiqué dans la Soka Gakkai Internationale, avec des sources et sans pression.</p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href={withBase('/foi/bienvenue-porte-bonheur-paix/')}>Lire la page de bienvenue</a>
+      <a class="btn btn-secondary" href={withBase('/pratique/premiers-pas/')}>Essayer trois minutes</a>
+      <a class="btn btn-secondary" href={withBase('/besoins/')}>Je cherche selon ce que je vis</a>
+    </div>
+
+    <h2>Le parcours d’accueil en sept étapes</h2>
+    <p>Chaque étape indique la page à lire, l’action à faire, le temps estimé, ce que vous pouvez en attendre, un encouragement et une question pour vous. Vous pouvez vous arrêter à n’importe quelle étape : ce n’est pas un test.</p>
+    <ol class="steps steps-accueil">
+      {etapes.map((s) => (
+        <li>
+          <div>
+            <h3>{s.titre}</h3>
+            <p class="step-meta"><span class="badge badge-debutant">{s.duree}</span></p>
+            <p><strong>À faire :</strong> {s.action}</p>
+            <p><strong>Ce que cela apporte :</strong> {s.resultat}</p>
+            <p><strong>À méditer :</strong> {s.question}</p>
+            <p class="mb-0 step-liens">
+              <a href={withBase(s.page.href)}>{s.page.label} →</a>
+              {s.enc && <><span class="meta-sep" aria-hidden="true">·</span><a href={withBase(`/encouragements/${s.enc.jour}/`)}>Encouragement : {s.enc.titre}</a></>}
+            </p>
+          </div>
+        </li>
+      ))}
+    </ol>
+    <p class="notice">Envie d’aller plus loin ensuite ? Le <a href={withBase('/parcours/')}>parcours complet en neuf étapes</a> ajoute la vie de Nichiren et la contribution à la société.</p>
+
+    <h2>Les questions essentielles</h2>
+    <div class="card-grid">
+      {essentiels.map((c) => (
+        <a class="card" href={withBase(c.href)}><h3>{c.title}</h3><p>{c.text}</p><span class="card-link">Lire →</span></a>
+      ))}
+    </div>
+
+    <h2>Vous préférez partir de votre situation ?</h2>
+    <div class="card-grid">
+      {premiersBesoins.map((b) => (
+        <a class="card" href={withBase(`/besoins/${b.id}/`)}><h3>« {b.question} »</h3><p>{b.pourQui}</p><span class="card-link">{b.duree} →</span></a>
+      ))}
+    </div>
+    <p><a href={withBase('/besoins/')}>Les quinze parcours par besoin →</a></p>
+
+    <h2>Questions fréquentes</h2>
+    {faq.slice(0, 5).map((f) => (
+      <details class="accordion">
+        <summary>{f.question}</summary>
+        <div class="accordion-body"><p>{f.reponse}</p>{f.lien && <p class="mb-0"><a href={withBase(f.lien)}>En savoir plus →</a></p>}</div>
+      </details>
+    ))}
+    <p><a href={withBase('/ressources/faq/')}>Toutes les questions →</a></p>
+
+    <h2>Des visages, pas seulement des textes</h2>
+    <p>Les témoignages et les photos d’activités ne sont pas encore publiés : chacun exige un consentement explicite et une relecture humaine. En attendant, la page <a href={withBase(temoignagesLien)}>communauté au Maroc</a> explique comment se déroule l’accueil, et l’<a href={withBase('/entraide/')}>entraide</a> ce qui est possible aujourd’hui.</p>
+
+    <h2>L’encouragement du jour</h2>
+    <EncouragementDuJour compact />
+
+    <div class="callout callout-warning">
+      <p class="callout-title">Ce que ce site ne fera jamais</p>
+      <p>Vous mettre la pression, promettre un résultat automatique, remplacer un médecin ou un psychologue, remplacer les publications officielles de la SGI, publier des contenus non vérifiés ou vos données personnelles sans consentement. <a href={withBase('/a-propos/avertissement/')}>Lire l’avertissement complet →</a></p>
+    </div>
+  </div>
+</BaseLayout>
+<style>
+  .steps-accueil p { margin: 0 0 0.4rem; }
+  .step-meta { margin: 0 0 0.5rem !important; }
+  .step-liens { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: baseline; }
+</style>

@@ -8,6 +8,8 @@ Ressource francophone communautaire d'accompagnement au **bouddhisme de Nichiren
 - Site **statique** (Astro), contenus en **Markdown**, données en **JSON**.
 - Accessibilité **WCAG 2.2 AA** visée : contrastes, clavier, thème sombre/clair, taille de texte ajustable.
 - Recherche globale, favoris locaux, journal, checklist, plans 7/30/90 jours, quiz.
+- **365 encouragements quotidiens** (12 pages mois + 42 pages thème), parcours d'accueil en 7 étapes, **15 parcours par besoin** (`/besoins/`).
+- Quatre grandes entrées éditoriales : **Découvrir / Pratiquer / Étudier / Vivre ensemble** (`/decouvrir/`, `/pratique/`, `/etude/`, `/vivre-ensemble/`).
 - Aucune donnée personnelle collectée par défaut ; contact via GitHub Issues, newsletter désactivée tant qu'aucun service n'est configuré.
 - Repères d'urgence signalés (3114, 15 ou 112, 119, 3919) ; la pratique ne remplace jamais un soin.
 
@@ -35,10 +37,10 @@ npm test           # validate + build + check:output
 │   ├── components/        # composants Astro (en-tête, cartes, chronologie, quiz…)
 │   ├── content/           # contenus Markdown par rubrique
 │   │   ├── foi/ pratique/ etude/ transmission/ responsables/
-│   │   ├── presidents/ sutra-du-lotus/ concepts/ parcours/ a-propos/
+│   │   ├── presidents/ sutra-du-lotus/ concepts/ parcours/ a-propos/ vivre-ensemble/
 │   │   └── encouragements/ nichiren/ livres/ faq/  (données JSON, voir src/data)
 │   ├── data/              # données structurées JSON
-│   │   ├── encouragements.json (30)
+│   │   ├── encouragements.json (365, généré : voir src/data/encouragements-parts/)
 │   │   ├── chronologie-nichiren.json (14)
 │   │   ├── presidents.json (3)
 │   │   ├── livres.json (16)
@@ -106,7 +108,7 @@ Le workflow `.github/workflows/deploy.yml` est fourni. Pour un site projet `http
 
 - **Contact** : aucun formulaire privé actif ; les issues GitHub sont publiques et réservées aux questions sans données personnelles.
 - **Newsletter** : désactivée. Son activation exige une implémentation et une validation distinctes, notamment du consentement et de la désinscription.
-- **Flux RSS** : `/rss.xml` diffuse les 30 encouragements sans collecte de données.
+- **Flux RSS** : `/rss.xml` diffuse les 365 encouragements quotidiens sans collecte de données.
 - **Analytics** : aucun outil de suivi tiers n’est activé.
 - Voir `.env.example`.
 

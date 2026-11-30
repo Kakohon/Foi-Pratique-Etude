@@ -6,7 +6,7 @@ import FavoriteButton from '../components/FavoriteButton.astro';
 import PrintButton from '../components/PrintButton.astro';
 import { withBase, readingTime, levelBadgeClass } from '../lib/utils';
 
-type AnyEntry = CollectionEntry<'foi' | 'pratique' | 'etude' | 'transmission' | 'responsables' | 'presidents' | 'sutra-du-lotus' | 'parcours' | 'a-propos' | 'concepts'>;
+type AnyEntry = CollectionEntry<'foi' | 'pratique' | 'etude' | 'transmission' | 'responsables' | 'presidents' | 'sutra-du-lotus' | 'parcours' | 'a-propos' | 'concepts' | 'vivre-ensemble'>;
 interface Props {
   entry: AnyEntry;
   section: { id: string; title: string; href: string };

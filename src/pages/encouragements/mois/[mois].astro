@@ -1,0 +1,27 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../../components/Breadcrumbs.astro';
+import EncouragementListe from '../../../components/EncouragementListe.astro';
+import { encouragementsDuMois, moisLabels } from '../../../lib/encouragements';
+import { withBase } from '../../../lib/utils';
+
+export function getStaticPaths() {
+  return moisLabels.map((label, i) => ({ params: { mois: String(i + 1) }, props: { mois: i + 1, label } }));
+}
+const { mois, label } = Astro.props;
+const items = encouragementsDuMois(mois);
+const nom = label.charAt(0).toUpperCase() + label.slice(1);
+---
+<BaseLayout title={`Encouragements de ${label} : ${items.length} jours`} description={`Les ${items.length} encouragements du mois de ${label} : titre, citation ou réflexion, explication, question et action concrète pour chaque jour.`}>
+  <div class="container-narrow section">
+    <Breadcrumbs items={[{ label: 'Encouragements', href: '/encouragements/' }, { label: nom }]} />
+    <p class="eyebrow">CALENDRIER · {items.length} JOURS</p>
+    <h1>{nom}</h1>
+    <p class="lead">Un encouragement par jour du mois. Ouvrez celui du jour, ou lisez-les dans l’ordre : chacun propose une question et une action réalisable.</p>
+    <EncouragementListe items={items} />
+    <nav class="prev-next" aria-label="Mois précédent et suivant">
+      {mois > 1 ? <a href={withBase(`/encouragements/mois/${mois - 1}/`)}><span class="pn-label">← Mois précédent</span><span class="pn-title">{moisLabels[mois - 2]}</span></a> : <span />}
+      {mois < 12 ? <a class="next" href={withBase(`/encouragements/mois/${mois + 1}/`)}><span class="pn-label">Mois suivant →</span><span class="pn-title">{moisLabels[mois]}</span></a> : <span />}
+    </nav>
+  </div>
+</BaseLayout>

@@ -1,0 +1,73 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import ArticleCard from '../../components/ArticleCard.astro';
+import EncouragementDuJour from '../../components/EncouragementDuJour.astro';
+import { sortedEntries } from '../../lib/paths';
+import { withBase } from '../../lib/utils';
+
+const articles = await sortedEntries('vivre-ensemble');
+const espaces = [
+  { href: '/communaute/', title: 'Bienvenue au Maroc', text: 'Le mot d’accueil, l’esprit du lieu, et ce qui est possible aujourd’hui.', badge: 'Accueil' },
+  { href: '/etudiants/', title: 'Étudiants ivoiriens au Maroc', text: 'Arrivée, études, budget, langue, solitude : des repères sans jugement.', badge: 'Étudiants' },
+  { href: '/communaute/diversite/', title: 'Afrique de l’Ouest et du Centre', text: 'Nos origines, nos langues et nos parcours enrichissent le dialogue.', badge: 'Diversité' },
+  { href: '/jeunes/', title: 'Espace jeunes', text: 'Étude, culture, projets et amitiés : imaginer ensemble, sans obligation.', badge: 'Jeunesse' },
+  { href: '/activites/', title: 'Activités et rencontres', text: 'Les formats envisagés et ce qui est confirmé. L’agenda ne publie rien pour l’instant.', badge: 'Agenda' },
+  { href: '/entraide/', title: 'Entraide et solidarité', text: 'Un coup de main concret, avec consentement, limites et confidentialité.', badge: 'Entraide' },
+  { href: '/ressources-pratiques/', title: 'Ressources pratiques', text: 'Repères pour la vie quotidienne, à vérifier auprès des organismes compétents.', badge: 'Vie au Maroc' },
+  { href: '/contact/', title: 'Contact et accompagnement', text: 'Comment demander un échange, et les numéros d’urgence à connaître.', badge: 'Contact' },
+];
+---
+<BaseLayout title="Vivre ensemble : la communauté au Maroc" description="Accueil au Maroc, étudiants, membres d’Afrique de l’Ouest et du Centre, entraide, rencontres et accompagnement : trouver sa place à son rythme.">
+  <div class="container section">
+    <Breadcrumbs items={[{ label: 'Vivre ensemble' }]} />
+    <p class="eyebrow">VIVRE ENSEMBLE · MAROC</p>
+    <h1>Ici, personne n’arrive en trop</h1>
+    <p class="lead">Étudiant arrivé en septembre, travailleur installé depuis dix ans, famille d’Abidjan, de Douala, de Kinshasa ou de Casablanca : chacun apporte une histoire. Cette page rassemble ce qui aide à se rencontrer, à s’entraider et à trouver sa place — sans obligation de pratiquer, ni de parler, ni de revenir.</p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href={withBase('/communaute/')}>Lire le mot de bienvenue</a>
+      <a class="btn btn-secondary" href={withBase('/vivre-ensemble/trouver-une-activite/')}>Trouver une activité</a>
+      <a class="btn btn-secondary" href={withBase('/contact/')}>Demander un échange</a>
+    </div>
+
+    <div class="callout">
+      <p class="callout-title">Trois choses vraies sur ce lieu</p>
+      <p><strong>Vous pouvez venir sans pratiquer.</strong> Lire, observer, poser une question, repartir : tout est permis. <strong>Vous pouvez changer d’avis.</strong> À tout moment, sans justification. <strong>Vos données restent les vôtres.</strong> Aucun annuaire, aucune liste de participants, aucune photo publiée sans accord écrit.</p>
+    </div>
+
+    <h2>Les espaces de la communauté</h2>
+    <div class="card-grid">
+      {espaces.map((e) => (
+        <a class="card" href={withBase(e.href)}>
+          <span class="badge badge-intermediaire">{e.badge}</span>
+          <h3>{e.title}</h3>
+          <p>{e.text}</p>
+          <span class="card-link">Ouvrir →</span>
+        </a>
+      ))}
+    </div>
+
+    <h2>Guides pour la vie ici</h2>
+    <p>Des textes concrets, écrits pour les situations réelles : arriver, étudier, travailler, s’installer, se rencontrer.</p>
+    <div class="card-grid">
+      {articles.map((a) => (
+        <ArticleCard href={`/vivre-ensemble/${a.id}/`} title={a.data.title} description={a.data.description} level={a.data.level} />
+      ))}
+    </div>
+
+    <h2>Rencontres et célébrations</h2>
+    <p>Réunions de discussion, moments d’étude, activités culturelles, repas partagés, initiatives solidaires : les formats existent et sont décrits sur la page <a href={withBase('/activites/')}>activités</a>. <strong>Aucune date n’est publiée tant qu’une rencontre n’est pas confirmée</strong> par un canal privé : mieux vaut une annonce fiable qu’un agenda décoratif.</p>
+    <p><a href={withBase('/pratique/preparer-une-reunion-de-discussion/')}>À quoi ressemble une réunion de discussion ? →</a></p>
+
+    <h2>Témoignages et galerie</h2>
+    <p>Aucun témoignage ni photo d’activité n’est publié aujourd’hui. Publication future : accord explicite de chaque personne, possibilité de retrait à tout moment, relecture humaine, aucune donnée sensible. <a href={withBase('/a-propos/confidentialite/')}>Notre engagement de confidentialité →</a></p>
+
+    <h2>Un encouragement pour aujourd’hui</h2>
+    <EncouragementDuJour compact />
+
+    <div class="callout callout-warning">
+      <p class="callout-title">Limites assumées</p>
+      <p>Ce site n’est pas un service d’urgence, ni un service social, ni un conseil juridique. Il ne remplace ni votre consulat, ni votre établissement, ni un professionnel de santé. En cas de danger, contactez les secours. <a href={withBase('/contact/')}>Numéros utiles →</a></p>
+    </div>
+  </div>
+</BaseLayout>
