@@ -1,7 +1,51 @@
 ---
-import SectionIndex from '../../components/SectionIndex.astro';
-import { sortedEntries } from '../../lib/paths';
-const entries = await sortedEntries('presidents');
-const section = { id: 'presidents', title: 'Présidents fondateurs', href: '/presidents/', description: 'Tsunesaburo Makiguchi, Josei Toda et Daisaku Ikeda : vies, combats, idées et héritage.' };
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import SGIInspiredSymbols from '../../components/SGIInspiredSymbols.astro';
+import presidents from '../../data/presidents.json';
 ---
-<SectionIndex section={section} entries={entries} />
+<BaseLayout title="Présidents fondateurs" description="Découvrir Tsunesaburo Makiguchi, Josei Toda et Daisaku Ikeda : vies, combats, idées et héritage.">
+  <section class="section president-hero">
+    <div class="container-narrow">
+      <p class="eyebrow">HISTOIRE · ÉDUCATION · PAIX</p>
+      <h1>Trois vies au service de la création de valeur</h1>
+      <p class="lead">Cette page présente trois présidents fondateurs de la Soka Gakkai et de la SGI à partir des données éditoriales du site. Les portraits ci-dessous sont des illustrations originales, non des photographies officielles.</p>
+      <SGIInspiredSymbols />
+      <div class="callout callout-warning"><strong>Repère d’indépendance :</strong> cette ressource n’est pas un site officiel de la Soka Gakkai ou de la SGI. Les biographies doivent être lues avec les sources indiquées et les publications officielles.</div>
+    </div>
+  </section>
+  <section class="section section-alt">
+    <div class="container">
+      <div class="president-grid">
+        {presidents.map((p) => (
+          <article class="president-card">
+            <div class={`portrait portrait-${p.slug}`} role="img" aria-label={`Portrait illustré original de ${p.nom}`}>
+              <span>{p.nom.split(' ').map((part) => part[0]).join('')}</span>
+            </div>
+            <p class="eyebrow">{p.dates}</p>
+            <h2>{p.nom}</h2>
+            <p class="president-role">{p.role}</p>
+            <p>{p.resume}</p>
+            <h3>Idées associées</h3>
+            <ul>{p.idees.map((idee) => <li>{idee}</li>)}</ul>
+            <a class="btn btn-secondary btn-sm" href={p.lien}>Lire la biographie →</a>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+</BaseLayout>
+<style>
+  .president-hero { padding-bottom: 1rem; }
+  .president-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; }
+  .president-card { display: flex; flex-direction: column; gap: .45rem; padding: 1.35rem; background: var(--surface); border: 1px solid var(--sgi-border); border-top: 4px solid var(--sgi-blue); border-radius: var(--radius); box-shadow: var(--shadow); }
+  .president-card:nth-child(2) { border-top-color: var(--sgi-gold); }
+  .president-card:nth-child(3) { border-top-color: var(--sgi-red); }
+  .president-card h2, .president-card h3 { margin: .15rem 0 .35rem; }
+  .president-card p { margin: 0 0 .45rem; }
+  .president-card ul { margin: 0 0 1rem; padding-left: 1.2rem; color: var(--text-muted); }
+  .president-role { color: var(--sgi-blue-deep); font-weight: 700; }
+  .portrait { display: grid; place-items: center; width: 8rem; height: 8rem; margin: 0 auto 1rem; border-radius: 50%; color: white; font-family: var(--font-heading); font-size: 2rem; font-weight: 700; letter-spacing: .08em; background: radial-gradient(circle at 35% 30%, #fff8, transparent 28%), linear-gradient(145deg, var(--sgi-blue-deep), var(--sgi-blue)); box-shadow: 0 0 0 .5rem var(--sgi-blue-light), var(--shadow); }
+  .portrait-josei-toda { background: radial-gradient(circle at 35% 30%, #fff8, transparent 28%), linear-gradient(145deg, #907018, var(--sgi-gold)); }
+  .portrait-daisaku-ikeda { background: radial-gradient(circle at 35% 30%, #fff8, transparent 28%), linear-gradient(145deg, #8e211f, var(--sgi-red)); }
+  @media (max-width: 60rem) { .president-grid { grid-template-columns: 1fr; max-width: 42rem; margin-inline: auto; } }
+</style>
