@@ -1,27 +1,19 @@
 ---
-import { withBase } from '../lib/utils';
-import { sections } from '../lib/sections';
-import { useTranslations, type Lang } from '../i18n/ui';
-import EmergencyContacts from './EmergencyContacts.astro';
-interface Props { lang?: Lang }
-const { lang = 'fr' } = Astro.props;
-const t = useTranslations(lang);
-const year = new Date().getFullYear();
+import SGIInspiredSymbols from './SGIInspiredSymbols.astro';
 ---
 <footer class="site-footer">
   <div class="container">
+    <SGIInspiredSymbols compact />
     <div class="footer-grid">
       <div>
         <h2>Foi, Pratique et Étude</h2>
         <p>{t('footer.notice')}</p>
-        <p>Ce site ne remplace ni l’accompagnement humain, ni l’étude en groupe, ni les responsables locaux, ni les publications officielles de la SGI.</p>
+        <p>Ce site indépendant s’inspire de valeurs de paix, d’éducation, de dialogue et de création de valeur. Il ne remplace ni l’accompagnement humain, ni l’étude en groupe, ni les responsables locaux, ni les publications officielles de la SGI.</p>
         <EmergencyContacts compact />
       </div>
       <nav aria-label="Rubriques">
         <h3>Rubriques</h3>
-        <ul>
-          {sections.map((s) => <li><a href={withBase(s.href)}>{s.title}</a></li>)}
-        </ul>
+        <ul>{sections.map((s) => <li><a href={withBase(s.href)}>{s.title}</a></li>)}</ul>
       </nav>
       <nav aria-label="Ressources">
         <h3>Ressources</h3>
