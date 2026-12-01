@@ -1,0 +1,26 @@
+---
+interface Props { compact?: boolean }
+const { compact = false } = Astro.props;
+---
+<div class:list={['inspired-symbols', { compact }]} aria-label="Symboles graphiques originaux inspirés de la paix, du dialogue et de la création de valeur">
+  <span class="symbol symbol-lotus" aria-hidden="true">
+    <svg viewBox="0 0 64 64" role="img"><path d="M32 9c5 8 6 15 0 23C26 24 27 17 32 9Z"/><path d="M12 22c10 1 17 5 20 13-10 1-17-3-20-13Z"/><path d="M52 22c-10 1-17 5-20 13 10 1 17-3 20-13Z"/><path d="M8 35c7 11 15 16 24 16S49 46 56 35c-3 16-11 22-24 22S11 51 8 35Z"/></svg>
+  </span>
+  <span class="symbol symbol-dialogue" aria-hidden="true">
+    <svg viewBox="0 0 64 64" role="img"><circle cx="22" cy="28" r="12"/><circle cx="42" cy="28" r="12"/><path d="M14 43c5 5 11 7 18 7s13-2 18-7"/><path d="M25 28h14"/></svg>
+  </span>
+  <span class="symbol symbol-sun" aria-hidden="true">
+    <svg viewBox="0 0 64 64" role="img"><circle cx="32" cy="32" r="12"/><path d="M32 6v10M32 48v10M6 32h10M48 32h10M13 13l7 7M44 44l7 7M51 13l-7 7M20 44l-7 7"/></svg>
+  </span>
+</div>
+<style>
+  .inspired-symbols { display: flex; flex-wrap: wrap; gap: 1rem; align-items: center; justify-content: center; margin: 1.5rem 0; color: var(--sgi-blue); }
+  .symbol { display: grid; place-items: center; width: 4.5rem; height: 4.5rem; border: 1px solid var(--sgi-border); border-radius: 50%; background: var(--sgi-surface); box-shadow: var(--shadow); }
+  .symbol svg { width: 3rem; height: 3rem; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+  .symbol-lotus { color: var(--sgi-gold); }
+  .symbol-dialogue { color: var(--sgi-blue); }
+  .symbol-sun { color: var(--sgi-red); }
+  .compact { gap: .45rem; margin: .75rem 0; justify-content: flex-start; }
+  .compact .symbol { width: 2.25rem; height: 2.25rem; }
+  .compact .symbol svg { width: 1.5rem; height: 1.5rem; }
+</style>
