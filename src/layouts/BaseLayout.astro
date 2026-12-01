@@ -4,6 +4,7 @@ import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import { withBase } from '../lib/utils';
 import { useTranslations, type Lang } from '../i18n/ui';
+import SGIInspiredTheme from '../components/SGIInspiredTheme.astro';
 
 interface Props {
   title: string;
@@ -18,7 +19,6 @@ interface Props {
 }
 const { title, description, lang = 'fr', ogType = 'website', image = '/images/hero.jpg', jsonLd = [], noindex = false, alternates = [], canonicalUrl } = Astro.props;
 const t = useTranslations(lang);
-// Astro.url.pathname inclut déjà la base : ne pas appliquer withBase (double préfixe).
 const canonical = canonicalUrl ?? new URL(Astro.url.pathname, Astro.site ?? 'https://kakohon.github.io').href;
 const ogImage = new URL(withBase(image), Astro.site ?? 'https://kakohon.github.io').href;
 const fullTitle = title.includes('Foi, Pratique') ? title : `${title} — Foi, Pratique et Étude`;
@@ -32,9 +32,7 @@ const fullTitle = title.includes('Foi, Pratique') ? title : `${title} — Foi, P
     <meta name="description" content={description} />
     {noindex && <meta name="robots" content="noindex, nofollow" />}
     <link rel="canonical" href={canonical} />
-    {alternates.map((a) => (
-      <link rel="alternate" hreflang={a.lang} href={new URL(withBase(a.href), Astro.site ?? 'https://kakohon.github.io').href} />
-    ))}
+    {alternates.map((a) => <link rel="alternate" hreflang={a.lang} href={new URL(withBase(a.href), Astro.site ?? 'https://kakohon.github.io').href} />)}
     <link rel="icon" type="image/svg+xml" href={withBase('/favicon.svg')} />
     <link rel="sitemap" href={withBase('/sitemap-index.xml')} />
     <link rel="alternate" type="application/rss+xml" title="Encouragements — Foi, Pratique et Étude" href={withBase('/rss.xml')} />
@@ -47,7 +45,8 @@ const fullTitle = title.includes('Foi, Pratique') ? title : `${title} — Foi, P
     <meta property="og:image" content={ogImage} />
     <meta property="og:locale" content={lang === 'fr' ? 'fr_FR' : 'en_US'} />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="theme-color" content="#16324f" />
+    <meta name="theme-color" content="#005b8f" />
+    <SGIInspiredTheme />
     <script is:inline>
       (function () {
         try {
