@@ -1,5 +1,13 @@
 ---
+import { withBase } from '../lib/utils';
+import { sections } from '../lib/sections';
+import { useTranslations, type Lang } from '../i18n/ui';
+import EmergencyContacts from './EmergencyContacts.astro';
 import SGIInspiredSymbols from './SGIInspiredSymbols.astro';
+interface Props { lang?: Lang }
+const { lang = 'fr' } = Astro.props;
+const t = useTranslations(lang);
+const year = new Date().getFullYear();
 ---
 <footer class="site-footer">
   <div class="container">
